@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yallaplayguide.com/sitemap.xml
