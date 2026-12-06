@@ -1,0 +1,53 @@
+name: YallaPlayGuide Daily Auto Publisher
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+    inputs:
+      auto_merge_mode:
+        description: 'true=直接发布到main，false=创建带中文摘要的PR'
+        required: false
+        default: 'true'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  generate-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/auto_publish.py
+      - run: python scripts/build_site.py
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          AUTO_MERGE: ${{ github.event.inputs.auto_merge_mode || 'true' }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No new article generated today."
+            exit 0
+          fi
+          git config user.name "YallaPlayGuide Bot"
+          git config user.email "bot@yallaplayguide.com"
+          DATE=$(date +%Y-%m-%d-%H%M)
+          SUMMARY=$(cat data/last_zh_summary.txt 2>/dev/null || echo "已自动生成最新中东游戏双语攻略。")
+          if [ "$AUTO_MERGE" = "true" ]; then
+            git add .
+            git commit -m "auto: publish new MENA gaming guide ($DATE)"
+            git push origin main
+          else
+            BRANCH="auto/guide-$DATE"
+            git checkout -b "$BRANCH"
+            git add .
+            git commit -m "auto: draft new MENA gaming guide ($DATE)"
+            git push origin "$BRANCH"
+            gh pr create --title "自动新攻略 ($DATE)" --body "$SUMMARY" --base main --head "$BRANCH"
+          fi
