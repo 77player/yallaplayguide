@@ -1,0 +1,26 @@
+[
+  {
+    "game": "PUBG Mobile",
+    "code": "Check official PUBG Mobile redemption center for active portal events",
+    "reward_ar": "مكافآت متنوعة داخل اللعبة",
+    "reward_en": "Various in-game rewards",
+    "redeem_url": "https://www.pubgmobile.com/redeem",
+    "updated": "2026-12-06"
+  },
+  {
+    "game": "Free Fire",
+    "code": "Check official Garena Free Fire reward site for active portal events",
+    "reward_ar": "مكافآت حصرية وحزم مميزة",
+    "reward_en": "Exclusive rewards and premium bundles",
+    "redeem_url": "https://reward.ff.garena.com/",
+    "updated": "2026-12-06"
+  },
+  {
+    "game": "Whiteout Survival",
+    "code": "Check official Whiteout Survival gift code portal for active events",
+    "reward_ar": "موارد وأكواد هدايا للبقاء على قيد الحياة",
+    "reward_en": "Survival resources and gift codes",
+    "redeem_url": "https://wos-giftcode.centurygame.com/",
+    "updated": "2026-12-06"
+  }
+]

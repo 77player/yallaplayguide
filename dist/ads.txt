@@ -1,1 +1,1 @@
-# 将 Google AdSense 提供的 pub-XXXXXXXXXXXXXXXX 行粘贴到此处
+# Paste your Google AdSense pub-XXXXXXXXXXXXXXXX line here once approved
