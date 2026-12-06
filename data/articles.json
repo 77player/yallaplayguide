@@ -1,0 +1,38 @@
+[
+  {
+    "id": "pubg-me-sensitivity-2026",
+    "category": "shooter",
+    "game": "PUBG Mobile",
+    "date": "2026-12-06",
+    "source_url": "https://proudlionstudios.com/mena-gaming-statistics",
+    "title": {
+      "ar": "أفضل إعدادات حساسية ببجي موبايل (بدون ارتداد) وخوادم الشرق الأوسط 2026",
+      "en": "Best PUBG Mobile Zero-Recoil Sensitivity & Middle East Server Guide (2026)"
+    },
+    "excerpt": {
+      "ar": "دليل عملي لضبط الجيروسكوب وثبات السكوب على هواتف 90 و120 فريم مع نصائح تقليل البينج.",
+      "en": "Practical gyroscope and ADS tuning for 90/120 FPS devices plus low-latency Middle East server tips."
+    },
+    "intro": {
+      "ar": "تتصدر لعبة ببجي موبايل قائمة ألعاب الشوتر في السعودية والإمارات بفضل خوادم الشرق الأوسط منخفضة الاستجابة ومنافسات كأس العالم للرياضات الإلكترونية في الرياض.",
+      "en": "PUBG Mobile remains a top mobile battle royale across Saudi Arabia and the UAE, backed by low-latency regional servers and Riyadh esports tournaments."
+    },
+    "sections": [
+      {
+        "heading_ar": "إعدادات الجيروسكوب المثالية",
+        "body_ar": "اضبط Red Dot على 310%–340% و3x على 220%–245% لتحقيق أفضل ثبات في الرش.",
+        "heading_en": "Optimal Gyroscope Tuning",
+        "body_en": "Set Red Dot to 310%–340% and 3x Scope to 220%–245% for consistent mid-range M416 sprays."
+      }
+    ],
+    "faqs": [
+      {
+        "q_ar": "كيف أحصل على أقل بينج في الخليج؟",
+        "a_ar": "اختر سيرفر الشرق الأوسط واستخدم شبكة 5G أو Wi-Fi بتردد 5GHz.",
+        "q_en": "How do I get the lowest ping in the Gulf?",
+        "a_en": "Select the Middle East server and play over 5GHz Wi-Fi or stable 5G."
+      }
+    ],
+    "zh_summary": "中东最热门手游 PUBG Mobile 的零后坐力灵敏度与中东服降延迟指南。"
+  }
+]
