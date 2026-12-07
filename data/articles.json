@@ -1,5 +1,114 @@
 [
   {
+    "id": "pubg-mobile-global-open-mena-tactical-guide-2026",
+    "category": "shooter",
+    "game": "PUBG Mobile",
+    "date": "2026-12-07",
+    "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORjdsenF3a09FT1d5d3ZETWltbkdEN2d6eUJZZTZ2NDlKemRWY1plWU1oQ1hHN0pjZ2dtQjFMVXpXSDVTUkxpR19uWnlxOG9LMjlWNnNnTk5tNkVHRTFaZGo5X0JWMmV4ejFqRzlFNy1UMHFrdDFxYzd1dzhya2F6OFNLQVA2Z0JueURCdG9fZFhKWnlaZktEYWFB?oc=5",
+    "title": {
+      "ar": "دليل محترفي بابجي موبايل في الشرق الأوسط: أفضل إعدادات الحساسية والتحكم لبطولات 2026",
+      "en": "PUBG Mobile MENA Pro Guide: Best Sensitivity & Control Settings for 2026 Tournaments"
+    },
+    "excerpt": {
+      "ar": "ارفع مستواك التنافسي في سيرفرات الشرق الأوسط مع أفضل إعدادات الحساسية والتحكم لبطولات بابجي موبايل 2026. دليل شامل لتحسين الثبات وسرعة رد الفعل.",
+      "en": "Boost your competitive edge in MENA servers with the ultimate PUBG Mobile sensitivity and control settings for 2026. Master recoil control and reaction speed."
+    },
+    "intro": {
+      "ar": "مع انطلاق المنافسات القوية واقتراب بطولات مثل PUBG Mobile Global Open وEsports Nations Cup 2026، أصبح الاحتراف في لعبة بابجي موبايل يتطلب أكثر من مجرد رد فعل سريع؛ فهو يعتمد على تخصيص دقيق لإعدادات الحساسية وأجهزة التحكم. يعاني العديد من اللاعبين في منطقة الشرق الأوسط وشمال إفريقيا من مشكلة اهتزاز السلاح وتقلبات الاتصال، مما يؤثر بشكل مباشر على دقة التصويب في المواجهات القريبة والبعيدة. في هذا الدليل الشامل المخصص للاعبين في السعودية والإمارات ومختلف دول الخليج والمنطقة، نقدم لك أفضل إعدادات الحساسية (Sensitivity) وجيروسكوب (Gyroscope) المستوحاة من أبرز لاعبي المحترفين في بطولات المينا. سواء كنت تستخدم هاتفاً ذكياً بمعدل تحديث عالٍ أو تلعب عبر أجهزة التابلت، ستساعدك هذه الإعدادات على تقليل الارتداد تماماً وتحقيق أفضل أداء ممكن في المباريات المصنفة (Ranked) وبطولات الأبطال.",
+      "en": "With the intense competition and upcoming tournaments like the PUBG Mobile Global Open and Esports Nations Cup 2026, dominating PUBG Mobile requires much more than just quick reflexes—it demands precise customization of sensitivity and control settings. Many players across the Middle East and North Africa struggle with recoil control and network latency spikes, which directly impact close-quarters and long-range combat accuracy. In this comprehensive guide tailored for gamers in Saudi Arabia, the UAE, and the broader MENA region, we break down the best camera, ADS, and gyroscope settings inspired by top pro players. Whether you play on a high-refresh-rate smartphone or a gaming tablet, these tested configurations will help you eliminate weapon recoil, improve tracking, and elevate your gameplay in ranked matches and esports tournaments."
+    },
+    "table_headers": {
+      "ar": [
+        "نوع الحساسية",
+        "القيمة الموصى بها (جيروسكوب)",
+        "الهدف والتأثير"
+      ],
+      "en": [
+        "Sensitivity Type",
+        "Recommended Gyro Value",
+        "Target & Effect"
+      ]
+    },
+    "table_rows": {
+      "ar": [
+        [
+          "الكاميرا (بدون منظار)",
+          "350% - 400%",
+          "سرعة الالتفات العالي وفحص المحيط بدون إطلاق النار"
+        ],
+        [
+          "منظار الحمرة (Red Dot / Holo)",
+          "300% - 320%",
+          "ثبات تام وسلاسة في تتبع الأعداء في الاشتباكات القريبة"
+        ],
+        [
+          "منظار 3x / 4x",
+          "180% - 220%",
+          "التحكم الكامل بارتداد أسلحة الـ M416 والـ Beryl في المدى المتوسط"
+        ]
+      ],
+      "en": [
+        [
+          "Camera (No Scope)",
+          "350% - 400%",
+          "High turning speed and situational awareness without firing"
+        ],
+        [
+          "Red Dot / Holo Scope",
+          "300% - 320%",
+          "Absolute stability and smooth tracking in close combat"
+        ],
+        [
+          "3x / 4x Scopes",
+          "180% - 220%",
+          "Full recoil mastery for M416 and Beryl in mid-range fights"
+        ]
+      ]
+    },
+    "copy_preset": "PUBG-MENA-PRO-2026: Gyro=350, RedDot=310, 3x=200, 4x=180, ADS_Sync=Enabled",
+    "sections": [
+      {
+        "heading_ar": "أفضل إعدادات الجيروسكوب والتحكم باللمس لتقليل الارتداد في بابجي موبايل",
+        "body_ar": "يُعد الجيروسكوب الركيزة الأساسية لأي لاعب محترف في بطولات بابجي موبايل الحديثة. لضمان عدم اهتزاز السلاح أثناء إطلاق النار في سيرفرات الشرق الأوسط، يوصى بضبط حساسية الكاميرا والجيروسكوب بناءً على معدل تحديث الشاشة لديك (يفضل 90Hz أو 120Hz للأجهزة الرائدة). ابدأ برفع حساسية منظار الحمرة (Red Dot) والجيروسكوب الخاص به إلى ما بين 300 و320، مما يتيح لك تتبع الحركة السريعة للاعبين المراوغين. أما بالنسبة للأسلحة ذات الارتداد العالي مثل Beryl M762 وAKM، فإن استخدام منظار 3x مع حساسية جيروسكوب تتراوح بين 180 و200 يضمن لك ثباتاً استثنائياً. تأكد أيضاً من تفعيل خيار 'تسريع الحساسية' (Acceleration) بشكل منخفض أو إغلاقه تماماً لضمان ثبات الذاكرة العضلية ليدك أثناء الاشتباكات الحاسمة.",
+        "heading_en": "Mastering Gyroscope and Touch Controls for Zero Recoil",
+        "body_en": "The gyroscope is the backbone of any professional player in modern PUBG Mobile tournaments. To ensure zero weapon shake during intense firefights on MENA servers, calibrate your camera and gyro sensitivity according to your device's refresh rate (90Hz or 120Hz recommended). Start by setting your Red Dot scope and gyro sensitivity between 300 and 320, enabling lightning-fast tracking of strafing opponents. For high-recoil assault rifles like the Beryl M762 and AKM, pairing a 3x scope with a gyro setting of 180 to 200 guarantees exceptional stability. Additionally, ensure your sensitivity acceleration is either turned off or set to a minimal level to build consistent muscle memory during critical clutch moments."
+      },
+      {
+        "heading_ar": "استراتيجيات اللعب الجماعي وسيرفرات الشرق الأوسط لبطولات 2026",
+        "body_ar": "مع التوسع الهائل للبطولات الكبرى وانضمام بابجي موبايل إلى محافل مثل Esports Nations Cup، أصبح اللعب الجماعي (Squad Synergy) هو الفاصل بين الفوز والخسارة. في سيرفرات الشرق الأوسط، تلعب البنغ (Ping) واستقرار الاتصال دوراً محورياً؛ لذا يُنصح دائماً بالاعتماد على شبكة إنترنت منزلية مستقرة أو شبكة الجيل الخامس 5G لتجنب التأخير المفاجئ. قم بتوزيع الأدوار داخل فريقك بذكاء: لاعب هجومي أمامي (Fragger)، وصانع مساحة، ولاعب دعم وقنص بعيد المدى. التواصل السريع والواضح باللهجة المحلية أو اللغة العربية الفصحى المبسطة داخل الميكروفون يمنح فريقك أفضلية ساحقة في توجيه الضربات الاستباقية وحسم المواجهات الفردية لصالحك في الدوائر الأخيرة.",
+        "heading_en": "MENA Server Squad Strategies and Tournament Preparedness for 2026",
+        "body_en": "With the massive expansion of premier tournaments and PUBG Mobile's inclusion in prestigious events like the Esports Nations Cup, squad synergy is the ultimate decider between victory and defeat. On Middle Eastern servers, ping stability plays a pivotal role; always prioritize a stable fiber-optic connection or robust 5G mobile network to avoid sudden latency spikes. Assign distinct roles within your squad: an entry fragger, a space creator, and a backline sniper or support player. Clear, concise voice communication using disciplined callouts gives your team an overwhelming advantage in executing pre-planned rotations and securing wins in the final zones."
+      },
+      {
+        "heading_ar": "الأخطاء الشائعة التي يقع فيها لاعبو بابجي موبايل وكيفية تجنبها",
+        "body_ar": "يقع العديد من اللاعبين في فخ نسخ إعدادات المشاهير حرفياً دون مراعاة اختلاف حجم الشاشة أو طريقة الإمساك بالهاتف (Two-thumb مقابل 4-finger أو 5-finger claw). الخطأ الشائع الآخر هو إهمال التدريب المستمر في ساحة التدريب (Cheer Park) قبل الدخول إلى المباريات التنافسية. لتجنب ذلك، خصص 15 دقيقة يومياً للتدرب على ثبات السلاح بدون إضافات (No-Attachment Spray)، ثم أضف الملحقات تدريجياً. احرص أيضاً على عدم تغيير إعداداتك بشكل متكرر، لأن التغيير الدائم يربك الذاكرة العضلية ويؤدي إلى تراجع مستواك العام في المواجهات المباشرة (TDM والرانك).",
+        "heading_en": "Common PUBG Mobile Mistakes and How to Avoid Them",
+        "body_en": "Many players fall into the trap of blindly copying pro player settings without accounting for differences in screen size or grip style (Two-thumb versus 4-finger or 5-finger claw setups). Another frequent mistake is neglecting daily warm-ups in Cheer Park before jumping into competitive matches. To prevent this, dedicate 15 minutes every day to practicing bare-bone weapon sprays (No-Attachment Spray) before gradually adding attachments. Furthermore, avoid changing your sensitivity settings too frequently, as constant tweaking disrupts muscle memory and degrades your overall performance in TDM and rank matches."
+      }
+    ],
+    "faqs": [
+      {
+        "q_ar": "ما هي أفضل حساسية جيروسكوب لبابجي موبايل في سيرفرات الشرق الأوسط؟",
+        "a_ar": "تعتمد الحساسية المثالية على جهازك، ولكن بشكل عام يُنصح بضبط جيروسكوب الكاميرا بدون منظار بين 350-400، ومنظار الحمرة بين 300-320 لضمان سرعة وثبات ممتازين.",
+        "q_en": "What is the best gyroscope sensitivity for PUBG Mobile in MENA servers?",
+        "a_en": "Ideal sensitivity depends on your device, but generally, setting your non-scoped camera gyro to 350-400 and Red Dot gyro to 300-320 provides optimal speed and stability."
+      },
+      {
+        "q_ar": "كيف يمكنني تقليل الارتداد الأفقى والعمودي لأسلحة مثل M416؟",
+        "a_ar": "يمكنك تقليل الارتداد عبر خفض معدل حساسية منظار 3x و4x تدريجياً بمقدار 5 نقاط حتى تجد الثبات المطلوب، مع استخدام مقبض الـ Half Grip أو Angled Grip.",
+        "q_en": "How can I reduce horizontal and vertical recoil for weapons like the M416?",
+        "a_en": "You can reduce recoil by gradually decreasing your 3x and 4x scope sensitivity in increments of 5 points until you achieve stability, combined with using Half or Angled grips."
+      },
+      {
+        "q_ar": "هل تؤثر سرعة الإنترنت (البينغ) في سيرفرات الشرق الأوسط على دقة التصويب؟",
+        "a_ar": "نعم، ارتفاع البينغ يسبب تأخراً في تسجيل الطلقات (Hit Registration). يفضل اللعب على اتصال إنترنت مستقر لا يتجاوز 30-50ms لضمان تفاعل فوري مع إعداداتك.",
+        "q_en": "Does ping on MENA servers affect shooting accuracy?",
+        "a_en": "Yes, high ping causes hit registration delay. It is best to play on a stable network with a ping under 30-50ms to ensure instant responsiveness matching your settings."
+      }
+    ],
+    "zh_summary": "本文为YallaPlayGuide针对中东地区《绝地求生M》(PUBG Mobile) 20026年电竞赛事推出的高价值实战指南。聚焦于MENA服务器选手的灵敏度、陀螺仪优化、压枪技巧与小队战术配合，包含完整的灵敏度参数表格、防错指南及高频FAQ问答，极具搜索实用价值。"
+  },
+  {
     "id": "pubg-mobile-update-4-7-features-guide-2026",
     "category": "shooter",
     "game": "PUBG Mobile",

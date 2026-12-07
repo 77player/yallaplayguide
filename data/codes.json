@@ -1,25 +1,25 @@
 [
   {
     "game": "PUBG Mobile",
-    "code": "Check official PUBG Mobile redemption center for active December 2026 codes",
-    "reward_ar": "مكافآت داخل اللعبة عبر موقع الاسترداد الرسمي",
-    "reward_en": "In-game rewards via the official redemption portal",
+    "code": "Visit official portal for latest December 2026 codes",
+    "reward_ar": "مكافأة داخل اللعبة",
+    "reward_en": "In-game reward",
     "redeem_url": "https://www.pubgmobile.com/redeem",
     "updated": "2026-12-07"
   },
   {
     "game": "Free Fire",
-    "code": "Check official Free Fire rewards site for active codes",
-    "reward_ar": "مكافآت مجانية عبر موقع استرداد المكافآت الرسمي",
-    "reward_en": "Free rewards via the official rewards site",
+    "code": "Visit official portal for latest codes",
+    "reward_ar": "مكافأة داخل اللعبة",
+    "reward_en": "In-game reward",
     "redeem_url": "https://reward.ff.garena.com/",
     "updated": "2026-12-07"
   },
   {
     "game": "Whiteout Survival",
-    "code": "Check official Whiteout Survival gift code portal for updates",
-    "reward_ar": "صناديق وموارد عبر بوابة الرموز الرسمية",
-    "reward_en": "Crates and resources via the official gift code portal",
+    "code": "Visit official portal for latest codes",
+    "reward_ar": "مكافأة داخل اللعبة",
+    "reward_en": "In-game reward",
     "redeem_url": "https://wos-giftcode.centurygame.com/",
     "updated": "2026-12-07"
   }
