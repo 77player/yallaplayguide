@@ -1,5 +1,114 @@
 [
   {
+    "id": "pubg-mobile-update-4-7-features-guide-2026",
+    "category": "shooter",
+    "game": "PUBG Mobile",
+    "date": "2026-12-07",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ld3hmYURHdFhLR1RmTWlab2daeU8xTHc3M2dvOS1VTEx1aEFVNnNzUGJva3hHZHBRNG52ekFlUTJneWFsa2tFdjY3U2JzdjFhc0drTFo0eEhLaV9WWXVuaW9rNEp0dVJfTEVjdXlpdUNfblhaOWFB?oc=5",
+    "title": {
+      "ar": "تحديث ببجي موبايل 4.7: موعد الإصدار، أبرز الإضافات الجديدة، وتحسينات الأداء لسيرفرات الشرق الأوسط",
+      "en": "PUBG Mobile 4.7 Update: Release Date, New Features, and MENA Server Optimization Guide"
+    },
+    "excerpt": {
+      "ar": "تعرف على موعد نزول تحديث ببجي 4.7 وأبرز الإضافات والمميزات الجديدة. دليل شامل للاعبين في السعودية والإمارات لتحسين الأداء وتحقيق الفوز.",
+      "en": "Discover the official release date and major features of the PUBG Mobile 4.7 update. Master the new additions to climb ranks effortlessly in MENA lobbies."
+    },
+    "intro": {
+      "ar": "أهلاً بك يا بطل في دليلك الشامل لآخر مستجدات ببجي موبايل! مع اقتراب موعد إطلاق تحديث ببجي 4.7 الجديد، ينتظر اللاعبون في المملكة العربية السعودية، الإمارات العربية المتحدة، وكافة أنحاء منطقة الشرق الأوسط وشمال إفريقيا بفارغ الصبر الإضافات الخرافية والمميزات المبتكرة التي ستغير شكل اللعب تماماً. سواء كنت تبحث عن تحسين معدل الإطارات (FPS)، تقليل البينج على سيرفرات الشرق الأوسط، أو التعرف على الأسلحة الجديدة والخرائط المعدلة، فإن هذا الدليل يقدم لك كل ما تحتاجه لتكون متقدماً على خصومك بخطوات، وتضمن السيطرة الكاملة على ساحة المعركة وتأمين العشاء بالدجاج بكل سهولة واحترافية.",
+      "en": "Welcome back, warriors, to your definitive source for PUBG Mobile updates! As the highly anticipated PUBG Mobile 4.7 update approaches, players across Saudi Arabia, the UAE, and the wider MENA region are eagerly awaiting groundbreaking gameplay additions, map adjustments, and performance boosts. Whether you are looking to optimize your frame rates, lower your ping on local regional servers, or get a complete breakdown of the latest weapons and vehicle changes, this guide gives you the competitive edge needed to dominate every lobby, secure high-kill wins, and reach Conqueror tier with absolute confidence."
+    },
+    "table_headers": {
+      "ar": [
+        "العنصر",
+        "الإعداد الموصى به",
+        "السبب"
+      ],
+      "en": [
+        "Item",
+        "Recommended Setup",
+        "Why It Works"
+      ]
+    },
+    "table_rows": {
+      "ar": [
+        [
+          "رسومات الجرافيك",
+          "مستقر (Smooth) مع أعلى معدل إطارات (Extreme)",
+          "يمنع أي تقطيع أثناء الاشتباكات القوية ويمنحك استجابة سريعة."
+        ],
+        [
+          "حساسية الكاميرا (منظور الشخص الثالث)",
+          "110-120%",
+          "تتيح لك مسح محيطك بسرعة بحثاً عن الأعداء المتخفين في المباني."
+        ],
+        [
+          "سيرفر اللعب",
+          "الشرق الأوسط (Middle East)",
+          "يضمن أقل معدل استجابة (Ping أقل من 30ms) لضمان تفوقك في المواجهات الفردية."
+        ]
+      ],
+      "en": [
+        [
+          "Graphics Quality",
+          "Smooth + Extreme FPS",
+          "Prevents frame drops during heavy fights and guarantees fast reaction times."
+        ],
+        [
+          "TPP Camera Sensitivity",
+          "110-120%",
+          "Allows fast 360-degree environmental awareness for spotting concealed enemies."
+        ],
+        [
+          "Server Selection",
+          "Middle East Server",
+          "Maintains ultra-low latency (under 30ms ping) for direct hit-registration advantage."
+        ]
+      ]
+    },
+    "copy_preset": "FPS: Smooth/Extreme | TPP: 115% | Server: MENA Low Ping Optimization",
+    "sections": [
+      {
+        "heading_ar": "موعد إطلاق تحديث ببجي 4.7 وأبرز المميزات المنتظرة",
+        "body_ar": "يترقب عشاق القتال الملكي موعد نزول تحديث ببجي 4.7 بفارغ الصبر، حيث وعدت الشركة المطورة بإضافة تحسينات جذرية على محرك اللعبة، مما يقلل من حجم الملفات ويحسن استهلاك البطارية على هواتف آيفون وأندرويد الرائدة. تتضمن الإضافات الجديدة نظام طقس ديناميكي مطور، ومركبات عسكرية سريعة جديدة، وتعديلات تكتيكية على عدة خرائط شهيرة لزيادة وتيرة الحماس والاشتباكات السريعة. بالنسبة للاعبين في الخليج العربي والشرق الأوسط، تم تحسين استقرار الاتصال لضمان تجربة خالية تماماً من اللاغ حتى خلال أوقات الذروة الليلية التي تشهد ضغطاً هائلاً على السيرفرات.",
+        "heading_en": "PUBG Mobile 4.7 Release Schedule and Core Features",
+        "body_en": "The battle royale community is buzzing for the upcoming PUBG Mobile 4.7 patch release. Developers have promised deep engine optimizations that shrink patch sizes and improve thermal management on flagship iOS and Android devices. Key additions include a reworked dynamic weather system, highly maneuverable tactical combat vehicles, and layout adjustments to classic maps to maximize fast-paced engagements. For gamers across the GCC and broader MENA territories, backend routing has been refined to mitigate packet loss and combat latency spikes during peak evening gaming hours."
+      },
+      {
+        "heading_ar": "كيف تستعد لتحديثات الأداء الجديدة وتضمن سلاسة اللعب",
+        "body_ar": "لضمان الاستفادة القصوى من مميزات التحديث الجديد، يجب عليك إعداد هاتفك بالشكل الصحيح قبل تنزيل الملفات. ابدأ بتفريغ ما لا يقل عن 5 جيجابايت من مساحة التخزين الداخلية لضمان عدم حدوث بطء في الذاكرة المؤقتة. يُنصح دائماً بتحميل التحديثات الكبرى حصرياً عبر شبكة واي فاي مستقرة لتجنب انقطاع البيانات. بعد التثبيت، ادخل إلى إعدادات الرسومات واختر الوضع السلس (Smooth) مع تفعيل أقصى معدل إطارات متاح لجهازك، فهذا الإجراء البسيط يضاعف من فرصتك في تفادي الرصاص والسيطرة على الارتتداد أثناء إطلاق النار من مسافات بعيدة.",
+        "heading_en": "How to Prepare Your Device for the 4.7 Update and Ensure Maximum Performance",
+        "body_en": "To fully leverage the capabilities of the new update, you must prep your mobile device ahead of installation. Clear at least 5GB of internal storage to maintain healthy cache allocation and prevent stuttering during intense team fights. Always download major content packs over a stable Wi-Fi connection to prevent file corruption. Once installed, navigate to display settings and lock your graphics to Smooth paired with the highest available frame rate tier. This configuration drastically improves weapon recoil control and grants you precious milliseconds in critical gunfights."
+      },
+      {
+        "heading_ar": "أخطاء شائعة يجب تجنبها عند اللعب في سيرفرات الشرق الأوسط",
+        "body_ar": "يقع العديد من اللاعبين في فخ اللعب بأسلوب عشوائي يعتمد على الحظ بدلًا من التكتيك، خصوصاً في رتب الكراون والكونكورر على سيرفر الشرق الأوسط المعروف بشراسة منافسيه. تجنب تماماً الهبوط في المدن المزدحمة مثل بوتشينكي أو بيكاتشي إذا لم تكن متأكداً من جاهزيتك للالتحام السريع. حافظ دائماً على التواصل الصوتي المنظم مع فريقك، واستخدم علامات الخريطة الذكية بدقة لتحديد مواقع القناصة. تذكر أن الصبر وإدارة الموارد الطبية بذكاء في الدوائر الأخيرة هي مفتاح الفوز الأساسي في البطولات والمباريات المصنفة.",
+        "heading_en": "Common Pitfalls to Avoid in MENA Ranked Lobbies",
+        "body_en": "Many players fall into the trap of playing purely on impulse rather than strategy, especially in high-tier Crown and Conqueror MENA lobbies where competition is fierce. Avoid dropping into crowded hotspots like Pochinki or Pecado unless your initial landing mechanics are flawless. Maintain disciplined voice communication with your squad, and utilize precise map markers to call out enemy rotations. Remember that patience, intelligent utility usage, and proper zone rotation in final circles remain the definitive recipe for securing the chicken dinner."
+      }
+    ],
+    "faqs": [
+      {
+        "q_ar": "متى سيتم إطلاق تحديث ببجي 4.7 رسمياً؟",
+        "a_ar": "يتم طرح التحديث عادة تدريجياً عبر متجري جوجل بلاي وآبل ستور خلال الأسبوع الجاري، مع فتح الخوادم بالكامل للمشاركين.",
+        "q_en": "When is the official release date for PUBG Mobile 4.7?",
+        "a_en": "The rollout typically hits Google Play and Apple App Store progressively this week, with servers opening up shortly after file verification."
+      },
+      {
+        "q_ar": "هل يؤثر التحديث الجديد على معدل البينج (Ping) في دول الخليج؟",
+        "a_ar": "لا، بل يعمل التحديث على تحسين توجيه البيانات على سيرفرات الشرق الأوسط لضمان استقرار البينج ودعم الاستجابة الفورية.",
+        "q_en": "Will the new update negatively affect ping in GCC countries?",
+        "a_en": "No, the update features optimized routing tables for Middle East servers to help maintain stable, ultra-low ping for regional players."
+      },
+      {
+        "q_ar": "ما هي أفضل طريقة لتنزيل التحديث دون مشاكل مساحة؟",
+        "a_ar": "يُفضل حذف التطبيقات غير المستخدمة وتفريغ مساحة لا تقل عن 5 جيجابايت قبل بدء عملية التحميل لتجنب رسائل الخطأ.",
+        "q_en": "What is the best way to download the update without storage errors?",
+        "a_en": "Clear out at least 5GB of space and remove unused applications prior to downloading to ensure seamless unpacking and file installation."
+      }
+    ],
+    "zh_summary": "本文面向中东地区手游玩家，针对《PUBG Mobile》4.7版本更新推出了全面的实战与优化指南。内容涵盖版本发布时间、MENA服务器网络优化技巧、画质与灵敏度设置表格，以及规避排位赛常见失误的高阶战术，包含3组中英双语FAQ。"
+  },
+  {
     "id": "pubg-mobile-update-4-7-features-uc-guide-2026-12-06",
     "category": "shooter",
     "game": "PUBG Mobile",

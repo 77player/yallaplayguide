@@ -13,6 +13,8 @@
   <link rel="alternate" hreflang="ar" href="https://yallaplayguide.com/tools/sensitivity.html" />
   <link rel="alternate" hreflang="en" href="https://yallaplayguide.com/en/tools/sensitivity.html" />
   <link rel="alternate" hreflang="x-default" href="https://yallaplayguide.com/tools/sensitivity.html" />
+  <link rel="alternate" type="application/rss+xml" title="YallaPlayGuide RSS" href="https://yallaplayguide.com/rss.xml" />
+  
   <!-- AdSense script activates once ADSENSE_CLIENT is set -->
   
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
@@ -33,7 +35,6 @@
         </span>
       </a>
       <nav class="flex items-center gap-1.5 sm:gap-3 text-xs font-bold text-slate-300">
-        <a href="/en/" class="hover:text-amber-400 hidden md:inline">Guides</a>
         <a href="/en/tools/codes.html" class="px-2.5 py-1.5 rounded-lg bg-emerald-500/15 border border-emerald-500/40 text-emerald-300">Redeem Codes</a>
         <a href="/en/tools/sensitivity.html" class="px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 hover:border-amber-400 text-amber-300 hidden sm:inline">Sensitivity</a>
         <a href="/en/tools/topup-calc.html" class="px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 hover:border-emerald-400 text-slate-200 hidden md:inline">Top-Up</a>
@@ -45,92 +46,28 @@
   <main class="max-w-5xl mx-auto px-4 py-7 flex-1 w-full">
     
     <section class="max-w-3xl mx-auto">
-      <div class="inline-block px-3 py-1 rounded-full bg-amber-400/15 border border-amber-400/30 text-amber-300 text-xs font-bold mb-3">
-        FREE INTERACTIVE PRO TOOL
-      </div>
       <h1 class="text-2xl sm:text-4xl font-black text-white mb-2">PUBG Mobile Zero-Recoil Sensitivity Generator (2026)</h1>
-      <p class="text-sm text-slate-400 mb-6">Pick your FPS tier, control style, and primary rifle to get tuned ADS & Gyroscope numbers with 1-click copy.</p>
-
+      <p class="text-sm text-slate-400 mb-6">Pick your FPS tier, control style, and weapon to generate tuned ADS & Gyroscope presets.</p>
       <div class="rounded-2xl bg-slate-900 border border-slate-800 p-5 space-y-4">
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <div>
-            <label class="block text-xs font-bold text-slate-300 mb-1.5">Device FPS</label>
-            <select id="s-fps" class="w-full rounded-xl bg-slate-950 border border-slate-700 px-3 py-2.5 text-sm text-white">
-              <option value="60">60 FPS (Android / iPhone)</option>
-              <option value="90" selected>90 FPS (Flagship)</option>
-              <option value="120">120 FPS (Pro / Gaming Phone)</option>
-              <option value="ipad">iPad / Tablet (90-120 FPS)</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-slate-300 mb-1.5">Playstyle</label>
-            <select id="s-style" class="w-full rounded-xl bg-slate-950 border border-slate-700 px-3 py-2.5 text-sm text-white">
-              <option value="gyro" selected>Full Gyroscope</option>
-              <option value="claw">4-Finger Claw (No Gyro)</option>
-              <option value="thumb">2-Thumb Casual</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-xs font-bold text-slate-300 mb-1.5">Primary Weapon</label>
-            <select id="s-gun" class="w-full rounded-xl bg-slate-950 border border-slate-700 px-3 py-2.5 text-sm text-white">
-              <option value="m416" selected>M416 (5.56mm)</option>
-              <option value="akm">AKM / Beryl (7.62mm)</option>
-              <option value="ump">UMP45 / SMG</option>
-            </select>
-          </div>
+          <select id="s-fps" class="rounded-xl bg-slate-950 border border-slate-700 px-3 py-2.5 text-sm text-white"><option value="60">60 FPS</option><option value="90" selected>90 FPS</option><option value="120">120 FPS</option><option value="ipad">iPad</option></select>
+          <select id="s-style" class="rounded-xl bg-slate-950 border border-slate-700 px-3 py-2.5 text-sm text-white"><option value="gyro" selected>Full Gyro</option><option value="claw">4-Finger Claw</option><option value="thumb">2-Thumb</option></select>
+          <select id="s-gun" class="rounded-xl bg-slate-950 border border-slate-700 px-3 py-2.5 text-sm text-white"><option value="m416" selected>M416</option><option value="akm">AKM / Beryl</option><option value="ump">UMP45</option></select>
         </div>
-
         <div class="overflow-x-auto rounded-xl border border-slate-800 bg-slate-950">
-          <table class="w-full text-xs sm:text-sm">
-            <thead class="bg-slate-900 text-amber-400">
-              <tr>
-                <th class="p-3 text-start">Scope</th>
-                <th class="p-3 text-start">Camera</th>
-                <th class="p-3 text-start">ADS</th>
-                <th class="p-3 text-start">Gyroscope</th>
-              </tr>
-            </thead>
-            <tbody id="s-tbody" class="divide-y divide-slate-800"></tbody>
-          </table>
+          <table class="w-full text-xs sm:text-sm"><thead class="bg-slate-900 text-amber-400"><tr><th class="p-3 text-start">Scope</th><th class="p-3 text-start">Camera</th><th class="p-3 text-start">ADS</th><th class="p-3 text-start">Gyro</th></tr></thead><tbody id="s-tbody" class="divide-y divide-slate-800"></tbody></table>
         </div>
-
-        <div class="p-4 rounded-xl bg-slate-950 border border-emerald-500/30 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <code id="s-summary" class="text-xs text-emerald-300 break-all" dir="ltr"></code>
-          <button id="s-copy" type="button" class="px-4 py-2 rounded-xl bg-amber-400 text-slate-950 font-extrabold text-xs shrink-0">
-            Copy Preset
-          </button>
-        </div>
-        <div id="s-msg" class="text-xs text-emerald-400 font-bold hidden">Copied to clipboard!</div>
       </div>
     </section>
     <script>
-      const BASE = { red: [55, 58, 320], x2: [36, 38, 280], x3: [26, 28, 235], x4: [18, 20, 185], x6: [13, 15, 120] };
-      function calcSens() {
-        const fps = document.getElementById('s-fps').value;
-        const style = document.getElementById('s-style').value;
-        const gun = document.getElementById('s-gun').value;
-        const fpsMul = fps === '120' ? 1.06 : fps === 'ipad' ? 0.88 : fps === '60' ? 0.94 : 1.0;
-        const gunMul = gun === 'akm' ? 1.08 : gun === 'ump' ? 0.95 : 1.0;
-        const adsMul = style === 'gyro' ? 0.92 : style === 'claw' ? 1.12 : 1.0;
-        const gyroOn = style === 'gyro';
-        const rows = [['Red Dot / Holo', BASE.red], ['2x Scope', BASE.x2], ['3x Scope', BASE.x3], ['4x Scope', BASE.x4], ['6x (to 3x)', BASE.x6]];
-        document.getElementById('s-tbody').innerHTML = rows.map(([label, [c, a, g]]) => {
-          const cv = Math.round(c * fpsMul);
-          const av = Math.round(a * fpsMul * gunMul * adsMul);
-          const gv = gyroOn ? Math.round(g * fpsMul * gunMul) + '%' : 'OFF';
-          return `<tr><td class="p-3 font-bold text-white">${label}</td><td class="p-3 text-slate-300">${cv}%</td><td class="p-3 text-amber-300 font-bold">${av}%</td><td class="p-3 text-emerald-400 font-bold">${gv}</td></tr>`;
-        }).join('');
-        document.getElementById('s-summary').textContent =
-          `YallaPlayGuide | ${fps}FPS | ${style.toUpperCase()} | ${gun.toUpperCase()} | RedDot ADS:${Math.round(58*fpsMul*gunMul*adsMul)}% | 3x ADS:${Math.round(28*fpsMul*gunMul*adsMul)}%`;
+      const BASE = { red:[55,58,320], x2:[36,38,280], x3:[26,28,235], x4:[18,20,185], x6:[13,15,120] };
+      function calcS() {
+        const fps = document.getElementById('s-fps').value, st = document.getElementById('s-style').value, g = document.getElementById('s-gun').value;
+        const fm = fps==='120'?1.06:fps==='ipad'?0.88:fps==='60'?0.94:1, gm = g==='akm'?1.08:g==='ump'?0.95:1, am = st==='gyro'?0.92:st==='claw'?1.12:1;
+        document.getElementById('s-tbody').innerHTML = [['Red Dot',BASE.red],['2x',BASE.x2],['3x',BASE.x3],['4x',BASE.x4],['6x',BASE.x6]].map(([l,[c,a,gy]]) =>
+          `<tr><td class="p-3 font-bold text-white">${l}</td><td class="p-3">${Math.round(c*fm)}%</td><td class="p-3 text-amber-300 font-bold">${Math.round(a*fm*gm*am)}%</td><td class="p-3 text-emerald-400 font-bold">${st==='gyro'?Math.round(gy*fm*gm)+'%':'OFF'}</td></tr>`).join('');
       }
-      ['s-fps','s-style','s-gun'].forEach(id => document.getElementById(id).addEventListener('change', calcSens));
-      document.getElementById('s-copy').addEventListener('click', () => {
-        if (navigator.clipboard) navigator.clipboard.writeText(document.getElementById('s-summary').textContent);
-        const m = document.getElementById('s-msg');
-        m.classList.remove('hidden');
-        setTimeout(() => m.classList.add('hidden'), 2000);
-      });
-      calcSens();
+      ['s-fps','s-style','s-gun'].forEach(id => document.getElementById(id).addEventListener('change', calcS)); calcS();
     </script>
   </main>
 
@@ -138,9 +75,9 @@
     <div class="max-w-5xl mx-auto px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
       <div>© 2026 YallaPlayGuide.com · MENA Gaming &amp; Tools</div>
       <div class="flex flex-wrap items-center gap-4 font-semibold">
+        <a href="/rss.xml" class="hover:text-amber-400">RSS</a>
         <a href="/en/tools/codes.html" class="hover:text-emerald-400">Redeem Codes</a>
         <a href="/en/tools/sensitivity.html" class="hover:text-amber-400">Sensitivity</a>
-        <a href="/en/tools/topup-calc.html" class="hover:text-emerald-400">Top-Up</a>
         <a href="/about.html" class="hover:text-white">About</a>
         <a href="/privacy.html" class="hover:text-white">Privacy</a>
         <a href="/terms.html" class="hover:text-white">Terms</a>
