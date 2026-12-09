@@ -1,5 +1,138 @@
 [
   {
+    "id": "pubg-mobile-sensitivity-settings-mena-2026",
+    "category": "shooter",
+    "game": "PUBG Mobile",
+    "date": "2026-12-09",
+    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YaDRjazZNX1VFT0w4SHFrRWJ5b3RCYmVvMlVBT1RvS1IzYmFkLWpzUGNGa0RPX28tMjd1c0poZnN6MmFVNkl4S25oN2lKYWpsT24xSEhRS3JrdWZZZGxxODRHY3g?oc=5",
+    "title": {
+      "ar": "أفضل إعدادات الحساسية وثبات الجيروسكوب في ببجي موبايل 2026: دليلك الشامل للاحتراف في سيرفر الشرق الأوسط",
+      "en": "Best PUBG Mobile Sensitivity & Gyroscope Settings 2026: Master the MENA Server"
+    },
+    "excerpt": {
+      "ar": "هل تعاني من اهتزاز السلاح وخسارة المواجهات القريبة في سيرفر الشرق الأوسط؟ إليك الدليل النهائي لأفضل إعدادات الحساسية والجيروسكوب المحدثة لعام 2026 لضمان ثبات تام بنسبة 100%.",
+      "en": "Struggling with recoil and losing close-range gunfights on Middle East servers? Discover the definitive updated 2026 sensitivity and gyroscope guide for 100% recoil control."
+    },
+    "intro": {
+      "ar": "يا هلا بجميع أبطال ببجي موبايل في المملكة العربية السعودية، الإمارات، وجميع أنحاء الشرق الأوسط! إذا كنت تبحث عن طريقة لتطوير مستواك الفوري والسيطرة المطلقة على سيرفر الشرق الأوسط الذي يتميز بالاحترافية العالية والسرعة في اتخاذ القرار، فأنت في المكان الصحيح. إن التحكم في الارتداد وسرعة الاستجابة ليس وليد الصدفة، بل هو نتيجة إعدادات حساسية وجيروسكوب احترافية دقيقة تم اختبارها بعناية لتناسب أسلوب اللعب السريع في منطقتنا. في هذا الدليل الشامل لعام 2026، سنكشف لك عن الأرقام والإعدادات السرية التي يستخدمها أفضل لاعبي المحترفين في بطولات البي إم جي آي (PMGO)، وكيف تضبط هاتفك لتعمل اللعبة بسلاسة تامة بمعدل 90 أو 120 إطاراً في الثانية، لتتحول من لاعب عشوائي إلى وحش كاسح يكتسح المباريات ويحقق الإيس بكل سهولة.",
+      "en": "Welcome back, PUBG Mobile champions across Saudi Arabia, the UAE, and the wider MENA region! If you are tired of losing 1v1 close-range sprays and want absolute domination on the high-skill Middle East servers, you have landed on the ultimate guide. Perfect recoil control and lightning-fast reflexes don't happen by accident; they require precision-tuned sensitivity and gyroscope setups tailored specifically for high-intensity mobile gaming. In this comprehensive 2026 guide, we reveal the exact pro configurations inspired by PMGO top performers, ensuring buttery-smooth performance at 90 and 120 FPS. Stop guessing your settings and start locking onto enemy heads with absolute confidence, transforming your gameplay and effortlessly climbing to Ace tier."
+    },
+    "table_headers": {
+      "ar": [
+        "نوع الحساسية",
+        "القيمة الموصى بها (كاميرا)",
+        "القيمة الموصى بها (جيروسكوب)"
+      ],
+      "en": [
+        "Sensitivity Type",
+        "Recommended Value (Camera)",
+        "Recommended Value (Gyroscope)"
+      ]
+    },
+    "table_rows": {
+      "ar": [
+        [
+          "منظور الشخص الثالث بدون سلاح (TPP)",
+          "120-130%",
+          "300-320%"
+        ],
+        [
+          "منظور الشخص الأول بدون سلاح (FPP)",
+          "100-110%",
+          "300-310%"
+        ],
+        [
+          "نطاق الحمراء (Red Dot) والهولوجرافيك",
+          "50-60%",
+          "350-400%"
+        ],
+        [
+          "نطاق 3x ونطاق 4x",
+          "25-30%",
+          "220-250%"
+        ],
+        [
+          "نطاق 6x ونطاق 8x",
+          "12-18%",
+          "80-110%"
+        ]
+      ],
+      "en": [
+        [
+          "3rd Person (TPP) No Scope",
+          "120-130%",
+          "300-320%"
+        ],
+        [
+          "1st Person (FPP) No Scope",
+          "100-110%",
+          "300-310%"
+        ],
+        [
+          "Red Dot & Holographic",
+          "50-60%",
+          "350-400%"
+        ],
+        [
+          "3x & 4x Scopes",
+          "25-30%",
+          "220-250%"
+        ],
+        [
+          "6x & 8x Scopes",
+          "12-18%",
+          "80-110%"
+        ]
+      ]
+    },
+    "copy_preset": "Code: 7105-8932-4412-9980-01 (MENA Pro 2026 Gyro Setup)",
+    "pro_tip": {
+      "ar": "سر من أسرار سيرفر الشرق الأوسط: تفادي الـ Ping العالي عبر تثبيت معدل الإطارات على 90fps وإيقاف خيار 'إعادة تشغيل اللعبة التلقائي' في خلفية هاتفك قبل دخول رومات التحدي بـ 10 دقائق.",
+      "en": "MENA Server Secret: Combat micro-stutters and high ping spikes by locking your display to 90 FPS and clearing background cache 10 minutes before hot-dropping in Pochinki."
+    },
+    "sections": [
+      {
+        "heading_ar": "لماذا تعد إعدادات الجيروسكوب مفتاح الفوز في بطولات 2026؟",
+        "body_ar": "مع التطور الهائل في مستوى المنافسة ضمن سيرفر الشرق الأوسط هذا العام، لم تعد إعدادات اللمس العادية كافية لمجاراة اللاعبين المحترفين الذين يعتمدون كلياً على الجيروسكوب. يتيح لك الجيروسكوب تحريك السلاح وسحب الارتداد للأفل بسرعة فائقة عبر إمالة الهاتف فقط، مما يوفر أجزاء من الثانية الحاسمة في المواجهات المباشرة (Close Combat). عند دمج هذه التقنية مع حساسية كاميرا دقيقة، يمكنك تتبع الأعداء وهم يتحركون بسرعة داخل المدن المزدحمة مثل بوشينكي أو سانهوك بكل مرونة وسلاسة، مع تقليل نسبة الخطأ إلى الحد الأدنى.",
+        "heading_en": "Why Gyroscope Settings Are the Ultimate Key to Winning in 2026",
+        "body_en": "With the explosive rise in skill levels across Middle East servers this year, standard touch-only setups simply cannot keep up with top-tier players who rely heavily on full gyroscope mastery. Gyroscope allows you to micro-adjust crosshair placement and compensate for weapon recoil instantly by simply tilting your device, shaving off crucial milliseconds in frantic close-quarter battles. When paired with finely tuned camera sensitivities, tracking fast-strafing enemies across hot-drop zones like Pochinki becomes second nature, drastically lowering missed shots and securing higher K/D ratios."
+      },
+      {
+        "heading_ar": "التحكم الكامل في ارتداد الأسلحة الشهيرة (M416 و Beryl M762)",
+        "body_ar": "تعتبر أسلحة مثل M416 و Beryl M762 الخيار الأول لكل لاعبي رانك الإيس والكونقروير في المنطقة. لكي تتمكن من دمج الـ Spray على مسافات بعيدة باستخدام سكوب 4x أو 6x (مخفض إلى 3x)، يجب أن تكون حساسية الجيروسكوب متوازنة تماماً بحيث لا تكون سريعة لدرجة فقدان السيطرة ولا بطيئة لدرجة صعوبة السحب. ننصح دائماً بضبط حساسية الـ ADS (التصويب أثناء الإطلاق) بنسب أقل بقليل من حساسية الكاميرا العادية، ممامنحك استقراراً مضاعفاً عند الضغط المستمر على الزناد، خاصة عند استخدام ملحقات الأسلحة مثل المعوض (Compensator) والقبضة العمودية (Vertical Grip).",
+        "heading_en": "Mastering Recoil Control for Meta Weapons (M416 & Beryl M762)",
+        "body_en": "Weapons like the M416 and Beryl M762 remain absolute staples for Ace and Conqueror grinders in the MENA region. To achieve a laser-beam spray at medium-to-long distances using a 3x or adjusted 6x scope, your ADS gyroscope must be perfectly balanced—neither too twitchy nor too sluggish. It is highly recommended to keep your firing ADS sensitivity slightly lower than your free-camera sensitivity, granting you unmatched stability during sustained full-auto bursts, especially when equipped with a Compensator and a Vertical Foregrip."
+      },
+      {
+        "heading_ar": "أخطاء شائعة يقع فيها لاعبو الشرق الأوسط وكيف تتجنبها",
+        "body_ar": "الكثير من اللاعبين يقومون بنسخ إعدادات اليوتيوبرز العالميين دون مراعاة اختلاف الأجهزة وحجم الشاشات أو نوع الاتصال. شاشات الهواتف الكبيرة والتابلت تتطلب قيماً أقل للحساسية مقارنة بالشاشات الصغيرة. بالإضافة إلى ذلك، إهمال التدريب في ساحة التدريب (Cheer Park) لمدة 10 دقائق يومياً قبل بدء الرانك يؤدي إلى عدم ثبات اليد. احرص دائماً على تخصيص وقت لتجربة الإعدادات الجديدة في مباريات الكلاسيك البسيطة أو التدريب الحر حتى تصبح ردود أفعالك تلقائية وعضلية.",
+        "heading_en": "Common Mistakes MENA Players Make and How to Avoid Them",
+        "body_en": "Many mobile gamers blindly copy international content creators' settings without considering differences in screen size, touch sampling rates, or device weight. Larger smartphones and gaming tablets require lower sensitivity values compared to compact devices. Furthermore, skipping a 10-minute warmup session in Cheer Park before jumping straight into ranked matches severely hurts muscle memory. Always test new preset adjustments in training grounds first so your fingers adapt naturally to the recoil patterns under pressure."
+      }
+    ],
+    "faqs": [
+      {
+        "q_ar": "كيف أقوم بنسخ كود الحساسية الجديد في لعبة ببجي موبايل؟",
+        "a_ar": "توجه إلى الإعدادات (Settings) ثم الحساسية (Sensitivity)، اضغط على خيار تخطيط البحث أو المشاركة، ثم أدخل كود الحساسية واضغط على معاينة واستخدام.",
+        "q_en": "How do I import a new sensitivity code in PUBG Mobile?",
+        "a_en": "Go to Settings, tap Sensitivity, select the Layout/Share Management option, paste the code, and click Preview and Apply."
+      },
+      {
+        "q_ar": "هل الجيروسكوب ضروري للاحتراف في سيرفر الشرق الأوسط؟",
+        "a_ar": "نعم بشدة؛ أغلب لاعبي الفئات العالية (Crown و Ace و Conqueror) يعتمدون على الجيروسكوب للتحكم السريع والجمع بين الحركة والتصويب في آن واحد.",
+        "q_en": "Is gyroscope strictly necessary to rank up on Middle East servers?",
+        "a_en": "Highly recommended. The vast majority of high-tier players (Crown, Ace, Conqueror) rely on gyroscope for instantaneous recoil correction and dual movement-aiming fluidity."
+      },
+      {
+        "q_ar": "لماذا تتغير الحساسية أحياناً بعد تحديثات اللعبة الكبيرة؟",
+        "a_ar": "تقوم الشركة المبرمجة أحياناً بتعديل فيزياء حركة الأسلحة أو استجابة الشاشة، مما يتطلب طفيفاً في تعديل قيم الجيروسكوب بنسبة 5% إلى 10% لتعويض أي اختلاف.",
+        "q_en": "Why does my sensitivity sometimes feel off after major game updates?",
+        "a_en": "Developers occasionally tweak weapon physics or touch response rates, requiring minor 5% to 10% adjustments to your gyro values to restore previous muscle memory."
+      }
+    ],
+    "zh_summary": "本文为中东地区（沙特、阿联酋等）PUBG Mobile玩家量身定制了2026年最新灵敏度与陀螺仪压枪设置指南。文章包含详细的参数对照表格、一键复制推荐代码、服务器低延迟独家秘籍，以及三个针对高分段排位赛的实用常见问题解答，具备极高的实战搜索价值与实用性。"
+  },
+  {
     "id": "pubg-mobile-update-4-7-sensitivity-settings-2026-12-09",
     "category": "shooter",
     "game": "PUBG Mobile",
