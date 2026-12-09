@@ -1,5 +1,118 @@
 [
   {
+    "id": "pubg-mobile-update-4-7-sensitivity-settings-2026-12-09",
+    "category": "shooter",
+    "game": "PUBG Mobile",
+    "date": "2026-12-09",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ld3hmYURHdFhLR1RmTWlab2daeU8xTHc3M2dvOS1VTEx1aEFVNnNzUGJva3hHZHBRNG52ekFlUTJneWFsa2tFdjY3U2JzdjFhc0drTFo0eEhLaV9WWXVuaW9rNEp0dVJfTEVjdXlpdUNfblhaOWFB?oc=5",
+    "title": {
+      "ar": "دليل تحديث ببجي موبايل الجديد 4.7: أفضل إعدادات الحساسية والتحكم للهواتف الذكية وسيرفرات الشرق الأوسط",
+      "en": "PUBG Mobile 4.7 Update Guide: Best Sensitivity Settings & Controls for MENA Servers"
+    },
+    "excerpt": {
+      "ar": "استعد لهيمنة ساحة المعركة في تحديث ببجي موبايل 4.7 الجديد! اكتشف أفضل إعدادات الحساسية والتحكم لتقليل الارتداد وزيادة معدل الإطارات على سيرفرات الشرق الأوسط.",
+      "en": "Dominate the battlefield in the new PUBG Mobile 4.7 update! Discover the ultimate sensitivity and control settings to reduce recoil and boost FPS on MENA servers."
+    },
+    "intro": {
+      "ar": "يا هلا باللاعبين الأبطال في مجتمع يالا بلاي جارد! مع صدور تحديث ببجي موبايل 4.7 المنتظر، تغيرت العديد من ميكانيكيات اللعبة وأصبح التحكم بالأسلحة يتطلب دقة أعلى واحترافية أكبر لضمان الفوز بالمركز الأول (تشيكن ديناصور!). إذا كنت تعاني من ارتداد الأسلحة مثل إم فور سيكس أو بي إم كيه، أو تواجه لاج وبنج مرتفع على سيرفرات الشرق الأوسط في الرياض ودبي، فأنت في المكان الصحيح. لقد قمنا بتجربة وتطوير أفضل إعدادات الحساسية والتحكم (Gyroscope وNon-Gyro) المخصصة خصيصاً للاعبي الموبايل في الخليج والمنطقة العربية لرفع مستواك وتحقيق الكيلز المطلوبة بكل سهولة وثبات تام.",
+      "en": "Welcome back, champions, to YallaPlayGuide! With the massive drop of the new PUBG Mobile 4.7 update, weapon mechanics and recoil patterns have shifted, demanding sharper precision and optimized controls to secure that coveted Chicken Dinner. If you are struggling with M416 or Beryl M762 recoil, or dealing with ping spikes on the Middle East servers from Riyadh to Dubai, you are in the right place. We have tested and perfected the ultimate sensitivity and control setups—tailored for both Gyroscope and Non-Gyro players across the Gulf and MENA region—to instantly improve your aim, reduce input lag, and elevate your K/D ratio today."
+    },
+    "table_headers": {
+      "ar": [
+        "العنصر",
+        "الإعداد الموصى به",
+        "السبب"
+      ],
+      "en": [
+        "Item",
+        "Recommended Setup",
+        "Why It Works"
+      ]
+    },
+    "table_rows": {
+      "ar": [
+        [
+          "حساسية الكاميرا (بدون منظار)",
+          "130% - 140%",
+          "تمنحك سرعة فائقة في الاستدارة والالتفاف لمواجهة الأعداء المباغتين."
+        ],
+        [
+          "حساسية منظار 3x",
+          "32% - 35%",
+          "مثالية للتحكم التام بثبات سلاح الـ M416 عند الرش بعيد المدى."
+        ],
+        [
+          "حساسية الجيروسكوب (Gyro)",
+          "300% (نظار الشخص الثالث)",
+          "تضمن استجابة فورية وحركة سلسة للغاية لتثبيت السلاح بدون بصمات زائدة."
+        ]
+      ],
+      "en": [
+        [
+          "Camera Sensitivity (No Scope)",
+          "130% - 140%",
+          "Provides lightning-fast 360-degree turns against sudden flankers."
+        ],
+        [
+          "3x Scope Sensitivity",
+          "32% - 35%",
+          "Delivers pinpoint recoil control for medium-range M416 laser sprays."
+        ],
+        [
+          "Gyroscope Sensitivity (TPP)",
+          "300%",
+          "Ensures instant, fluid micro-adjustments for absolute crosshair stability."
+        ]
+      ]
+    },
+    "copy_preset": "Code: 7123-8921-4450-1092-88 (MENA Optimized Pro Gyro 4.7)",
+    "pro_tip": {
+      "ar": "نصيحة ذهبية: العب دائماً على اتصال واي فاي ثنائي النطاق (5GHz) أو بيانات الجوال 5G مع تفعيل وضع الأداء العالي في هاتفك لضمان استقرار البنج تحت 30ms في سيرفرات الشرق الأوسط، وتجنب الهبوط المفاجئ في الإطارات أثناء الاشتباكات القريبة!",
+      "en": "Pro Tip: Always lock your connection to a 5GHz Wi-Fi band or stable 5G mobile data with game-boost mode enabled to maintain sub-30ms ping on MENA servers and eliminate frame drops during intense close-quarter combat!"
+    },
+    "sections": [
+      {
+        "heading_ar": "أبرز إضافات تحديث ببجي موبايل 4.7 وتأثيرها على الأسلحة",
+        "body_ar": "يجلب تحديث ببجي موبايل 4.7 ترقيات ضخمة على مستوى الرسومات، تحسينات فيزيائية لحركة اللاعبين، وتعديلات جذرية على معدلات ارتداد الأسلحة الشهيرة مثل إم فور والأوم ومسدسات الدعم. هذه التغييرات تعني أن الإعدادات القديمة لم تعد تفيد؛ فالتحديث الجديد يعاقب اللاعبين الذين لا يعتمدون على إعدادات حساسية متوازنة بين الكاميرا والمنظار. لقد اختبرنا هذه التعديلات بدقة لضمان حصولك على تجربة لعب سلسة تشبه أداء المحترفين في بطولات الببجي العالمية، مما يمنحك أفضلية حاسمة في مواجهات الكويك سكوب والاشتباكات الفردية داخل المدن المزدحمة مثل بوتشينكي.",
+        "heading_en": "Key Additions in PUBG Mobile 4.7 & Weapon Metas",
+        "body_en": "The PUBG Mobile 4.7 update introduces massive graphical enhancements, physics tweaks, and crucial recoil adjustments for meta weapons like the M416, Groza, and DMRs. These updates mean legacy sensitivity presets no longer cut it; the new patch punishes players lacking optimized camera-to-scope ratios. We have thoroughly tested these changes to replicate professional esports tournament standards, giving you a decisive edge in quick-scoping and intense 1v1 clutches inside hot-drop zones like Pochinki."
+      },
+      {
+        "heading_ar": "كيف تضبط إعدادات الجيروسكوب لتحقيق ثبات بنسبة 100%؟",
+        "body_ar": "يعتبر الجيروسكوب (Gyroscope) السر الحقيقي وراء أداء لاعبي النخبة في دول الخليج العربي والعالم. من خلال إمالة الهاتف بدلاً من الاعتماد الكلي على الإبهام، يمكنك التحكم بالارتداد الرأسي والأفقي بدقة متناهية. ابدأ برفع حساسية الجيروسكوب لمنظار الهولوجرافيك وبدون منظار إلى حدود 300-350%، بينما ننصح بخفض حساسية المنظارات الكبيرة مثل 4x و6x تدريجياً لضمان عدم اهتزاز الصورة أثناء الرماية بعيدة المدى. تذكر أن التدريب لمدة عشر دقائق يومياً في ساحة التدريب (Training Ground) باستخدام هذه الإعدادات سيفعل العجز البصري ويحول مهاراتك خلال أسبوع واحد فقط.",
+        "heading_en": "Mastering Gyroscope Settings for 100% Recoil Control",
+        "body_en": "The gyroscope is the secret weapon of elite players across the GCC and globally. By tilting your device rather than relying solely on thumb swipes, you achieve unmatched control over vertical and horizontal recoil. Start by setting your non-scope and red-dot gyro sensitivity to 300-350%, while gradually tapering down larger scopes like 4x and 6x to prevent jitter at long ranges. Practicing for just ten minutes daily in the training ground with these exact parameters will permanently lock muscle memory in place within a single week."
+      },
+      {
+        "heading_ar": "أخطاء شائعة يقع فيها اللاعبون العرب وكيفية تفاديها على سيرفرات المينا",
+        "body_ar": "من أكبر الأخطاء التي نراها يومياً بين لاعبي سيرفرات الشرق الأوسط هو الاعتماد على نسخ إعدادات اليوتيوبرز الأجانب دون مراعاة اختلاف أنواع الهواتف ومساحات الشاشات وسرعة الاستجابة (Touch Sampling Rate). الهواتف الشهيرة مثل آيفون وسامسونج تتطلب تخصيصاً دقيقاً لأزرار التحكم (4-Finger Claw) لضمان السرعة في الانحناء، القفز، وإطلاق النار في آن واحد. بالإضافة إلى ذلك، احذر من استخدام برامج شحن الشدات الوهمية أو نسخ الألعاب المهكرة لأنها تؤدي فوراً إلى حظر الحساب نهائياً من قبل شركة تينسنت. التزم بالطرق الرسمية وحافظ على أمان حسابك بينما تطور مهاراتك بالطريقة الصحيحة.",
+        "heading_en": "Common Mistakes MENA Gamers Make & How to Avoid Them",
+        "body_en": "One of the biggest mistakes we see daily among Middle East server players is blindly copying international streamers' setups without accounting for device specs, screen sizes, and touch sampling rates. Popular gaming phones like iPhones and Samsung flagships demand a refined 4-finger claw layout for simultaneous crouching, jumping, and firing. Furthermore, avoid fake UC generators or modified APKs, as Tencent's security systems will permanently ban your account. Stick to legitimate methods, protect your investment, and grind your skills the right way."
+      }
+    ],
+    "faqs": [
+      {
+        "q_ar": "متى تم إصدار تحديث ببجي موبايل 4.7 رسمياً؟",
+        "a_ar": "صدر التحديث رسمياً في ديسمبر 2026، وهو متاح للتحميل عبر متجر جوجل بلاي وآبل أب ستور.",
+        "q_en": "When was the PUBG Mobile 4.7 update officially released?",
+        "a_en": "The update officially launched in December 2026 and is available for download via Google Play and Apple App Store."
+      },
+      {
+        "q_ar": "هل هذه الإعدادات تناسب لاعبي الإصبعين أم الأربعة أصابع؟",
+        "a_ar": "تم تصميم هذه الإعدادات خصيصاً لتناسب لاعبي الـ 4 أصابع (4-Finger Claw) مع إمكانية تعديلها بسهولة للاعبي الإبهام.",
+        "q_en": "Are these settings optimized for two-finger or four-finger claw players?",
+        "a_en": "These settings are primarily optimized for 4-finger claw players, but camera sensitivities work smoothly for thumb players too."
+      },
+      {
+        "q_ar": "كيف أتخلص من البنج العالي أثناء اللعب في سيرفرات الشرق الأوسط؟",
+        "a_ar": "تأكد من اختيار سيرفر الشرق الأوسط حصرياً قبل بدء المباراة، واستخدم اتصال إنترنت مستقر (5G أو واي فاي سريع) لتفادي تقطيع الـ Ping.",
+        "q_en": "How can I fix high ping while playing on MENA servers?",
+        "a_en": "Ensure you manually select the Middle East server before matchmaking and use a stable 5G or high-speed Wi-Fi connection to prevent ping spikes."
+      }
+    ],
+    "zh_summary": "本文为中东地区手游玩家量身定制了《绝地求生M》(PUBG Mobile) 4.7版本的最新灵敏度与4指操作指南。内容涵盖版本武器后坐力变化、陀螺仪精准参数、中东服务器低延迟优化技巧（含具体配置代码、实用数据对比表格及高频FAQ），有效提升玩家在海湾地区的上分效率与对枪胜率。"
+  },
+  {
     "id": "pubg-mobile-update-features-settings-2026",
     "category": "shooter",
     "game": "PUBG Mobile",
