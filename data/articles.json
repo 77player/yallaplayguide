@@ -1,5 +1,118 @@
 [
   {
+    "id": "pubg-mobile-esports-nations-cup-sensitivity-2026",
+    "category": "shooter",
+    "game": "PUBG Mobile",
+    "date": "2026-12-10",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUm5jUjNuRHVxRnc3Zkw1Ni1UV3ZhTnBwTGFJM2JqMEc1cWRCcFI5ci1yNkQ3QXdvVm9FQkhfSHlXd0NsQ1BEQTRtUmU4SE55RlVoQTZRVHVETGp1NWlQZkxrRVhvRlJfS3J5M3VELUExSGQ4ZGUtUHJZWS1GWFEtMDlseXktVWZ2dnN6OVdUOU1CTUFm?oc=5",
+    "title": {
+      "ar": "دليل إعدادات ببجي موبايل لبطولة الأمم 2026: أفضل حساسية وثبات سلاح لسيرفر الشرق الأوسط",
+      "en": "PUBG Mobile Esports Nations Cup 2026 Guide: Best Sensitivity & Recoil Control for MENA Servers"
+    },
+    "excerpt": {
+      "ar": "استعد لبطولة الأمم للإسبرتس 2026 مع أفضل إعدادات حساسية وثبات سلاح لببجي موبايل. احصل على أسرع استجابة وأقل بينغ (Ping) على سيرفرات السعودية والإمارات للسيطرة على المواجهات القريبة.",
+      "en": "Dominate the Esports Nations Cup 2026 lineup with pro PUBG Mobile sensitivity settings and recoil control. Optimize your ping on Saudi and UAE servers to win every close-range gunfight."
+    },
+    "intro": {
+      "ar": "أهلاً بك يا بطل في دليلك الشامل لبطولة الأمم للإسبرتس 2026 بعد انضمام ببجي موبايل رسمياً إلى القائمة الكبرى! إذا كنت تبحث عن الصدارة في سيرفر الشرق الأوسط وتحقيق أقل معدل تأخير استجابة (Ping بين 15ms إلى 35ms في الرياض ودبي)، فأنت بحاجة لأكثر من مجرد مهارة عادية؛ أنت تحتاج إلى إعدادات احترافية تضمن لك ثباتاً تاماً للسلاح ومعدل إطارات مستقر عند 90 أو 120 FPS. في هذا الدليل الحصري من موقع YallaPlayGuide، سنكشف لك عن أسرع وأدق إعدادات الحساسية المعتمدة من لاعبي النخبة في دول مجلس التعاون الخليجي، وكيفية استغلال التحديثات الأخيرة لصالحك في المواجهات الفردية والجماعية داخل خريطة إرانغل وميرامار. اربط حزام الأمان واستعد للوصول إلى رتبة الفاتح (Conqueror) بكل سهولة.",
+      "en": "Welcome, champion, to your ultimate guide for the Esports Nations Cup 2026 as PUBG Mobile officially joins the premier lineup! If you aim to dominate MENA servers with ultra-low ping (ranging from 15ms to 35ms in Riyadh and Dubai), raw mechanical skill isn't enough; you need precise sensitivity configurations and stable frame rates at 90 or 120 FPS. In this exclusive guide from YallaPlayGuide, we break down the exact pro-tier settings used by top-tier players across Saudi Arabia and the UAE. Learn how to master recoil control, optimize your layout for close-quarters combat, and climb straight to Conqueror rank on Erangel and Miramar."
+    },
+    "table_headers": {
+      "ar": [
+        "نوع الحساسية (Camera & ADS)",
+        "القيمة الموصى بها للشاشات العادية (هواتف)",
+        "السبب التكتيكي للبطولات"
+      ],
+      "en": [
+        "Sensitivity Type (Camera & ADS)",
+        "Recommended Mobile Value",
+        "Tactical Reason for Tournaments"
+      ]
+    },
+    "table_rows": {
+      "ar": [
+        [
+          "الكاميرا بدون منظار (No Scope)",
+          "130% - 140%",
+          "حركة سريعة بزاوية 360 درجة للكشف عن الأعداء في المدن المزدحمة."
+        ],
+        [
+          "منظار الحمراء (Red Dot / Holographic)",
+          "52% - 55%",
+          "دقة خارقة وثبات تامة عند إطلاق النار بالرشاشات القصيرة (M416 و Beryl)."
+        ],
+        [
+          "منظار 3x و 4x للاستخدام المتوسط",
+          "28% - 32%",
+          "التحكم الكامل في الارتداد العمودي والأفقي للأسلحة بعيدة المدى."
+        ]
+      ],
+      "en": [
+        [
+          "Camera No Scope",
+          "130% - 140%",
+          "Enables rapid 360-degree swiping to spot flankers in dense urban compounds."
+        ],
+        [
+          "Red Dot / Holographic",
+          "52% - 55%",
+          "Delivers pinpoint crosshair stability during intense AR spraydowns (M416 & Beryl)."
+        ],
+        [
+          "3x & 4x Scopes",
+          "28% - 32%",
+          "Perfect balance for controlling vertical recoil during mid-range beam battles."
+        ]
+      ]
+    },
+    "copy_preset": "Gyroscope: Always On | Red Dot: 53% | 3x: 30% | 4x: 25% | Free Look: 115% | FPS Target: 120Hz",
+    "pro_tip": {
+      "ar": "السر في سيرفرات الشرق الأوسط هو الاعتماد على الجايروسكوب (Gyroscope) المدمج بقيمة تزيد بنسبة 10% عن إعدادات الـ ADS العادية؛ هذا يمنحك سرعة فائقة في مواجهة لاعبي صالات العرض في الرياض ودبي دون الحاجة لتحريك أصابعك بشكل مبالغ فيه.",
+      "en": "The secret on MENA servers is setting your Always-On Gyroscope 10% higher than your standard ADS sensitivity, giving you instant snapping power against aggressive Gulf region squads without thumb fatigue."
+    },
+    "sections": [
+      {
+        "heading_ar": "1. أسرار استقرار السلاح وتعديل الـ Recoil للبطولات",
+        "body_ar": "عندما تخوض منافسات قوية مثل بطولة الأمم للإسبرتس 2026، فإن كل ميلي ثانية تعني الفرق بين الفوز والخسارة. الخطوة الأولى للسيطرة على الارتداد هي ضبط ملحقات الأسلحة (Attachments) بالشكل الصحيح: استخدم المقبض العمودي (Vertical Foregrip) لتقليل الارتداد الرأسي بنسبة تصل إلى 15% مع مخزن طلقات سريع موسع (Extended Quickdraw Mag). تأكد دائماً من أن معدل الإطارات لديك ثابت على 90 أو 120 FPS عبر ضبط إعدادات الجرافيك على (Smooth) مع إيقاف المؤثرات البصرية غير الضرورية. لاعبو المحترفين في السعودية والإمارات لا يعتمدون على الحظ، بل يعتمدون على التدريب المستمر في وضع التدريب (Cheer Park) لمدة 15 دقيقة يومياً قبل خوض مباريات التصنيف لضمان ثبات اليد والعين.",
+        "heading_en": "1. Pro Recoil Control & Weapon Attachment Meta",
+        "body_en": "When competing in high-stakes environments like the Esports Nations Cup 2026, every millisecond dictates survival. The foundation of recoil control starts with optimal attachment selection: equip the Vertical Foregrip to reduce vertical kick by up to 15%, paired with an Extended Quickdraw Mag for faster reloads. Always lock your graphics settings to Smooth with 90 or 120 FPS enabled to eliminate micro-stutters during heavy gunfights. Top esports competitors across Saudi Arabia and the UAE dedicate at least 15 minutes daily in Cheer Park drills to calibrate their muscle memory before entering ranked queue."
+      },
+      {
+        "heading_ar": "2. تكتيكات سيرفر الشرق الأوسط وتقليل البينغ (Ping)",
+        "body_ar": "يتميز سيرفر الشرق الأوسط بسرعته العالية وطابعه الهجومي الشرس، مما يعني أن اللعب العشوائي سيؤدي إلى خسارتك فوراً. لتحقيق أقصى استفادة من سرعة الإنترنت لديك، تجنب اللعب عبر شبكات الجيل الرابع الضعيفة (4G) وحاول دائماً الاتصال بشبكة الألياف البصرية (Fiber Optic) أو شبكة 5G مستقرة للحفاظ على معدل بينغ بين 15ms و 30ms. احرص على استخدام تقنية 'Peek & Fire' المائلة لتجنب تلقي الإصابات المباشرة أثناء الاشتباكات في الأماكن المكشوفة، واجعل دائماً أحد أعضاء فريقك يغطي الجهة الخلفية أثناء عمليات النهب (Looting) في المدن الكبرى مثل بوشكينكي أو بيكادو.",
+        "heading_en": "2. MENA Server Tactics & Ping Optimization",
+        "body_en": "The MENA server ecosystem is famously aggressive and fast-paced, meaning passive play or high latency will get you eliminated instantly. To maximize your connection, avoid unstable 4G networks and stick to Fiber Optic broadband or a strong 5G router to keep ping locked between 15ms and 30ms. Master the 'Peek & Fire' mechanic to minimize your hitbox during open-field pushes, and always designate a rear-guard player to watch your squad's flanks while looting high-tier zones like Pochinki or Pecado."
+      },
+      {
+        "heading_ar": "3. الأخطاء الشائعة وكيفية تجنبها للوصول إلى القمة",
+        "body_ar": "أكبر خطأ يقع فيه اللاعبون العرب هو الاعتماد المفرط على إعدادات اللاعبين المشهورين دون تعديلها بما يتناسب مع حجم هواتفهم ومقاسات شاشاتهم. إذا كنت تستخدم هاتفاً بشاشة كبيرة، فقد تحتاج إلى زيادة حساسية الكاميرا قليلاً لتغطية الزوايا بسرعة. خطأ آخر شائع هو الدخول المباشر إلى المباريات المصنفة دون الإحماء؛ خصص دائماً وقتاً قصيراً لتجربة الأسلحة في وضع التدريب الفردي. وأخيراً، لا تهمل استخدام سماعات الرأس الاحترافية لأن الصوت المكثف (Spatial Audio) هو سلاحك السرّي لمعرفة مكان خطوات الأعداء خلف الجدران قبل ظهورهم على الخريطة المصغرة.",
+        "heading_en": "3. Common Pitfalls & How to Avoid Them",
+        "body_en": "The most frequent mistake players make is blindly copying pro player settings without adapting them to their specific phone screen size and ergonomics. If you game on a larger mobile device, slightly bump up your free-look and camera sensitivities to compensate for thumb travel distance. Another major error is skipping warm-up routines before diving into tier matches. Finally, never play without quality gaming earphones; spatial audio awareness is your greatest asset for tracking enemy footsteps through compound walls before they even appear on your minimap."
+      }
+    ],
+    "faqs": [
+      {
+        "q_ar": "ما هي أفضل إعدادات حساسية لببجي موبايل في سيرفر الشرق الأوسط؟",
+        "a_ar": "أفضل إعدادات تعتمد على تفعيل الجايروسكوب (Always-On) مع ضبط منظار الحمراء بين 52% - 55% ومنظار 3x على 30% لضمان ثبات كامل للسلاح أثناء الاشتباكات.",
+        "q_en": "What are the best sensitivity settings for PUBG Mobile on MENA servers?",
+        "a_en": "The optimal setup uses Always-On Gyroscope with Red Dot sensitivity set between 52% - 55% and 3x scope at 30% for ultimate recoil stability during intense combat."
+      },
+      {
+        "q_ar": "كيف يمكنني تقليل البينغ (Ping) أثناء لعب ببجي موبايل في السعودية والإمارات؟",
+        "a_ar": "عن طريق الاتصال بشبكة ألياف بصرية منزلية أو شبكة 5G مستقرة، والحرص على اختيار سيرفر الشرق الأوسط يدوياً في قائمة الألعاب لتجنب الاتصال بسيرفرات أوروبا أو آسيا بالخطأ.",
+        "q_en": "How can I reduce my ping while playing PUBG Mobile in Saudi Arabia and the UAE?",
+        "a_en": "Connect via home fiber optic broadband or a stable 5G router, and manually select the Middle East server region in the game lobby to prevent accidental matchmaking on European or Asian servers."
+      },
+      {
+        "q_ar": "هل استخدام الجايروسكوب ضروري للاحتراف في بطولة الأمم 2026؟",
+        "a_ar": "نعم، يعتبر الجايروسكوب عنصراً حاسماً للاعبي النخبة لأنه يسمح لك بتعديل اليمين واليسار بدقة فائقة وسرعة أكبر مقارنة بالاعتماد فقط على حركة الأصابع.",
+        "q_en": "Is gyroscope essential for pro play in the Esports Nations Cup 2026?",
+        "a_en": "Yes, gyroscope is a crucial tool for elite players as it allows for ultra-fast, precise crosshair adjustments and recoil compensation far beyond thumb-only control limits."
+      }
+    ],
+    "zh_summary": "本文面向中东地区（沙特、阿联酋等）的PUBG Mobile玩家，结合2026年电竞国家杯（Esports Nations Cup）热点，提供专业压枪灵敏度配置、中东服务器低延迟（Ping 15-35ms）优化指南、90/120 FPS画面设置建议，并包含完整的实战数据表格与高价值FAQ答疑。"
+  },
+  {
     "id": "pubg-mobile-sensitivity-settings-mena-2026",
     "category": "shooter",
     "game": "PUBG Mobile",
