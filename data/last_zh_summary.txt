@@ -1,5 +1,5 @@
 ### 今日自动生成高价值攻略：PUBG Mobile
 
-- **英文标题**：PUBG Mobile Esports Nations Cup 2026 Guide: Best Sensitivity & Recoil Control for MENA Servers
-- **阿语标题**：دليل إعدادات ببجي موبايل لبطولة الأمم 2026: أفضل حساسية وثبات سلاح لسيرفر الشرق الأوسط
-- **中文摘要**：本文面向中东地区（沙特、阿联酋等）的PUBG Mobile玩家，结合2026年电竞国家杯（Esports Nations Cup）热点，提供专业压枪灵敏度配置、中东服务器低延迟（Ping 15-35ms）优化指南、90/120 FPS画面设置建议，并包含完整的实战数据表格与高价值FAQ答疑。
+- **英文标题**：PUBG Mobile 4.7 Update Guide: Best Sensitivity, Settings & MENA Server Tactics
+- **阿语标题**：دليلك الشامل لتحديث ببجي موبايل 4.7: أفضل إعدادات الحساسية والتحكم للسيرفرات العربية
+- **中文摘要**：本文为中东地区（沙特、阿联酋等）手游玩家量身定制了PUBG Mobile（绝地求生M）4.7版本更新攻略。内容涵盖版本前瞻、最适合中东服务器的高帧率（90/120 FPS）设置、陀螺仪与压枪灵敏度对照表、规避封号与上分误区，以及FAQ与实战Pro Tip，兼具极高的搜索实用价值与SEO转化率。

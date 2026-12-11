@@ -1,5 +1,118 @@
 [
   {
+    "id": "pubg-mobile-4-7-update-mena-guide-2026",
+    "category": "shooter",
+    "game": "PUBG Mobile",
+    "date": "2026-12-11",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ld3hmYURHdFhLR1RmTWlab2daeU8xTHc3M2dvOS1VTEx1aEFVNnNzUGJva3hHZHBRNG52ekFlUTJneWFsa2tFdjY3U2JzdjFhc0drTFo0eEhLaV9WWXVuaW9rNEp0dVJfTEVjdXlpdUNfblhaOWFB?oc=5",
+    "title": {
+      "ar": "دليلك الشامل لتحديث ببجي موبايل 4.7: أفضل إعدادات الحساسية والتحكم للسيرفرات العربية",
+      "en": "PUBG Mobile 4.7 Update Guide: Best Sensitivity, Settings & MENA Server Tactics"
+    },
+    "excerpt": {
+      "ar": "استعد لتحديث ببجي موبايل 4.7 القادم بأفضل إعدادات الحساسية والتحكم المخصصة للاعبي الخليج والشرق الأوسط. احصل على أفضل أداء وثبات للسلاح لرفع تقييمك إلى الفاتح بكل سهولة.",
+      "en": "Master the PUBG Mobile 4.7 update with our ultimate guide to sensitivity, zero recoil controls, and MENA server ping optimization. Elevate your gameplay and push to Conqueror tier."
+    },
+    "intro": {
+      "ar": "يا هلا والله بلاعبي ببجي موبايل في المملكة العربية السعودية، الإمارات، وكل بلدان الشرق الأوسط! مع اقتراب موعد إطلاق تحديث ببجي 4.7 الجديد، يحتاج كل بطل يبحث عن لقب 'الفاتح' (Conqueror) إلى تعديل إعداداته بدقة لضمان التفوق في المواجهات القريبة والبعيدة. نعرف تماماً التحديات التي تواجهونها على سيرفر الشرق الأوسط من حيث سرعة الاستجابة والبنغ، ولذلك جهزنا لكم في YallaPlayGuide دليلاً تفصيلياً يغطي كل جديد في هذا التحديث الضخم. من تحسينات الأداء، ومعدل الإطارات 90 و120 FPS، وحتى أفضل إعدادات الجيروسكوب وتثبيت السلاح، سنضعكم في صدارة ساحة المعركة اليوم قبل بكره. لا عذر بعد اليوم للخسارة في المواجهات الفردية، اربطوا الأحزمة وتعالوا نستعرض التفاصيل الكاملة.",
+      "en": "Welcome back, mobile gaming legends from Saudi Arabia, the UAE, and across the MENA region! With the highly anticipated PUBG Mobile 4.7 update rolling out, every aspiring Conqueror needs to fine-tune their controls and sensitivity settings to dominate the battlegrounds. We understand the unique demands of playing on Middle Eastern servers—where every millisecond of ping and frame stability dictates who survives the hot drop. Here at YallaPlayGuide, we have crafted the definitive tactical breakdown for version 4.7. From unlocking stable 90/120 FPS performance to dialing in your gyroscope and recoil control, this guide gives you the competitive edge needed to wipe squads in Pochinki or Livik. Gear up, adjust your layout, and let's claim that chicken dinner!"
+    },
+    "table_headers": {
+      "ar": [
+        "العنصر",
+        "الإعداد الموصى به",
+        "السبب"
+      ],
+      "en": [
+        "Item",
+        "Recommended Setup",
+        "Why It Works"
+      ]
+    },
+    "table_rows": {
+      "ar": [
+        [
+          "حساسية الكاميرا (بدون منظار)",
+          "125% - 130%",
+          "تمنحك حركة سريعة وسلسة للاستطلاع ورؤية الأعداء المباغتين."
+        ],
+        [
+          "حساسية الجيروسكوب (منظار 3x)",
+          "32% - 35%",
+          "توفر توازناً مثالياً لتثبيت أسلحة الـ M416 والـ Beryl عند الرش بعيد المدى."
+        ],
+        [
+          "معدل الإطارات (FPS)",
+          "90 أو 120 FPS",
+          "يقلل التأخير (Input Lag) ويضمن استجابة فورية لأوامر الإطلاق على شاشات الهاتف الحديثة."
+        ]
+      ],
+      "en": [
+        [
+          "Camera Sensitivity (No Scope)",
+          "125% - 130%",
+          "Ensures fast, fluid 360-degree awareness during hot drops."
+        ],
+        [
+          "Gyroscope Sensitivity (3x Scope)",
+          "32% - 35%",
+          "Delivers optimal recoil control for mid-range AR sprays with M416."
+        ],
+        [
+          "Frame Rate (FPS)",
+          "90 or 120 FPS",
+          "Reduces input lag and grants instant response times during intense firefights."
+        ]
+      ]
+    },
+    "copy_preset": "Gyro: 3x 33%, RedDot 50%, M416 Compensator + Tact Stock, 120 FPS Enabled",
+    "pro_tip": {
+      "ar": "في سيرفر الشرق الأوسط، احرص دائماً على اللعب باتصال Wi-Fi مستقر بتردد 5GHz أو شبكة 5G مع الحفاظ على البنغ تحت 40ms، واستخدم تقنية الـ Peek & Fire مع انحناء الجسم لتصعيب مهمة القناصة ضدك.",
+      "en": "On MENA servers, always lock in a stable 5GHz Wi-Fi or 5G connection keeping your ping under 40ms, and combine Quick Scope with Peek & Fire lean mechanics to drastically reduce your hitbox."
+    },
+    "sections": [
+      {
+        "heading_ar": "ما الجديد في تحديث ببجي موبايل 4.7؟",
+        "body_ar": "يأتي تحديث ببجي موبايل 4.7 بمجموعة ضخمة من التحسينات التي تركز بشكل أساسي على تجربة اللعب الجماعي وتحسين الأداء البصري على الهواتف الذكية الشهيرة في أسواق الخليج مثل آيفون وسامسونج وشاومي. يتضمن التحديث الجديد خرائط معدلة ومناطق لوبي تفاعلية جديدة تمنح اللاعبين جوائز حصرية. كما تم تحسين محرك اللعبة لتقليل استهلاك البطارية والتحكم في حرارة الهاتف أثناء جلسات اللعب الطويلة في أجواء الصيف. ركز المطورون هذا الموسم على إعادة توازن بعض الأسلحة الشهيرة مثل الـ M416 والـ Shotguns لضمان عدالة المواجهات المباشرة (Close Quarters Combat). من الضروري تحميل التحديث مباشرة عبر المتاجر الرسمية (App Store وGoogle Play) أو موقع Midasbuy لضمان الأمان وتجنب النسخ غير الرسمية التي تعرض حسابك للحظر.",
+        "heading_en": "What's New in the PUBG Mobile 4.7 Update?",
+        "body_en": "The PUBG Mobile 4.7 update introduces a massive wave of optimization focused heavily on competitive gameplay and visual fidelity across flagship smartphones popular in the UAE and Saudi markets like iPhone, Samsung, and Xiaomi. This patch features redesigned map elements, dynamic interactive hubs, and exclusive seasonal rewards. Crucially, the developers have overhauled the rendering engine to mitigate thermal throttling and battery drain during extended gaming sessions. Weapon balancing has also received significant attention, tweaking the recoil patterns of fan favorites like the M416 and various shotguns to make close-quarters combat fairer and more skill-based. Ensure you update directly through official channels like the App Store, Google Play, or Midasbuy to protect your account from security risks."
+      },
+      {
+        "heading_ar": "أفضل إعدادات الحساسية والتحكم لضمان ثبات السلاح",
+        "body_ar": "السر الحقيقي خلف لاعبي الفاتح والبطولات الكبرى في المنطقة ليس السرعة فقط، بل الدقة المتناهية في التحكم بسلاح الـ M416 وBeryl M762 باستخدام الجيروسكوب. ننصح بتفعيل الحساسية المخصصة لكل منظار على حدة؛ فمنظار Red Dot يجب أن يتراوح بين 50% إلى 55% لمنع اهتزاز الشاشة المفاجئ، بينما منظار 3x يحتاج إلى حساسية جيروسكوب دقيقة بنحو 33% لضمان ضربات رأس قاتلة من مسافات متوسطة. كما أن استخدام زر إطلاق النار المزدوج (Split Controls) يساعدك على الحركة والانحناء (Jiggle Peak) في نفس الوقت بدون أخطاء. جرب هذه الإعدادات في ساحة التدريب (Training Grounds) لمدة 15 دقيقة يومياً قبل دخول أي مباراة تصنيف (Ranked Match) لملاحظة الفرق الواضح في نسبة الإصابات والثبات المطلق.",
+        "heading_en": "Mastering Sensitivity and Recoil Control for Absolute Accuracy",
+        "body_en": "The true secret behind Conqueror players and regional esports competitors isn't just raw reflexes—it's absolute mastery over recoil using custom sensitivity configurations. We recommend setting your Red Dot scope sensitivity between 50% and 55% to eliminate sudden crosshair jitter, while keeping your 3x scope gyroscope locked around 33% for pinpoint accuracy during mid-range AR sprays. Additionally, splitting your fire buttons allows you to execute fluid jiggle-peeking maneuvers without sacrificing your movement speed. Spend at least 15 minutes in the Cheer Park training grounds practicing these exact numbers before jumping into ranked matches to build consistent muscle memory."
+      },
+      {
+        "heading_ar": "أخطاء شائعة تجنبها للوصول إلى فئة الفاتح في سيرفر MENA",
+        "body_ar": "يقع العديد من اللاعبين في فخ الهبوط العشوائي (Hot Drop) في مناطق مزدحمة مثل بوكينكي بدون تأمين لوت أولي، مما يؤدي إلى خسارة نقاط التقييم (Minus) بشكل سريع ومتكرر. في سيرفر الشرق الأوسط، تتميز المباريات بالسرعة العالية والمواجهات الشرسة، ولذلك فإن استراتيجية البقاء تتطلب التوازن بين جمع العتاد الذكي والتنقل الآمن باستخدام المركبات المصفحة. تجنب الاعتماد على البرامج الوهمية أو تطبيقات شحن الشدات غير المرخصة مثل روابط ميديا فاير المشبوهة، فشركة Tencent تمتلك أنظمة حماية قوية جداً (Anti-Cheat) تحظر الحسابات نهائياً خلال ثوانٍ. استثمر وقتك في اللعب الجماعي مع فريق متفاهم يمتلك وسائط اتصال صوتية واضحة، وركز على حصد نقاط البقاء والقتل المتوازن لضمان صعود سلس ومضمون نحو قمة الترتيب.",
+        "heading_en": "Common Pitfalls to Avoid When Pushing to Conqueror on MENA Servers",
+        "body_en": "Many players fall into the trap of reckless hot-dropping into high-traffic zones like Pochinki without securing preliminary loot, resulting in devastating rating deductions. MENA servers are notoriously aggressive and fast-paced, meaning your survival strategy must balance smart looting with safe rotational driving. Avoid third-party modded APKs or unverified UC generators circulating online, as Tencent's robust anti-cheat system issues permanent hardware and account bans instantly. Instead, invest your time into playing with a reliable squad featuring clear voice comms, prioritizing smart positioning and survival placement points for a steady, secure climb to the top of the leaderboard."
+      }
+    ],
+    "faqs": [
+      {
+        "q_ar": "متى موعد نزول تحديث ببجي موبايل 4.7 رسمياً؟",
+        "a_ar": "يتم طرح التحديث تدريجياً عبر المتاجر الرسمية خلال الأسبوع الحالي، ويمكنك التحقق من توفره عبر متجر التطبيقات لهاتفك أو من خلال موقع Midasbuy.",
+        "q_en": "When is the official release date for the PUBG Mobile 4.7 update?",
+        "a_en": "The update rolls out gradually across official app stores this week. You can check for availability directly via the App Store, Google Play, or Midasbuy."
+      },
+      {
+        "q_ar": "هل تؤثر إعدادات الحساسية على أداء البنغ في سيرفر الشرق الأوسط؟",
+        "a_ar": "لا، إعدادات الحساسية تتعلق فقط باستجابة الشاشة والجيروسكوب ولا علاقة لها بالبنغ، لكن استخدام جودة رسومات متوسطة (Smooth) مع أقصى إطارات يساعد في تحسين سلاسة اللعب رغم تذبذب الشبكة أحياناً.",
+        "q_en": "Do sensitivity settings affect ping performance on MENA servers?",
+        "a_en": "No, sensitivity settings only affect touch and gyroscope response. However, running 'Smooth' graphics with maximum frame rates helps maintain visual fluidity despite minor network fluctuations."
+      },
+      {
+        "q_ar": "ما هي أفضل طريقة لشحن شدات PUBG UC بأمان في السعودية والإمارات؟",
+        "a_ar": "أفضل وأضمن طريقة رسمية لشحن الشدات هي عبر الموقع الرسمي المعتمد Midasbuy باستخدام طرق الدفع المحلية الموثوقة مثل بطاقات مدى، Apple Pay، أو بطاقات الائتمان لتجنب عمليات النصب.",
+        "q_en": "What is the safest way to top up PUBG UC in Saudi Arabia and the UAE?",
+        "a_en": "The safest and most official method is through Midasbuy using trusted local payment options like Mada, Apple Pay, or credit cards to protect your account and personal data."
+      }
+    ],
+    "zh_summary": "本文为中东地区（沙特、阿联酋等）手游玩家量身定制了PUBG Mobile（绝地求生M）4.7版本更新攻略。内容涵盖版本前瞻、最适合中东服务器的高帧率（90/120 FPS）设置、陀螺仪与压枪灵敏度对照表、规避封号与上分误区，以及FAQ与实战Pro Tip，兼具极高的搜索实用价值与SEO转化率。"
+  },
+  {
     "id": "pubg-mobile-esports-nations-cup-sensitivity-2026",
     "category": "shooter",
     "game": "PUBG Mobile",

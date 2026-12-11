@@ -1,26 +1,26 @@
 [
   {
     "game": "PUBG Mobile",
-    "code": "Check official PUBG Mobile redemption center for PMGC 2026 rewards",
-    "reward_ar": "تحقق من مركز الاسترداد الرسمي لـ PUBG Mobile لمعرفة مكافآت بطولة PMGC 2026",
-    "reward_en": "Check the official PUBG Mobile redemption center for PMGC 2026 rewards",
+    "code": "Check official PUBG Mobile MOG Portal for active event codes",
+    "reward_ar": "تحقق من بوابة الاسترداد الرسمية للعبة ببجي موبايل للحصول على المكافآت المتاحة",
+    "reward_en": "Check the official PUBG Mobile redemption portal for available rewards",
     "redeem_url": "https://www.pubgmobile.com/redeem",
-    "updated": "2026-12-10"
+    "updated": "2026-12-11"
   },
   {
     "game": "Free Fire",
-    "code": "Visit Free Fire Rewards Redemption site for active codes",
-    "reward_ar": "قم بزيارة موقع استرداد المكافآت لـ Free Fire لمعرفة الأكواد النشطة",
-    "reward_en": "Visit the Free Fire Rewards Redemption site for active codes",
+    "code": "Check official Free Fire Rewards Redemption site for updates",
+    "reward_ar": "تحقق من موقع استرداد مكافآت فري فاير الرسمي للتحديثات",
+    "reward_en": "Check the official Free Fire Rewards Redemption site for updates",
     "redeem_url": "https://reward.ff.garena.com/",
-    "updated": "2026-12-10"
+    "updated": "2026-12-11"
   },
   {
     "game": "Whiteout Survival",
-    "code": "Visit Whiteout Survival gift code portal for latest events",
-    "reward_ar": "قم بزيارة بوابة أكواد الهدايا لـ Whiteout Survival لمعرفة أحدث الفعاليات",
-    "reward_en": "Visit the Whiteout Survival gift code portal for the latest events",
+    "code": "Check official Whiteout Survival gift code portal for active events",
+    "reward_ar": "تحقق من بوابة اكواد الهدايا الرسمية للعبة وايت أوت سورفايفل للاستفادة من الفعاليات النشطة",
+    "reward_en": "Check the official Whiteout Survival gift code portal for active events",
     "redeem_url": "https://wos-giftcode.centurygame.com/",
-    "updated": "2026-12-10"
+    "updated": "2026-12-11"
   }
 ]
