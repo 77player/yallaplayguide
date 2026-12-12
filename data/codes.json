@@ -1,26 +1,26 @@
 [
   {
     "game": "PUBG Mobile",
-    "code": "Check official PUBG Mobile MOG Portal for active event codes",
-    "reward_ar": "تحقق من بوابة الاسترداد الرسمية للعبة ببجي موبايل للحصول على المكافآت المتاحة",
-    "reward_en": "Check the official PUBG Mobile redemption portal for available rewards",
+    "code": "Check official PUBG Mobile redemption portal for active PMGC 2026 codes",
+    "reward_ar": "تحقق من بوابة الاسترداد الرسمية لـ PUBG Mobile للحصول على مكافآت نهائيات PMGC 2026",
+    "reward_en": "Check the official PUBG Mobile redemption portal for PMGC 2026 finals rewards",
     "redeem_url": "https://www.pubgmobile.com/redeem",
-    "updated": "2026-12-11"
+    "updated": "2026-12-12"
   },
   {
     "game": "Free Fire",
-    "code": "Check official Free Fire Rewards Redemption site for updates",
-    "reward_ar": "تحقق من موقع استرداد مكافآت فري فاير الرسمي للتحديثات",
-    "reward_en": "Check the official Free Fire Rewards Redemption site for updates",
+    "code": "Visit the official Free Fire rewards site for active December 2026 codes",
+    "reward_ar": "قم بزيارة موقع مكافآت Free Fire الرسمي للاطلاع على الرموز النشطة",
+    "reward_en": "Visit the official Free Fire rewards site for active codes",
     "redeem_url": "https://reward.ff.garena.com/",
-    "updated": "2026-12-11"
+    "updated": "2026-12-12"
   },
   {
     "game": "Whiteout Survival",
-    "code": "Check official Whiteout Survival gift code portal for active events",
-    "reward_ar": "تحقق من بوابة اكواد الهدايا الرسمية للعبة وايت أوت سورفايفل للاستفادة من الفعاليات النشطة",
-    "reward_en": "Check the official Whiteout Survival gift code portal for active events",
+    "code": "Visit the official Whiteout Survival gift code portal for active December 2026 rewards",
+    "reward_ar": "قم بزيارة بوابة رموز الهدايا الرسمية لـ Whiteout Survival للحصول على المكافآت النشطة",
+    "reward_en": "Visit the official Whiteout Survival gift code portal for active rewards",
     "redeem_url": "https://wos-giftcode.centurygame.com/",
-    "updated": "2026-12-11"
+    "updated": "2026-12-12"
   }
 ]
