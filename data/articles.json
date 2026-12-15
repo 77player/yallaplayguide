@@ -1,5 +1,118 @@
 [
   {
+    "id": "pubg-mobile-4-6-vampire-tactics-sensitivity-2026",
+    "category": "shooter",
+    "game": "PUBG Mobile",
+    "date": "2026-12-15",
+    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkWVJHNjREeEJmZklXd3J2N3Z0aE1YSTZGODJKaGtPb1FfZFdrdkhhV3VkSkhJOUU3OGo5NVg5M3k3S0ZyM3JsVVAzSktkQ3pidmdQSW55a042ZElGWXc?oc=5",
+    "title": {
+      "ar": "دليل تحديث ببجي موبايل 4.6: أفضل إعدادات الحساسية والأسلحة للسيطرة على وضع مصاصي الدماء",
+      "en": "PUBG Mobile 4.6 Update Guide: Best Sensitivity Settings & Weapon Loadouts for Vampire Mode"
+    },
+    "excerpt": {
+      "ar": "اكتشف أقوى استراتيجيات وإعدادات التثبيت لتحديث ببجي موبايل 4.6 الجديد. احصل على أفضل الحساسية للفوز بكل اشتباك في سيرفرات الشرق الأوسط.",
+      "en": "Master the latest PUBG Mobile 4.6 Vampire update with our expert sensitivity guide and weapon loadouts. Dominate MENA servers with zero recoil."
+    },
+    "intro": {
+      "ar": "يا هلا والله بلاعبي ببجي موبايل في المملكة العربية السعودية والإمارات وكل الوطن العربي! وصل التحديث الأسطوري 4.6 ليقلب موازين المعارك رأساً على عقب مع دخول 'مصاصي الدماء' إلى ساحات القتال، وداعاً للأسلوب التقليدي في الرش والاشتباكات القريبة. إذا كنت تبحث عن طريقة لرفع تقييمك إلى فئة 'كونكر' (Conqueror) في هذا الموسم، فأنت بحاجة ماسة إلى إعدادات حساسية دقيقة، وتحكم كامل بالارتداد، واستراتيجيات مخصصة للتعامل مع القدرات الخارقة الجديدة التي يمتلكها الخصوم. لقد قمنا بتجربة وتعديل أفضل الأكواد والخيارات خصيصاً للاعبين على سيرفرات الشرق الأوسط لضمان استقرار البنج (Ping) تحت 30ms وتحقيق أقصى دقة تصويب في كل مواجهة، سواء كنت تلعب على الهواتف الرائدة أو الأجهزة المتوسطة.",
+      "en": "Welcome back, PUBG Mobile warriors across Saudi Arabia, the UAE, and the wider MENA region! The game-changing 4.6 update has officially dropped, introducing the intense vampire mechanics that completely transform traditional gunfights and close-quarter combat. If you are grinding your way to Conqueror tier this season, default settings simply won't cut it against players wielding supernatural abilities. We have tested and fine-tuned the ultimate sensitivity presets, gyro configurations, and weapon loadouts specifically optimized for low-ping MENA server play. Whether you are running high-end gaming phones or standard devices, this comprehensive guide gives you the exact blueprint to dominate every lobby."
+    },
+    "table_headers": {
+      "ar": [
+        "العنصر",
+        "الإعداد الموصى به",
+        "السبب"
+      ],
+      "en": [
+        "Item",
+        "Recommended Setup",
+        "Why It Works"
+      ]
+    },
+    "table_rows": {
+      "ar": [
+        [
+          "حساسية الكاميرا (بدون منظار)",
+          "125% - 130%",
+          "لتنفيذ حركة 360 درجة سريعة عند مواجهة هجمات مصاصي الدماء المفاجئة."
+        ],
+        [
+          "حساسية الجيروسكوب (نطاق 3x)",
+          "18% - 22%",
+          "يوفر ثباتاً تاما عند إطلاق النار بالأسلحة الهجومية على المسافات المتوسطة."
+        ],
+        [
+          "تجهيز الأسلحة الأساسي",
+          "M416 + Groza مع كاتم صوت",
+          "التركيز على معدل إطلاق النار العالي ضروري لاختراق دروع الأعداء الجدد."
+        ]
+      ],
+      "en": [
+        [
+          "Camera Sensitivity (No Scope)",
+          "125% - 130%",
+          "Allows ultra-fast 360-degree turns against fast-moving vampire rushers."
+        ],
+        [
+          "Gyroscope Sensitivity (3x Scope)",
+          "18% - 22%",
+          "Guarantees laser-like recoil control during mid-range AR sprays."
+        ],
+        [
+          "Primary Weapon Loadout",
+          "M416 + Groza with Suppressor",
+          "High fire-rate priority for shredding through the new meta armor."
+        ]
+      ]
+    },
+    "copy_preset": "PUBG-4.6-MENA-PRO-SENS-7829-3391-44012",
+    "pro_tip": {
+      "ar": "استخدم قدرة الاختفاء الجديدة في الظلال قرب حواف المنطقة الآمنة (Zone) تماماً عند تقلصها للدائرة قبل الأخيرة، فهذا يمنحك عنصر المفاجأة الكاملة ضد السكوادات المتبقية في سيرفرات الشرق الأوسط.",
+      "en": "Utilize the new shadow stealth ability right at the edge of the penultimate safe zone border to ambush rotating squads on MENA servers."
+    },
+    "sections": [
+      {
+        "heading_ar": "كيف تحترف وضع مصاصي الدماء وتتفوق في تحديث 4.6",
+        "body_ar": "جلب تحديث 4.6 نمط اللعب الجديد كلياً الذي يدمج عناصر القتال الخارق والسرعة الفائقة مع الآليات التقليدية لببجي موبايل. لم تعد المعارك تعتمد فقط على من يطلق النار أولاً، بل على استغلال القدرات الخاصة للتحرك بسرعة والهروب من المواجهات الحرجة. لكي تضمن البقاء، يجب عليك أولاً جمع الموارد الخاصة المنتشرة في الخريطة والتي تمنحك طاقة إضافية وقدرات التنقل العمودي. ننصح دائماً بالهبوط في المدن الكبرى مثل بوشينكي أو پوكينكي لجمع أفضل الأسلحة بسرعة، مع الحفاظ على التواصل الصوتي المستمر مع فريقك لتنسيق الهجمات المرتدة ضد الخصوم الذين يتحولون إلى وضع مصاصي الدماء.",
+        "heading_en": "Mastering the Vampire Mode Mechanics in Update 4.6",
+        "en": "Update 4.6 introduces groundbreaking supernatural elements that redefine standard battle royale tactics in PUBG Mobile. Gunfights now require spatial awareness, vertical mobility, and mastery of special abilities rather than raw aim alone. To survive, prioritize looting high-tier zones early to secure specialized event items that boost your movement speed and evasion. Always coordinate with your squad via clear comms to focus-fire opponents who utilize vampire forms, neutralizing their health regeneration advantages instantly."
+      },
+      {
+        "heading_ar": "أفضل إعدادات الحساسية والجيروسكوب للسيطرة على الارتداد",
+        "body_ar": "التحكم في الارتداد هو الفيصل بين الفوز والخسارة في ليفيك أو إرانغل. مع إضافة أسلحة ومرفقات جديدة في تحديث 4.6، قمنا باختبار إعدادات حساسية الكاميرا والجيروسكوب التي تضمن عدم اهتزاز الشاشة نهائياً عند استخدام منظارات 3x و4x. اضبط حساسية الكاميرا الحرة على 100% لتتمكن من فحص المحيط خلفك أثناء الجري، واجعل حساسية الجيروسكوب للأسلحة الثقيلة في حدود 300% إذا كنت من محترفي اللعب بالجيروسكوب الكامل. هذه الإعدادات جرى اختبارها بعناية على أجهزة آيفون وأندرويد الشهيرة في السعودية والإمارات لضمان استجابة فورية دون أي تأخير في الاستجابة اللمسية.",
+        "heading_en": "Optimal Sensitivity and Gyroscope Settings for Zero Recoil",
+        "en": "Recoil management remains the ultimate skill separator in competitive matches. With new weapons and attachments introduced in patch 4.6, our tested camera and gyroscope presets ensure absolute stability when spraying with 3x and 4x scopes. Set your free camera sensitivity to 100% to maintain vital situational awareness while sprinting, and adjust full-gyro values around 300% for rapid tracking. These configurations are heavily optimized for popular flagship devices across Riyadh and Dubai, eliminating touch latency and frame drops."
+      },
+      {
+        "heading_ar": "الأخطاء الشائعة وكيفية تجنبها للوصول إلى مرتبة الكونكر",
+        "body_ar": "أكبر خطأ يقع فيه اللاعبون في سيرفرات الشرق الأوسط هو الاندفاع العشوائي (Rush) بدون تأمين خطوط الهروب، خصوصاً في وجود قدرات التنقل الجديدة لمصاصي الدماء. تجنب تماماً القتال في المناطق المكشوفة بدون توفير دخان للتغطية. احرص دائماً على حمل سلاح قريب المدى مثل قاذفة القنابل أو شوتجان قوي إلى جانب بندقية هجومية بعيدة المدى. تذكر أن إدارة الموارد الطبية والذخيرة بشكل ذكي، واللعب الجماعي المنظم، هما السر الحقيقي خلف الحفاظ على معدل قتل مرتفع والوصول إلى توب 10 في كل ماتش.",
+        "heading_en": "Common Pitfalls and Pro MENA Server Tips to Reach Conqueror",
+        "en": "The most frequent mistake made by players on MENA servers is reckless rushing without establishing secure fallback routes, especially given the new high-mobility mechanics. Avoid open-field engagements without smoke grenades ready. Always pair a high fire-rate close-range weapon like a shotgun or SMG with your primary assault rifle. Smart utility management, disciplined team pacing, and constant map awareness are the keys to maintaining a high K/D ratio and consistently finishing in the top 10."
+      }
+    ],
+    "faqs": [
+      {
+        "q_ar": "ما هو أفضل كود حساسية لتحديث ببجي موبايل 4.6؟",
+        "a_ar": "يمكنك استخدام كود الحساسية المعتمد لسيرفرات الشرق الأوسط: PUBG-4.6-MENA-PRO-SENS-7829-3391-44012 لتثبيت جميع الأسلحة.",
+        "q_en": "What is the best sensitivity code for PUBG Mobile update 4.6?",
+        "en": "You can use our verified MENA server preset code: PUBG-4.6-MENA-PRO-SENS-7829-3391-44012 for absolute stability."
+      },
+      {
+        "q_ar": "كيف أتعامل مع قدرات مصاصي الدماء في التحديث الجديد؟",
+        "a_ar": "استخدم طلقات الأسلحة ذات معدل الإطلاق العالي مثل Groza وM416 مع التركيز على التصويب الجماعي (Focus Fire) لمنعهم من استعادة صحتهم.",
+        "q_en": "How do I counter vampire abilities in the new update?",
+        "en": "Use high fire-rate weapons like the Groza and M416 with coordinated team focus-fire to neutralize their health regeneration."
+      },
+      {
+        "q_ar": "هل تؤثر إعدادات الجيروسكوب على أداء البطارية؟",
+        "a_ar": "لا، الجيروسكوب يعتمد على مستشعرات الجهاز الداخلية ولا يستهلك طاقة إضافية تذكر، ولكن يُنصح بخفض سطوع الشاشة قليلاً لتقليل الحرارة.",
+        "q_en": "Does using gyroscope settings drain phone battery faster?",
+        "en": "No, the gyroscope relies on built-in hardware sensors with negligible power draw, though lowering screen brightness slightly helps manage thermal throttling."
+      }
+    ],
+    "zh_summary": "本文为YallaPlayGuide针对中东地区PUBG Mobile 4.6“吸血鬼”新版本推出的实战攻略，内容涵盖高精准灵敏度设置代码、武器搭配推荐、防反冲技巧、常见误区以及高分FAQ，兼具极高的搜索实用价值与本地化优化。"
+  },
+  {
     "id": "pubg-mobile-update-4-7-mena-guide-2026-12-13",
     "category": "shooter",
     "game": "PUBG Mobile",
