@@ -1,5 +1,118 @@
 [
   {
+    "id": "pubg-mobile-4-6-vampire-update-guide-2026",
+    "category": "shooter",
+    "game": "PUBG Mobile",
+    "date": "2026-12-16",
+    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkWVJHNjREeEJmZklXd3J2N3Z0aE1YSTZGODJKaGtPb1FfZFdrdkhhV3VkSkhJOUU3OGo5NVg5M3k3S0ZyM3JsVVAzSktkQ3pidmdQSW55a042ZElGWXc?oc=5",
+    "title": {
+      "ar": "دليل تحديث ببجي موبايل 4.6: أفضل إعدادات الحساسية والتحكم للسيطرة على وضع مصاصي الدماء في سيرفر الشرق الأوسط",
+      "en": "PUBG Mobile 4.6 Update Guide: Best Sensitivity & Control Settings to Dominate the Vampire Mode on MENA Servers"
+    },
+    "excerpt": {
+      "ar": "استعد لساحات المعارك المرعبة مع تحديث ببجي موبايل 4.6. اكتشف أفضل إعدادات الحساسية، وتكتيكات أسلحة وضع مصاصي الدماء لرفع تقييمك إلى كرانكير بسرعة.",
+      "en": "Gear up for terrifying battlegrounds with the PUBG Mobile 4.6 Vampire update. Master the best sensitivity settings and weapon tactics to rank up fast on Middle East servers."
+    },
+    "intro": {
+      "ar": "يا هلا والله بلاعبة ولاعبين ببجي موبايل في السعودية، الإمارات، وكل الوطن العربي! تحديث ببجي موبايل 4.6 وصل رسمياً وقلب موازين اللعبة رأساً على عقب مع دخول 'مصاصي الدماء' إلى ساحات المعارك التقليدية، مود غيّر القواعد وألغى طريقة القتال القديمة كلياً. إذا كنت تعاني من اللاق أو البينج المرتفع (Ping < 40ms) على سيرفر الشرق الأوسط، أو تبحث عن إعدادات حساسية جيروسكوب دقيقة تضمن لك ثبات سلاح الأمتيار (M416) بنسبة 100% ضد الأعداء الخارقين، فأنت في المكان الصحيح. في هذا الدليل الشامل من YallaPlayGuide، سنكشف لك أسرار التحديث الجديد، أفضل التكتيكات الفردية والجماعية للنجاة، وكيف تحترف قدرات مصاصي الدماء الجديدة لتكتسح كل ليموبي وترفع تقييمك إلى الفاتح (Conqueror) بكل سهولة هذا الموسم.",
+      "en": "Welcome back, PUBG Mobile warriors across Saudi Arabia, the UAE, and the wider MENA region! The massive PUBG Mobile 4.6 update has officially arrived, turning traditional combat upside down by introducing terrifying vampires to the battlegrounds. If you are tired of fluctuating ping on Middle East servers or struggling to control recoil against the new supernatural threats, you are in the right place. In this ultimate YallaPlayGuide breakdown, we reveal the absolute best gyroscope sensitivity presets, weapon loadout optimizations, and advanced survival tactics for the 4.6 update. Whether you play solo squad or with your regular clanmates from Riyadh to Dubai, mastering these mechanics is your ticket to dominating the leaderboards and securing that coveted Conqueror tier."
+    },
+    "table_headers": {
+      "ar": [
+        "العنصر",
+        "الإعداد الموصى به",
+        "السبب"
+      ],
+      "en": [
+        "Item",
+        "Recommended Setup",
+        "Why It Works"
+      ]
+    },
+    "table_rows": {
+      "ar": [
+        [
+          "حساسية الكاميرا (بدون منظار)",
+          "130-140%",
+          "سرعة فائقة في الالتفاف 180 درجة لمواجهة هجمات مصاصي الدماء المباغتة."
+        ],
+        [
+          "حساسية الجيروسكوب (نطاق 3x/4x)",
+          "28-32% / 22-26%",
+          "ثبات كامل وامتصاص اهتزاز الأسلحة الثقيلة عند الرش من مسافات متوسطة."
+        ],
+        [
+          "منظور الشخص الثالث (TPP)",
+          "85%",
+          "توازن مثالي بين زاوية الرؤية الواسعة خلف الجدران وسرعة الحركة أثناء الاشتباكات."
+        ]
+      ],
+      "en": [
+        [
+          "Camera Sensitivity (No Scope)",
+          "130-140%",
+          "Allows lightning-fast 180-degree turns to counter sudden vampire flanks."
+        ],
+        [
+          "Gyroscope Sensitivity (3x / 4x)",
+          "28-32% / 22-26%",
+          "Ensures laser-beam stability and recoil dampening during mid-range sprays."
+        ],
+        [
+          "Third-Person Perspective (TPP)",
+          "85%",
+          "Provides the ideal balance between wide corner vision and responsive movement."
+        ]
+      ]
+    },
+    "copy_preset": "Gyro: 300% | M416 Comp+RedDot | MENA Server Optimized 4.6",
+    "pro_tip": {
+      "ar": "في وضع مصاصي الدماء الجديد، استخدم قدرة التخفي بجانب المرتفعات في المدن الرئيسية مثل بوشينكي؛ صوت أجنحة مصاص الدماء يختبئ تماماً تحت أصوات طائرات الإمداد، مما يمنحك عنصر المفاجأة الساحقة ضد السكوادات المنافسة.",
+      "en": "In the new Vampire mode, use vertical stealth positioning around high roofs in Pochinki; the ambient sound of supply planes completely masks the glide audio of vampire forms for effortless ambushes."
+    },
+    "sections": [
+      {
+        "heading_ar": "تحليل تحديث 4.6: كيف تتعامل مع ميكانيكا مصاصي الدماء الجديدة؟",
+        "body_ar": "تحديث 4.6 ليس مجرد تغيير تجميلي، بل هو ثورة كاملة في أسلوب اللعب تتطلب تكنيكاً هجومياً ودفاعياً مختلفاً كلياً عن المواسم السابقة. مصاصو الدماء يمتلكون قدرات حركة سريعة جداً وقدرة على التعافي التلقائي عند التواجد في مناطق الظل أو الليل داخل الخريطة. للتعامل مع هذا التهديد، يجب على سكوادك توزيع الأدوار بذكاء: لاعب واحد على الأقل مزود بسلاح ذو معدل إطلاق نار عالي مثل الأوميز أو الكروضا مع منظار إضافي لتدمير دروع الدماء، بينما يتولى البقية تأمين المداخل الضيقة بالقنابل الحارقة والمولدات الضوئية الجديدة التي تعطل قوى الظلام. تجنب تماماً القتال المكشوف في الميدان المفتوح بدون غطاء خرساني أو مركبة جاهزة للهروب السريع عند ملاحقتك.",
+        "heading_en": "Analyzing Update 4.6: How to Master the New Vampire Mechanics",
+        "body_en": "Update 4.6 is far from a standard cosmetic patch; it completely rewrites the tactical rulebook of PUBG Mobile. Vampires boast hyper-mobility and rapid health regeneration when hiding within shadowed zones on the map. To counter this threat effectively, your squad must coordinate role assignments carefully: at least one player needs a high-fire-rate weapon equipped with specialized attachments to melt vampire shields, while the rest control choke points using incendiary grenades and portable UV light generators. Avoid open-field gunfights entirely unless you have reliable rock cover or a vehicle primed for a rapid tactical retreat."
+      },
+      {
+        "heading_ar": "أفضل إعدادات الحساسية وثبات السلاح لسيرفر الشرق الأوسط",
+        "body_ar": "مع استمرار التنافس الشرس على سيرفر الشرق الأوسط، تعد سرعة الاستجابة وثبات السلاح عاملين حاسمين لتحديد الفائز في المواجهات الثنائية (1v1). إعدادات الجيروسكوب الافتراضية لن تفيدك أمام محترفي الكرانكير الذين يستغلون قدرات التنقل السريع لمصاصي الدماء. ننصح برفع حساسية الجيروسكوب بنسبة تتراوح بين 10% إلى 15% مقارنة بموسمك السابق لمجاراة السرعة الإضافية للحركة في هذا التحديث. احرص دائماً على ضبط إعدادات الكاميرا الخاصة بالهيب فاير (Hip-fire) لتمكينك من التصويب السريع دون فتح المنظار عندما يفاجئك عدو متخفٍ على مسافة صفر داخل المباني المظلمة.",
+        "heading_en": "Best Sensitivity Settings and Recoil Control for Middle East Servers",
+        "body_en": "With ultra-competitive lobbies thriving across Middle East servers, response time and recoil management separate the victors from the defeated in clutch 1v1 gunfights. Default gyroscope settings simply cannot keep up with high-tier players exploiting vampire movement tech. We strongly recommend increasing your gyroscope sensitivity by 10% to 15% compared to previous seasons to track fast airborne targets accurately. Additionally, fine-tune your hip-fire camera sensitivity to ensure lightning-fast crosshair placement when an enemy vampire ambushes you at point-blank range inside dark buildings."
+      },
+      {
+        "heading_ar": "الأخطاء الشائعة وطرق تجنبها للوصول إلى مرتبة الفاتح (Conqueror)",
+        "body_ar": "الخطأ الأكبر الذي يقع فيه العديد من اللاعبين في بداية هذا التحديث هو محاولة اللعب الفردي 'الاستعراض الشامل' ضد سكوادات مصظمة تستخدم القدرات الجماعية بانسجام. تذكر دائماً أن البقاء على قيد الحياة واختيار التوقيت المناسب للاشتباك يمنحانك نقاط تقييم (Plus Points) أعلى بكثير من مجرد حصد عدد قليل من القتلات في البداية والخروج المبكر من الماتش. احرص على جمع الدروع الواقية والمستهلكات الخاصة بوضع مصاصي الدماء قبل الدخول في الدوائر النهائية المتقلصة، ولا تهمل أبداً التواصل الصوتي الواضح مع فريقك باللغة العربية لتحديد إحداثيات الأعداء بدقة متناهية.",
+        "heading_en": "Common Mistakes and Pro Tips to Push for Conqueror Tier",
+        "body_en": "The single biggest mistake players make early in this update cycle is attempting solo heroics against coordinated squads utilizing vampire abilities in tandem. Remember that survival time and placement multiplier points reward your rank progression much more consistently than early aggressive hot-drops that lead to early elimination. Prioritize looting special event armor and vampire counter-items before the final shrinking zones, and maintain disciplined voice comms with your team to call out exact enemy coordinates instantly."
+      }
+    ],
+    "faqs": [
+      {
+        "q_ar": "كيف يمكنني الحصول على ثبات تام لسلاح M416 في تحديث 4.6؟",
+        "a_ar": "عن طريق ضبط حساسية الجيروسكوب على نطاق 300% للمنظار العادي، واستخدام القطع الإضافية المناسبة مثل المعوض (Compensator) والقبضة العمودية.",
+        "q_en": "How do I achieve zero recoil on the M416 in the 4.6 update?",
+        "a_en": "By setting your gyroscope to around 300% for standard scopes and equipping the Compensator along with a vertical grip."
+      },
+      {
+        "q_ar": "هل يوثر تحديث مصاصي الدماء على البينج (Ping) في سيرفر الشرق الأوسط؟",
+        "a_ar": "التحديث لا يرفع البينج بشكل مباشر، ولكن الضغط العالي وزيادة عدد اللاعبين المتصلين قد يتطلب منك اللعب على شبكة إنترنت مستقرة لضمان بينج أقل من 40 مللي ثانية.",
+        "q_en": "Does the vampire update negatively impact ping on Middle East servers?",
+        "a_en": "The update itself doesn't inherently spike ping, but massive concurrent player surges mean you should ensure a stable fiber/5G connection to stay under 40ms."
+      },
+      {
+        "q_ar": "ما هي أفضل الخرائط لتجربة مود مصاصي الدماء الجديد؟",
+        "a_ar": "خريطة إرانجل (Erangel) تظل الخيار الأول والأكثر توازناً لتجربة كافة تفاصيل التحديث نظراً لتنوع التضاريس وكثافة المدن الكبرى.",
+        "q_en": "What is the best map to experience the new vampire mode?",
+        "a_en": "Erangel remains the premier, most balanced map for this update due to its diverse terrain and dense urban hotspots."
+      }
+    ],
+    "zh_summary": "本文是针对YallaPlayGuide读者的PUBG Mobile 4.6版本吸血鬼模式更新实战指南。重点针对中东服务器优化，包含了针对高排名冲分的最佳陀螺仪灵敏度设置表格、M416压枪配置、跑毒与战术避险技巧，并附带了3个高价值常见问题解答（FAQ）。"
+  },
+  {
     "id": "pubg-mobile-4-6-vampire-tactics-sensitivity-2026",
     "category": "shooter",
     "game": "PUBG Mobile",
