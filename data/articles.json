@@ -1,5 +1,119 @@
 [
   {
+    "id": "pubg-mobile-close-range-meta-2026-dbs-ump45-akm",
+    "category": "shooter",
+    "game": "PUBG Mobile",
+    "date": "2026-12-16",
+    "source_url": "https://yallaplayguide.com",
+    "title": {
+      "ar": "ميتا القريب في ببجي موبايل 2026: تحليل دقيق لأضرار DBS و UMP45 و AKM لهيمنة سيرفرات الشرق الأوسط",
+      "join": "",
+      "en": "PUBG Mobile Close-Range Meta 2026: DBS vs UMP45 vs AKM Hip-Fire Damage Breakdown for MENA Dominance"
+    },
+    "excerpt": {
+      "ar": "اكتشف أقوى أسلحة الميتا للقتال القريب في ببجي موبايل 2026. دليل شامل لمقارنة أضرار وسرعة طلقات DBS و UMP45 و AKM لتحقيق الفوز الساحق على سيرفرات الشرق الأوسط.",
+      "en": "Master the close-range meta in PUBG Mobile 2026 with our ultimate damage and hip-fire breakdown of the DBS, UMP45, and AKM. Dominate your lobbies on Middle East servers."
+    },
+    "intro": {
+      "ar": "يا هلا بالشباب واللعيّبة! إذا كنت تعاني من خسارة المواجهات القريبة في بواطن المباني أو في المداهمات الأخيرة (Final Zone) على سيرفرات الشرق الأوسط، فالسبب غالباً هو اختيارك الخاطئ لأسلحة الميتا الحالية. في موسم 2026، شهدت أسلحة القتال القريب تعديلات جذرية في معدل إطلاق النار وتوزيع الطلقات (Spread). سواء كنت تلعب على شبكة STC أو Zain أو du بسرعة أقل من 30ms، فإن الاعتماد العشوائي على AKM وحدها لم يعد كافياً ضد محترفي الكويك سكوب والهيب فايير. في هذا الدليل الشامل من YallaPlayGuide، سنفكك بالأرقام الحقيقية مقارنة أسلحة DBS الرهيبة في التفجير السريع، ومرونة UMP45 الخرافية، وقوة AKM الموثوقة، لنضع بين يديك خلطة الفوز السحري التي تضمن لك حصد الكيلوت وسحق الخصوم بكل سهولة في كل جيم.",
+      "en": "What's up, MENA gamers! If you keep losing 1v1 close-range gunfights in tight compounds or final circles on Middle East servers, your weapon loadout is likely lagging behind the 2026 meta. With recent adjustments to hip-fire spread and fire rates, relying blindly on a standard AKM just won't cut it against elite players utilizing advanced movement. Whether you're hooked up to STC, Zain, or du with sub-30ms ping, understanding the exact damage stats is the key to victory. In this definitive guide from YallaPlayGuide, we break down the raw numbers, attachments, and tactical advantages of the DBS, UMP45, and AKM. Gear up, apply our expert configurations, and start dominating your Gulf lobbies today."
+    },
+    "table_headers": {
+      "ar": [
+        "السلاح",
+        "الضرر بالطلقة الواحدة",
+        "أفضل موقف استخدام في السيرفر"
+      ],
+      "en": [
+        "Weapon",
+        "Damage Per Shot",
+        "Best MENA Scenario"
+      ]
+    },
+    "table_rows": {
+      "ar": [
+        [
+          "DBS (شوتجان)",
+          "تحطيم كامل (حتى 230 ضرر للطلقة المزدوجة)",
+          "مداهمة الغرف الضيقة والاشتباكات داخل المباني في بوتشينكي"
+        ],
+        [
+          "UMP45 (إس إم جي)",
+          "38.5 (ثبات عالي جداً في الهيب فايير)",
+          "الاشتباكات السريعة أثناء الحركة (Jiggle Peek) في المدن المزدحمة"
+        ],
+        [
+          "AKM (أسولط)",
+          "47.5 (قوة تدميرية فائقة بدون درع قوية)",
+          "القتال المتوسط والقريب عندما تكون دقة التصويب على الرأس عالية"
+        ]
+      ],
+      "en": [
+        [
+          "DBS (Shotgun)",
+          "Massive burst (up to 230 dual-shot damage)",
+          "Clearing tight compound rooms & Pochinki indoor fights"
+        ],
+        [
+          "UMP45 (SMG)",
+          "38.5 (Ultra-stable hip-fire spread)",
+          "Fast movement & jiggle peeking in crowded urban zones"
+        ],
+        [
+          "AKM (AR)",
+          "47.5 (High raw stopping power)",
+          "Medium-to-close range when hitting consistent headshots"
+        ]
+      ]
+    },
+    "copy_preset": "Loadout: Primary DBS (Duckbill + Laser Sight) / Secondary UMP45 (Compensator + Laser Sight + Extended Mag) | Sensitivity: Camera 120%, ADS 95%",
+    "pro_tip": {
+      "ar": "احتراف الهيب فايير (Hip-Fire) مع إضافة ليزر سight (Laser Sight) على الـ UMP45 يقلل انتشار الطلقات بنسبة 25% أثناء الحركة السريعة، وهو السر خلف تفوق لاعبي النخبة في دول الخليج خلال المواجهات المفاجئة.",
+      "en": "Equipping a Laser Sight on the UMP45 reduces your hip-fire bullet spread by 25% while moving at full speed, giving you a massive advantage in fast-paced Gulf server compound fights."
+    },
+    "sections": [
+      {
+        "heading_ar": "تحليل أداء DBS: ملك الطلقة الواحدة والمفاجأة القاتلة",
+        "body_ar": "يُعتبر سلاح DBS الخيار الأول لمن يحبون حسم المواجهات في أجزاء من الثانية دون إعطاء الخصم فرصة لتفعيل الإسعافات الأولية. مع قدرته على إطلاق طلقتين متتاليتين بسرعة فائقة، يمكن لهذا الشوتجان مسح فرقة كاملة بمفرده إذا تم استخدام تقنية الـ Peek الصحيحة خلف الأبواب والجدران. في سيرفرات الشرق الأوسط حيث تتطلب المعارك داخل المباني في سانوك أو إرانغل ردود فعل فورية، يوفر الـ DBS تفوقاً ساحقاً شريطة أن تكون دقيقاً في تصويب مركز الكتلة أو الرأس من مسافة لا تتجاوز 5 أمتار. احرص دائماً على إعادة تعبئة المخزن بالكامل فور انتهاء الاشتباك لتجنب المباغتة.",
+        "heading_en": "DBS Breakdown: The Ultimate One-Shot King & Compound Cleaner",
+        "body_en": "The DBS remains the undisputed king of instant elimination for players who thrive on aggressive indoor pushes. Capable of firing back-to-back shots with devastating stopping power, this double-barrel shotgun can wipe an entire squad if paired with proper cover peeking. On Middle East servers where close-quarters combat in Sanhok or Erangel compounds demands lightning-fast reflexes, the DBS gives you an unbeatable edge within a 5-meter radius. Always reload your dual chambers immediately after an engagement to ensure you're never caught defenseless during third-party attacks."
+      },
+      {
+        "heading_ar": "لماذا تظل UMP45 الخيار الأسهل والأكثر ثباتاً في ميتا 2026؟",
+        "body_ar": "على الرغم من التعديلات العديدة على أسلحة الـ SMG، تظل اليمين المفضل للكثير من محترفي البطولات في السعودية والإمارات بفضل ثباتها المرعب وسرعة ارتدادها المنخفضة للغاية. تعتمد الـ UMP45 على ذخيرة الـ .45 ACP التي تضمن سرعة في التصويب وثبات تام أثناء الحركة الدائرية (Jiggle). عند دمجها مع ملحقات مثل الـ Laser Sight والمخزن الموسع السريع، تتحول إلى آلة حصد لا تتوقف، خاصة للأشخاص الذين يعتمدون على الهيب فايير في المواجهات المباشرة دون فتح المنظور. إنها السلاح المثالي للاعبين الذين يبحثون عن الموثوقية العالية وثبات الأداء بغض النظر عن قوة اتصال الإنترنت أو تذبذب البينغ البسيط.",
+        "heading_en": "Why UMP45 Remains the Most Reliable Choice in the 2026 Meta",
+        "body_en": "Despite various balancing tweaks to SMGs, the UMP45 continues to be a favorite among esports pros in Saudi Arabia and the UAE due to its exceptional stability and remarkably low recoil pattern. Firing .45 ACP rounds, it guarantees smooth tracking and laser-like precision during continuous jiggle peeking. When equipped with a Laser Sight and an Extended Quickdraw Mag, it transforms into an elimination machine, especially for players relying heavily on hip-fire. It's the ultimate go-to weapon for consistent performance across various mobile device frame rates and regional server conditions."
+      },
+      {
+        "heading_ar": "أخطاء قاتلة تجنبها عند استخدام AKM في المواجهات القريبة",
+        "body_ar": "سلاح الـ AKM هو سيف ذو حدين؛ فمن جهة يمتلك أعلى ضرر مباشر للطلقة الواحدة بين بنادق الاقتحام (47.5)، ومن جهة أخرى يمتلك ارتداداً عمودياً وأفقياً شرساً يوقع العديد من اللاعبين في فخ الضياع أثناء الرش المستمر. الخطأ الأكبر الذي يقع فيه اللاعبون في سيرفرات الشرق الأوسط هو محاولة استخدام الـ AKM في الهيب فايير بعيد المدى دون التحكم في الرش (Burst Control). لتجنب ذلك، احرص على استخدام الـ Compensator دائماً، واعتمد على إطلاق النار في دفعات قصيرة من 4 إلى 6 طلقات مع استخدام الجيروسكوب لضبط النزول المفاجئ للارتداد، مما يضمن لك تفجير خوذات الخصوم من أول ثانية.",
+        "heading_en": "Critical Mistakes to Avoid with AKM in Close-Quarters Combat",
+        "body_en": "The AKM is a classic high-risk, high-reward weapon boasting a staggering 47.5 damage per bullet, but its severe vertical and horizontal recoil can easily cost you the match if mishandled. The most common mistake players make on Middle East servers is relying on uncontrolled full-auto hip-fire beyond point-blank range. To maximize its lethal potential, always equip a Compensator, master 4-to-6 bullet burst firing, and utilize your gyroscope sensitivity settings to anchor down the fierce initial kick, securing rapid helmet and vest destruction."
+      }
+    ],
+    "faqs": [
+      {
+        "q_ar": "ما هو أفضل سلاح قريبة المدى للاعبين المبتدئين في سيرفر الشرق الأوسط؟",
+        "a_ar": "تعتبر UMP45 الخيار الأسهل والأكثر تسامحاً مع الأخطاء بفضل ثباتها العالي وسهولة التحكم بارتدادها أثناء الحركة.",
+        "q_en": "What is the best close-range weapon for beginners on Middle East servers?",
+        "a_en": "The UMP45 is widely considered the most forgiving and easiest weapon to control thanks to its low recoil and high stability while moving."
+      },
+      {
+        "q_ar": "هل تفوق الـ DBS سلاح AKM في الاشتباكات داخل المباني الضيقة؟",
+        "a_ar": "نعم، داخل المسافات التي تقل عن 5 أمتار، يتفوق DBS تماماً بقدرته على القضاء الفوري بطلقة أو طلقتين مزدوجتين بغض النظر عن نوع درع الخصم.",
+        "q_en": "Does the DBS outperform the AKM in tight indoor compound fights?",
+        "a_en": "Yes, within a 5-meter range, the DBS dominates by delivering instant knockdown power with its dual-shot blast, outclassing AKM's rate of fire in close quarters."
+      },
+      {
+        "q_ar": "كيف أضبط إعدادات الهيب فايير لتحسين أداء الأسلحة القريبة؟",
+        "a_ar": "يُفضل رفع حساسية الكاميرا والهيب فايير (Camera/Hip-fire Sensitivity) بنسبة تتراوح بين 110% إلى 130% لتمكين الحركة السريعة والدوران الفوري نحو الخصم المفاجئ.",
+        "q_en": "How should I adjust my hip-fire sensitivity for better close-range performance?",
+        "a_en": "It is recommended to set your third-person hip-fire camera sensitivity between 110% and 130% to allow lightning-fast 180-degree turns against flankers."
+      }
+    ],
+    "zh_summary": "本文为中东地区（沙特、阿联酋等）PUBG Mobile玩家提供2026年最新近战武器元数据分析，详细对比了DBS、UMP45与AKM在近距离爆发伤害、腰射散布及反冲控制方面的优劣，并附带针对中东服务器的实战装备配置表、专属高胜率小贴士及常见问题解答，极具搜索价值和实操指导意义。"
+  },
+  {
     "id": "pubg-mobile-4-6-vampire-update-guide-2026",
     "category": "shooter",
     "game": "PUBG Mobile",

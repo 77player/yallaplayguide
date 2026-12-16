@@ -1,5 +1,5 @@
 ### 今日自动生成高价值攻略：PUBG Mobile
 
-- **英文标题**：PUBG Mobile 4.6 Update Guide: Best Sensitivity & Control Settings to Dominate the Vampire Mode on MENA Servers
-- **阿语标题**：دليل تحديث ببجي موبايل 4.6: أفضل إعدادات الحساسية والتحكم للسيطرة على وضع مصاصي الدماء في سيرفر الشرق الأوسط
-- **中文摘要**：本文是针对YallaPlayGuide读者的PUBG Mobile 4.6版本吸血鬼模式更新实战指南。重点针对中东服务器优化，包含了针对高排名冲分的最佳陀螺仪灵敏度设置表格、M416压枪配置、跑毒与战术避险技巧，并附带了3个高价值常见问题解答（FAQ）。
+- **英文标题**：PUBG Mobile Close-Range Meta 2026: DBS vs UMP45 vs AKM Hip-Fire Damage Breakdown for MENA Dominance
+- **阿语标题**：ميتا القريب في ببجي موبايل 2026: تحليل دقيق لأضرار DBS و UMP45 و AKM لهيمنة سيرفرات الشرق الأوسط
+- **中文摘要**：本文为中东地区（沙特、阿联酋等）PUBG Mobile玩家提供2026年最新近战武器元数据分析，详细对比了DBS、UMP45与AKM在近距离爆发伤害、腰射散布及反冲控制方面的优劣，并附带针对中东服务器的实战装备配置表、专属高胜率小贴士及常见问题解答，极具搜索价值和实操指导意义。
