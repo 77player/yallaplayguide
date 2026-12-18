@@ -1,5 +1,118 @@
 [
   {
+    "id": "whiteout-survival-f2p-furnace-upgrade-priority-2026",
+    "category": "strategy",
+    "game": "Whiteout Survival",
+    "date": "2026-12-18",
+    "source_url": "https://yallaplayguide.com",
+    "title": {
+      "ar": "دليل ترقية الفرن واللاعبين المجانيين (F2P) في وايت آوت سورفايفل: أسرار الهيمنة في سيرفرات الشرق الأوسط وصراع العواصف 2026",
+      "en": "Whiteout Survival F2P Furnace Upgrade Priority & SVS Prep Guide: Dominate Middle East Servers (2026)"
+    },
+    "excerpt": {
+      "ar": "اكتشف أفضل استراتيجية لتطوير الفرن والمباني بدون شحن في لعبة Whiteout Survival. احصل على أسرار الهيمنة في بطولات صراع العواصف (SvS) المخصصة للاعبين العرب.",
+      "en": "Master the ultimate F2P furnace upgrade priority and building roadmap in Whiteout Survival. Dominate SvS battles and resource management across Middle East servers."
+    },
+    "intro": {
+      "ar": "يا هلا والله بلاعبي استراتيجيات البقاء في السعودية والإمارات وكل الوطن العربي! لعبة Whiteout Survival أصبحت الهوس الأول في دول الخليج، والوصول إلى فرن المستوى 30 بدون دفع مبالغ طائلة في شراء الجواهر ليس أمراً مستحيلاً، بل يتطلب ذكاءً تكتيكياً وحسابات دقيقة للموارد. في هذا الدليل الشامل المخصص لعام 2026، سنكشف لك عن خارطة الطريق المثالية للاعبين المجانيين (F2P) لتنظيم وقت تسريع المباني، استغلال فعاليات التحالف، وتحضير مدينتك لمعارك صراع العواصف (SvS) القوية ضد السيرفرات العالمية. استعد لرفع قوة جنودك (Power) وكفاءة طاتك الاستهلاكية بأقل جهد وأعلى كفاءة ممكنة.",
+      "en": "Welcome back, survival commanders across Saudi Arabia, the UAE, and the wider MENA region! Whiteout Survival continues to dominate the top-grossing charts in the Gulf, and reaching Furnace Level 30 as a Free-to-Play (F2P) player requires razor-sharp resource management and tactical scheduling rather than empty wallet flexing. In this comprehensive 2026 guide, we break down the ultimate building priority roadmap, alliance event optimization, and state-of-the-art preparation strategies for upcoming SvS (State vs. State) wars. Whether you are freezing in the tundra or pushing your troop tiers to the max, this guide ensures your stamina, fire crystals, and speed-ups are utilized with 100% efficiency."
+    },
+    "table_headers": {
+      "ar": [
+        "المبنى / العنصر",
+        "الأولوية والاستراتيجية",
+        "الهدف الأساسي في سيرفرات الشرق الأوسط"
+      ],
+      "en": [
+        "Building / Item",
+        "Priority & Strategy",
+        "Primary Objective for MENA Servers"
+      ]
+    },
+    "table_rows": {
+      "ar": [
+        [
+          "الفرن (Furnace)",
+          "الأولوية القصوى رقم 1",
+          "فتح مستويات جديدة للقوات والمباني وتجنب التجميد أثناء العواصف"
+        ],
+        [
+          "معسكر التدريب (Troop Camp)",
+          "أولوية ثانية مباشرة بعد الفرن",
+          "ترقية الجنود إلى أعلى تير (Tier) متاح لضمان التفوق في ساحة المعركة"
+        ],
+        [
+          "المركبة (The Chief's House / Bureau)",
+          "أولوية استراتيجية متوازنة",
+          "زيادة إحصائيات القتال العامة (Stats) وتقليل وقت تجميع الموارد"
+        ]
+      ],
+      "en": [
+        [
+          "Furnace",
+          "Absolute Top Priority #1",
+          "Unlock new troop tiers and building levels while surviving deep freeze events"
+        ],
+        [
+          "Troop Camps",
+          "Immediate Secondary Priority",
+          "Keep combat units at the highest available tier for uncompromised PvP power"
+        ],
+        [
+          "Chief's House / Intel Bureau",
+          "Balanced Strategic Priority",
+          "Boost overall hero stats, combat bonuses, and speed up wilderness gathering"
+        ]
+      ]
+    },
+    "copy_preset": "Furnace -> Troop Camp -> Embassy -> Resource Production -> Steel Mill (F2P Optimize)",
+    "pro_tip": {
+      "ar": "لا تقم أبداً بفتح صناديق الأبطال الأسطوريين العشوائية فوراً؛ احتفظ بها حتى فعاليات 'Wheel of Fortune' أو 'King of Icefield' لجمع نقاط مضاعفة تضمن لك مراكز متقدمة وجواهر مجانية في السيرفر!",
+      "en": "Never open universal Legendary Hero Shards immediately; hoard them strictly for 'Wheel of Fortune' or 'King of Icefield' events to maximize milestone rewards and free gems!"
+    },
+    "sections": [
+      {
+        "heading_ar": "1. خارطة طريق ترقية الفرن والمباني للاعبين المجانيين (F2P Roadmap)",
+        "body_ar": "الخطأ الأكبر الذي يقع فيه اللاعبون العرب الجدد هو ترقية كل مبنى عشوائياً حتى يتطابق مع مستوى الفرن. الاستراتيجية الصحيحة تعتمد على مبدأ 'المباني الأساسية فقط'. قم بترقية المباني المطلوبة حصرياً للوصول إلى متطلبات ترقية الفرن القادمة، واترك المباني الثانوية مثل مستودعات الموارد أو المزارع في مستويات أقل حتى تصل إلى فرن مستوى 25 على الأقل. استخدم مسرعات السرعة (Speed-ups) حصرياً خلال فعاليات 'Speedup Consumption' لكي تربح بلورات النار (Fire Crystals) ومكافعبات الجواهر الإضافية التي تميزك عن اللاعبين الآخرين في السيرفر.",
+        "heading_en": "1. The Strict Furnace Upgrade Roadmap for Free-to-Play Commanders",
+        "body_en": "The single biggest mistake new Gulf players make is upgrading every single building evenly. True F2P optimization relies on the 'Prerequisite-Only' building rule. Only level up structures that are absolute requirements to push your Furnace to the next milestone, leaving peripheral resource plots behind until you secure high-tier furnaces. Hoard your speed-ups religiously and unleash them only during official server events like 'Speedup Consumption' or 'Hero Recruitment' to secure ranking rewards, rare fire crystals, and invaluable bonus gems."
+      },
+      {
+        "heading_ar": "2. إدارة الموارد بذكاء وتجنب نهب القواعد في توقيتات صراع العواصف (SvS)",
+        "body_ar": "في سيرفرات الشرق الأوسط، تتميز معارك صراع العواصف (SvS) بالشرسة والسرعة الكبيرة في هجمات الحلفاء. لحماية مواردك الثمينة (اللحوم، الخشب، الفحم، والحديد)، لا تقم بجمع كميات تفوق سعة مستودعك المحمي (Warehouse Protection Limit). حافظ دائماً على تفعيل درع السلامة (Peace Shield) قبل 15 دقيقة من بداية مرحلة الحرب في SvS. بالإضافة إلى ذلك، ركز على إرسال فرق التجميع الخاصة بك لجمع الموارد من مناخ التندرا أثناء ساعات الليل في توقيت الرياض ودبي لتجنب الصدامات المباشرة مع التحالفات الكبرى النشطة.",
+        "heading_en": "2. Smart Resource Management & Surviving High-Intensity SvS Wars",
+        "body_en": "Middle East servers are notorious for lightning-fast, highly coordinated SvS (State vs. State) invasions. To protect your hard-earned meat, wood, coal, and iron, never stockpile resources above your safe Warehouse limit. Always deploy a Peace Shield at least 15 minutes before battle phases begin. Furthermore, optimize your gathering marches during off-peak hours in local Riyadh and Dubai time zones to avoid aggressive enemy rallies from whale alliances patrolling the frozen wilderness."
+      },
+      {
+        "heading_ar": "3. الأخطاء القاتلة التي يجب تجنبها وكيفية بناء تحالف قوي في الخليج",
+        "body_ar": "التحالف هو شريان الحياة في Whiteout Survival. الانضمام إلى أحد أفضل 5 تحالفات في السيرفر يمنحك سرعات مساعدة تلقائية، صناديق هدايا يومية ضخمة، وحماية جماعية تمنع الهجمات العشوائية. تجنب تماماً إنفاق الجواهر (Gems) على تسريع المباني قصيرة المدة؛ بل استثمر كل جوهرة مجانية في متجر التحالف لشراء بذور الهجرة (Migration Scrolls) ونقاط إضافية للفعاليات. الالتزام بهذه القواعد سيضمن لك بناء مدينة قوية تنافس أقوى اللاعبين الشارين بدون دفع ريال أو درهم واحد.",
+        "heading_en": "3. Deadly F2P Mistakes to Avoid & Building Alliance Synergy in MENA",
+        "body_en": "Your alliance is your ultimate lifeline in Whiteout Survival. Securing a spot in one of the top 5 active alliances on your server grants you massive alliance help speed-ups, daily gift boxes, and absolute deterrent protection against rogue attacks. Avoid wasting precious gems on minor building speed-ups; instead, stockpile gems for essential utility items, Migration Scrolls, and special event tokens. Sticking to this disciplined roadmap guarantees top-tier F2P growth across Middle East servers."
+      }
+    ],
+    "faqs": [
+      {
+        "q_ar": "ما هي أسرع طريقة لجمع بلورات النار (Fire Crystals) مجاناً؟",
+        "a_ar": "أفضل طريقة هي المشاركة اليومية في فعاليات التندرا وتوزيع نقاط التحالف في متجر الفعاليات دون تفويت أي يوم.",
+        "q_en": "What is the fastest way to farm Fire Crystals for F2P players?",
+        "a_en": "Participate religiously in daily Tundra events, alliance milestones, and exchange event tokens exclusively for Fire Crystals."
+      },
+      {
+        "q_ar": "هل يجب أن أقوم بترقية جنود الحاة إلى المستوى الأعلى فوراً؟",
+        "a_ar": "نعم، ركز دائماً على تدريب أعلى تير (Tier) متاح لأن القوة القتالية تتضاعف وتوفر لك تفوقاً ساحقاً في ساحات القتال.",
+        "q_en": "Should I upgrade all my troops to the highest tier immediately?",
+        "a_en": "Yes, always prioritize training your highest available troop tier to maximize your rally power and combat survival stats."
+      },
+      {
+        "q_ar": "كيف أحمي مدينتي من الهجمات أثناء نومي في توقيت السعودية والإمارات؟",
+        "a_ar": "قم بتفعيل درع حماية لمدة 8 أو 24 ساعة، أو قم بإخفاء قواتك ومواردك داخل ملجأ التحالف أو عبر إرسالها لجمع موارد بعيدة.",
+        "q_en": "How can I protect my city from being raided overnight in GCC time zones?",
+        "a_en": "Activate an 8 or 24-hour Peace Shield, or hide your troops inside the Alliance Shelter before logging off."
+      }
+    ],
+    "zh_summary": "本文面向中东地区（沙特、阿联酋等）的《Whiteout Survival》玩家，提供了一份详尽的F2P（零氪）炉温升级优先级与SvS（王国对战）生存指南。文章包含最佳建筑路线表格、每日资源管理技巧、避坑指南以及详实的FAQ，专为追求极致战力的中东服务器玩家打造。"
+  },
+  {
     "id": "fc-mobile-cheap-beasts-fc-pro-26-meta-2026-12-17",
     "category": "sports",
     "game": "EA Sports FC Mobile",
