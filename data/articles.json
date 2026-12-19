@@ -1,5 +1,118 @@
 [
   {
+    "id": "fix-high-ping-pubg-codm-stc-zain-du-2026",
+    "category": "shooter",
+    "game": "PUBG Mobile & CODM",
+    "date": "2026-12-19",
+    "source_url": "https://yallaplayguide.com",
+    "title": {
+      "ar": "كيفية إصلاح البينغ العالي في ببجي موبايل وكول آف ديوتي على STC و Zain و du: دليلك للحصول على 20ms",
+      "en": "How to Fix High Ping in PUBG Mobile & CODM on STC, Zain, Etisalat & du (20ms Setup)"
+    },
+    "excerpt": {
+      "ar": "تخلص من الـ Lag وارتفاع البينغ في ساحات معارك ببجي وكول آف ديوتي موبايل على سيرفرات الشرق الأوسط. تعرف على أفضل إعدادات شبكات STC، زين، واتصالات لتثبيت البينغ تحت 20ms.",
+      "en": "Eliminate lag spikes and high ping in PUBG Mobile and CODM across MENA servers. Optimize your STC, Zain, Etisalat, and du network settings to lock in a stable 20ms ping."
+    },
+    "intro": {
+      "ar": "لا شيء أسوأ في ساحات معارك ببجي موبايل وكول آف ديوتي من خسارة مواجهة ثنائية حاسمة (1v1) بسبب ارتفاع مفاجئ في البينغ أو تقطيع المراسلة (Lag Spike) بينما تمتلك أفضل سلاح ومعدات على سيرفرات الشرق الأوسط. بالنسبة للاعبي المملكة العربية السعودية والإمارات والكويت، فإن الاتصال بشبكات مثل STC وZain وEtisalat وdu يلعب دوراً محورياً في تحديد سرعة الاستجابة بالمللي ثانية. لقد قمنا في يالا بلاي جايد باختبار وتحليل أفضل الحيل التقنية، وإعدادات الـ DNS، وخيارات التوجيه لضمان استقرار البينغ لديك بين 15ms و20ms، مما يمنحك الغلبة المطلقة في كل اشتباك قريب أو بعيد دون أي تأخير مزعج.",
+      "en": "Nothing ruins a high-stakes 1v1 gunfight in PUBG Mobile or Call of Duty: Mobile quite like a sudden lag spike or jumping ping right as you peek the corner on Middle East servers. For gamers across Saudi Arabia, the UAE, and the broader GCC, your connection via STC, Zain, Etisalat, or du dictates whether your bullet registers first. Here at Yalla Play Guide, we've tested and benchmarked top network tweaks, DNS configurations, and routing methods to lock your ping between a pristine 15ms and 20ms, giving you the millisecond advantage needed to dominate every clutch situation without frustrating rubber-banding."
+    },
+    "table_headers": {
+      "ar": [
+        "العنصر الشبكي",
+        "الإعداد الموصى به لسيرفرات الخليج",
+        "السبب التقني"
+      ],
+      "en": [
+        "Network Element",
+        "Recommended Gulf Server Setup",
+        "Technical Reason"
+      ]
+    },
+    "table_rows": {
+      "ar": [
+        [
+          "DNS الأساسي والثانوي",
+          "Cloudflare (1.1.1.1 / 1.0.0.1) أو Google (8.8.8.8)",
+          "يقلل زمن الاستجابة (Latency) ويحسن توجيه حزم البيانات نحو سيرفرات الشرق الأوسط."
+        ],
+        [
+          "تردد الواي فاي (Wi-Fi Band)",
+          "التبديل حصرياً إلى نطاق 5GHz أو استخدام سلكي (Ethernet)",
+          "يتجنب التداخل الكهرومغناطيسي الموجود في نطاق 2.4GHz ويمنع فقدان الحزم (Packet Loss)."
+        ],
+        [
+          "الشبكة الخلوية البديلة",
+          "تفعيل ميزة Dual-Channel Network Acceleration (Wi-Fi + 5G)",
+          "يقوم بدمج بيانات شبكة الواي فاي وخط الـ 5G للتعويض الفوري عن أي هبوط مفاجئ في إشارة الراوتر."
+        ]
+      ],
+      "en": [
+        [
+          "Primary & Secondary DNS",
+          "Cloudflare (1.1.1.1 / 1.0.0.1) or Google (8.8.8.8)",
+          "Lowers lookup latency and optimizes routing packets directly to MENA server nodes."
+        ],
+        [
+          "Wi-Fi Frequency Band",
+          "Switch strictly to 5GHz band or use Ethernet adapter",
+          "Eliminates 2.4GHz electromagnetic household interference and stops packet loss."
+        ],
+        [
+          "Cellular Backup Network",
+          "Enable Dual-Channel Network Acceleration (Wi-Fi + 5G)",
+          "Blends Wi-Fi and 5G data streams to instantly compensate for router micro-stutters."
+        ]
+      ]
+    },
+    "copy_preset": "DNS: 1.1.1.1 | Band: 5GHz Only | QoS: Gaming Priority ON | Server: Middle East (ME) Locked",
+    "pro_tip": {
+      "ar": "إذا كنت تستخدم راوتر منزلي من STC أو Mobily، قم بالدخول إلى لوحة التحكم وتفعيل خاصية 'QoS' (جودة الخدمة) وتخصيص أعلى أولوية لعنونة الـ MAC الخاص بهاتفك لضمان عدم مشاركة النطاق الترددي مع أجهزة المنزل الأخرى أثناء المباريات المصيرية.",
+      "en": "If you use an STC or du home fiber router, log into your admin gateway and enable 'QoS' (Quality of Service), assigning highest priority to your phone's MAC address to prevent household streaming from stealing bandwidth during ranked matches."
+    },
+    "sections": [
+      {
+        "heading_ar": "تحسين إعدادات الراوتر وشبكات الألياف البصرية في السعودية والإمارات",
+        "body_ar": "يعتمد الحصول على بينغ مستقر بقيمة 20ms على تهيئة شبكة الإنترنت المنزلية بشكل صحيح. غالباً ما يعاني اللاعبون من ارتفاع البينغ بسبب الازدحام على نطاق الواي فاي 2.4GHz القابل للتأثر بالجدران والأجهزة الإلكترونية المنزلية الأخرى. الحل الفوري هو فصل أجهزة المنزل وربط هاتفك حصرياً بشبكة 5GHz، أو استخدام موزع إيثرنت مخصص للألعاب. بالإضافة إلى ذلك، تأكد من إيقاف التحديثات التلقائية في خلفية الهاتف وجهاز الراوتر أثناء وقت اللعب لتفادي الاستهلاك المفاجئ للبيانات الذي يتسبب في حدوث الـ Lag اللحظي أثناء تبادل إطلاق النار.",
+        "heading_en": "Optimizing Fiber & Router Settings Across Saudi Arabia and UAE",
+        "body_en": "Achieving a rock-solid 20ms ping starts with proper home network configuration. Many GCC players suffer from latency spikes due to network congestion on the 2.4GHz Wi-Fi band, which easily interferes with walls and household appliances. The immediate fix is switching your connection exclusively to the 5GHz frequency band or utilizing an Ethernet adapter if you game on a tablet. Additionally, disable background cloud backups and auto-updates on your mobile device and router firmware during peak gaming hours to prevent sudden bandwidth starvation right when you enter a gunfight."
+      },
+      {
+        "heading_ar": "دور مزودي الخدمة (STC, Zain, du, Etisalat) في تقليل زمن الاستجابة",
+        "body_ar": "تلعب شركات الاتصالات الكبرى في الخليج دوراً رئيسياً في مسار حزم البيانات نحو خوادم الألعاب في دبي والبحرين والرياض. استخدام خوادم DNS العامة مثل Cloudflare (1.1.1.1) يقلل بشكل ملحوظ من وقت الاستجابة مقارنة بـ DNS الافتراضي الخاص بشركات الاتصالات والذي قد يسلك مسارات أطول عبر أوروبا أحياناً. كما يُنصح بشدة بتفعيل ميزة 'تسريع الشبكة المزدوجة' الموجودة داخل إعدادات الألعاب الشهيرة، والتي تدمج اتصال الواي فاي مع بيانات شبكة الجوال 5G لضمان عدم انقطع الاتصال نهائياً حتى في حال حدوث هبوط مؤقت في إشارة الواي فاي المنزلية.",
+        "heading_en": "Leveraging Local ISP Routes (STC, Zain, du, Etisalat) for Minimal Latency",
+        "body_en": "Major telecom providers in the GCC dictate how data packets travel to regional game servers in Dubai, Bahrain, and Riyadh. Switching to optimized public DNS servers like Cloudflare (1.1.1.1) dramatically cuts down DNS lookup times compared to default ISP servers that sometimes route data through international hubs. Furthermore, enable 'Dual-Channel Network Acceleration' inside your game settings to seamlessly bridge your home Wi-Fi with your 5G mobile data, acting as an instant fail-safe against micro-drops in your wireless connection during critical tournament matches."
+      },
+      {
+        "heading_ar": "أخطاء شائعة يرتكبها اللاعبون تؤدي لارتفاع البينغ وفقدان الحزم (Packet Loss)",
+        "body_ar": "من أبرز الأخطاء القاتلة التي يقع فيها لاعبو ببجي وكول آف ديوتي هو ترك خاصية 'البحث التلقائي عن السيرفرات' مفعلة دون تثبيت السيرفر، مما قد يدفع اللعبة لتوصيلك بسيرفرات أوروبا أو آسيا برغم تواجدك في الرياض أو دبي، ليرتفع البينغ فوق 150ms. خطأ آخر شائع يتمثل في اللعب أثناء الشحن السريع بقوة عالية مما يتسبب في ارتفاع حرارة الهاتف وبالتالي انخفاض الأداء ومعالجة حزم الشبكة. احرص دائماً على قفل سيرفر الشرق الأوسط يدوياً، واستخدام مبرد هاتف خارجي، وتجنب برامج الـ VPN المجانية غير المرخصة التي تدمر استقرار الاتصال تماماً.",
+        "heading_en": "Common Networking Mistakes That Cause Packet Loss and High Ping",
+        "body_en": "One of the most damaging mistakes MENA players make is leaving server matchmaking on 'Auto', occasionally forcing the game to route them to European or Asian nodes instead of the Middle East server, sending ping skyrocketing above 150ms. Another major pitfall is gaming while fast-charging your phone, which overheats the processor and throttles network packet processing. Always manually lock your region to Middle East, use a dedicated phone cooler during long sessions, and strictly avoid unverified free VPN apps that completely ruin routing stability."
+      }
+    ],
+    "faqs": [
+      {
+        "q_ar": "لماذا يرتفع البينغ فجأة أثناء اللعب على شبكة STC أو Zain رغم سرعة الإنترنت العالية؟",
+        "a_ar": "سرعة التحميل العالية لا تعني بالضرورة انخفاض زمن الاستجابة (Ping). يعود الارتفاع المفاجئ عادةً إلى تداخل إشارة الواي فاي، أو استخدام النطاق 2.4GHz، أو تشغيل أجهزة أخرى في المنزل لتحميل ملفات ضخمة.",
+        "q_en": "Why does my ping spike on STC or Zain despite having high download speeds?",
+        "a_en": "High download speed does not equate to low latency. Spikes usually stem from Wi-Fi channel congestion, using the 2.4GHz band, or other household devices downloading large files concurrently."
+      },
+      {
+        "q_ar": "هل استخدام تطبيقات الـ VPN مفيد لتقليل البينغ في ببجي موبايل وكول آف ديوتي؟",
+        "a_ar": "لا، أبداً. برامج الـ VPN تزيد من المسار الذي تسلكه حزم البيانات وتضيف نقطة عبور إضافية، مما ينتج عنه ارتفاع ملحوظ في البينغ وحدوث تقطيع حاد. يُنصح بإغلاق أي VPN تماماً.",
+        "q_en": "Does using a VPN help reduce ping in PUBG Mobile and CODM?",
+        "a_en": "No, absolutely not. VPN apps add an extra routing hop that increases physical distance and latency. Always disable all VPNs before launching competitive games."
+      },
+      {
+        "q_ar": "ما هي أفضل قيمة بينغ مقبولة للمنافسة باحترافية في سيرفرات الشرق الأوسط؟",
+        "a_ar": "تعتبر القيمة بين 15ms إلى 25ms مثالية جداً وتمنحك استجابة فورية للأوامر تضاهي اللاعبين المحترفين في بطولات الشرق الأوسط.",
+        "q_en": "What is the ideal acceptable ping range for competitive play on MENA servers?",
+        "a_en": "A ping between 15ms and 25ms is considered elite, granting you instantaneous registration comparable to professional esports competitors."
+      }
+    ],
+    "zh_summary": "本文面向沙特、阿联酋等中东地区的《绝地求生M》与《使命召唤M》玩家，提供了一份硬核的网络优化指南。重点介绍了如何通过配置Cloudflare DNS、切换5GHz Wi-Fi、启用QoS以及锁定中东服务器，将游戏Ping值稳定在15ms-20ms之间。内含实用的中英文对照表格、性能配置参数及高阶排障技巧。"
+  },
+  {
     "id": "whiteout-survival-f2p-furnace-upgrade-priority-2026",
     "category": "strategy",
     "game": "Whiteout Survival",
