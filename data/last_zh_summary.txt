@@ -1,5 +1,5 @@
-### 今日自动生成高价值攻略：PUBG Mobile & CODM
+### 今日自动生成高价值攻略：Free Fire
 
-- **英文标题**：How to Fix High Ping in PUBG Mobile & CODM on STC, Zain, Etisalat & du (20ms Setup)
-- **阿语标题**：كيفية إصلاح البينغ العالي في ببجي موبايل وكول آف ديوتي على STC و Zain و du: دليلك للحصول على 20ms
-- **中文摘要**：本文面向沙特、阿联酋等中东地区的《绝地求生M》与《使命召唤M》玩家，提供了一份硬核的网络优化指南。重点介绍了如何通过配置Cloudflare DNS、切换5GHz Wi-Fi、启用QoS以及锁定中东服务器，将游戏Ping值稳定在15ms-20ms之间。内含实用的中英文对照表格、性能配置参数及高阶排障技巧。
+- **英文标题**：Free Fire Best One-Tap Headshot Sensitivity & DPI Settings for Low-End Phones (2026)
+- **阿语标题**：أفضل إعدادات الهيدشوت الحساسية و DPI في فري فاير (2026): سيطر على سيرفرات الشرق الأوسط
+- **中文摘要**：本文为YallaPlayGuide在2026年12月推出的Free Fire专 题指南，针对中东沙特及阿联酋低端手机用户提供最佳的一键爆头灵敏度（Sensitivity）与DPI设置方案。内容包含详细的实战参数表格、自定义键位HUD优化技巧、防封号说明及高分段排位上分FAQ，兼具极高的实用搜索价值与在地化电竞风格。
