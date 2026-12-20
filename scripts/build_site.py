@@ -2,6 +2,7 @@ import datetime
 import email.utils
 import html
 import json
+import re
 import urllib.parse
 import subprocess
 import sys
@@ -19,6 +20,116 @@ CODES_FILE = Path("data/codes.json")
 DIST = Path("dist")
 SITE_URL = "https://yallaplayguide.com"
 ADSENSE_CLIENT = ""  # 过审后填入 ca-pub-XXXXXXXXXXXXXXXX
+
+CANONICAL_HOST = "yallaplayguide.com"
+LEGACY_REDIRECTS = {}
+FAVICON_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="YP">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C85F"/><stop offset="1" stop-color="#D99B26"/></linearGradient></defs>
+  <rect width="64" height="64" rx="14" fill="url(#g)"/>
+  <circle cx="50" cy="14" r="5" fill="#10B981"/>
+  <text x="32" y="41" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="900" fill="#0B0F19">YP</text>
+</svg>
+"""
+
+
+def canonical_path(path):
+    """Return the extensionless URL path used as this site's canonical form."""
+    path = str(path or "/")
+    suffix = ""
+    for marker in ("?", "#"):
+        if marker in path:
+            path, tail = path.split(marker, 1)
+            suffix = marker + tail
+            break
+    if path.endswith("/index.html"):
+        path = path[:-len("index.html")]
+    elif path.endswith(".html"):
+        path = path[:-len(".html")]
+    return (path or "/") + suffix
+
+
+def normalize_url(url):
+    url = str(url)
+    if url.startswith(SITE_URL):
+        return SITE_URL + canonical_path(url[len(SITE_URL):] or "/")
+    return url
+
+
+def normalize_html_links(markup):
+    """Normalize internal page links without rewriting external .html links."""
+    pattern = re.compile(r'(href=)(["\'])((?:' + re.escape(SITE_URL) + r')?/[^"\'<>]*?\.html)((?:[?#][^"\'<>]*)?)\2')
+    def repl(match):
+        prefix, quote, target, suffix = match.groups()
+        if target.startswith(SITE_URL):
+            target = normalize_url(target)
+        else:
+            target = canonical_path(target)
+        return f"{prefix}{quote}{target}{suffix or ''}{quote}"
+    return pattern.sub(repl, markup)
+
+
+def write_site_infrastructure():
+    """Write canonical-host redirects and brand assets into the Pages output."""
+    DIST.mkdir(parents=True, exist_ok=True)
+    (DIST / "favicon.svg").write_text(FAVICON_SVG, encoding="utf-8")
+    redirect_lines = ["/index.html / 301"]
+    if CANONICAL_HOST == "yallaplayguide.com":
+        redirect_lines.append("/en/index.html /en/ 301")
+    for old, new in LEGACY_REDIRECTS.items():
+        redirect_lines.append(f"{old} {new} 301")
+        redirect_lines.append(f"{old}.html {new} 301")
+        stale = DIST / old.lstrip("/")
+        for candidate in (stale.with_suffix(".html"), DIST / "pins" / f"{stale.name}.png"):
+            if candidate.exists():
+                candidate.unlink()
+    (DIST / "_redirects").write_text("\n".join(redirect_lines) + "\n", encoding="utf-8")
+    worker = """const CANONICAL_HOST = "__CANONICAL_HOST__";
+const LEGACY_REDIRECTS = __LEGACY_REDIRECTS__;
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    const isCanonicalHost = url.hostname === CANONICAL_HOST;
+    const isWwwHost = url.hostname === `www.${CANONICAL_HOST}`;
+
+    if (url.pathname === "/favicon.ico") {
+      url.pathname = "/favicon.svg";
+      if (isWwwHost) url.hostname = CANONICAL_HOST;
+      return Response.redirect(url.toString(), 301);
+    }
+
+    if (isCanonicalHost || isWwwHost) {
+      let path = url.pathname;
+      if (path.endsWith("/index.html")) {
+        path = path.slice(0, -"index.html".length) || "/";
+      } else if (path.endsWith(".html")) {
+        path = path.slice(0, -".html".length);
+      }
+      if (Object.prototype.hasOwnProperty.call(LEGACY_REDIRECTS, path)) {
+        path = LEGACY_REDIRECTS[path];
+      }
+      if (isWwwHost || path !== url.pathname) {
+        url.protocol = "https:";
+        url.hostname = CANONICAL_HOST;
+        url.pathname = path;
+        return Response.redirect(url.toString(), 301);
+      }
+    }
+
+    return env.ASSETS.fetch(request);
+  },
+};
+""".replace("__CANONICAL_HOST__", CANONICAL_HOST).replace(
+        "__LEGACY_REDIRECTS__", json.dumps(LEGACY_REDIRECTS)
+    )
+    worker_dir = DIST.parent / "src"
+    worker_dir.mkdir(exist_ok=True)
+    (worker_dir / "worker.js").write_text(worker, encoding="utf-8")
+    (DIST / ".assetsignore").write_text("_worker.js\n", encoding="utf-8")
+    stale_worker = DIST / "_worker.js"
+    if stale_worker.exists():
+        stale_worker.unlink()
+
 
 DEFAULT_CODES = [
     {
@@ -218,6 +329,9 @@ def load_codes():
 
 
 def head_extras(canonical_path, alt_ar_path, alt_en_path, schema_json=None, og_image=None):
+    canonical_path = globals()["canonical_path"](canonical_path)
+    alt_ar_path = globals()["canonical_path"](alt_ar_path)
+    alt_en_path = globals()["canonical_path"](alt_en_path)
     adsense_tag = (
         f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>'
         if ADSENSE_CLIENT
@@ -251,11 +365,12 @@ def render_page(title, desc, body_html, lang="ar", canonical_path="/", alt_ar="/
     lbl_calc = "حاسبة الشحن" if is_ar else "Top-Up"
     sub_brand = "دليل ألعاب الشرق الأوسط" if is_ar else "MENA Mobile Gaming Hub"
 
-    return f"""<!DOCTYPE html>
+    rendered = f"""<!DOCTYPE html>
 <html lang="{lang}" dir="{direction}" class="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <title>{html.escape(title)} | YallaPlayGuide</title>
   <meta name="description" content="{html.escape(desc)}" />
   <meta property="og:title" content="{html.escape(title)} | YallaPlayGuide" />
@@ -309,6 +424,7 @@ def render_page(title, desc, body_html, lang="ar", canonical_path="/", alt_ar="/
   </footer>
 </body>
 </html>"""
+    return normalize_html_links(rendered)
 
 
 def device_page_html(d, lang="ar"):
@@ -458,6 +574,7 @@ def topup_calc_html(lang="ar"):
 
 
 def build_rss(items):
+    items = [{**it, "link": normalize_url(it["link"])} for it in items]
     now_rfc = email.utils.format_datetime(datetime.datetime.now(datetime.timezone.utc))
     item_xml = [
         f"    <item>\n      <title>{html.escape(it['title'])}</title>\n      <link>{it['link']}</link>\n      <guid isPermaLink=\"true\">{it['link']}</guid>\n      <pubDate>{it['pubDate']}</pubDate>\n      <description>{html.escape(it['desc'])}</description>\n      <enclosure url=\"{it['img_url']}\" length=\"{it['img_len']}\" type=\"image/png\" />\n      <media:content url=\"{it['img_url']}\" medium=\"image\" type=\"image/png\" width=\"1000\" height=\"1500\" />\n    </item>"
@@ -659,19 +776,20 @@ def build():
         (DIST / ("index.html" if is_ar else "en/index.html")).write_text(render_page("دليل ألعاب الشرق الأوسط وأكواد وأدوات اللاعبين" if is_ar else "Middle East Mobile Gaming Guides, Codes & Tools", "MENA mobile gaming guides and tools", hero, lang, "/" if is_ar else "/en/", "/", "/en/"), encoding="utf-8")
 
     legal = {
-        "about.html": ("About YallaPlayGuide", "<h1 class='text-2xl font-black mb-4'>About YallaPlayGuide</h1><p class='text-slate-300'>Independent bilingual (Arabic &amp; English) mobile gaming portal for MENA gamers.</p>"),
-        "privacy.html": ("Privacy Policy", "<h1 class='text-2xl font-black mb-4'>Privacy Policy</h1><p class='text-slate-300'>YallaPlayGuide uses cookies and Google AdSense to serve ads. Users may manage personalized ads via Google Ad Settings.</p>"),
-        "terms.html": ("Terms of Service", "<h1 class='text-2xl font-black mb-4'>Terms of Service</h1><p class='text-slate-300'>All guides and tools are for informational purposes. We strictly prohibit cheats or hacks.</p>"),
-        "disclaimer.html": ("Affiliate Disclosure", "<h1 class='text-2xl font-black mb-4'>Affiliate Disclosure</h1><p class='text-slate-300'>Some links to official accessories or top-up stores may be affiliate links supporting our free tools.</p>"),
-        "contact.html": ("Contact Us", "<h1 class='text-2xl font-black mb-4'>Contact Us</h1><p class='text-slate-300'>Contact: <strong>contact@yallaplayguide.com</strong>.</p>"),
+        'about.html': ('About YallaPlayGuide', 'Who operates YallaPlayGuide and how its Arabic and English mobile gaming guides, codes, and sensitivity tools are prepared.', "<h1 class='text-3xl sm:text-4xl font-black text-white mb-4'>About YallaPlayGuide</h1><p class='text-slate-300 leading-relaxed mb-4'>YallaPlayGuide is an independent bilingual mobile-gaming site for players in the Middle East and North Africa. It publishes Arabic and English guides, daily redeem-code pages, device-specific PUBG Mobile sensitivity presets, and a GCC top-up calculator for comparing game-currency packs in Saudi riyals and UAE dirhams.</p><p class='text-slate-300 leading-relaxed mb-4'>The site focuses on practical setup questions that regional players actually face: which sensitivity values suit a phone’s frame rate and touch response, whether a redeem code is still active, how much a top-up pack costs in local currency, and how Middle East server conditions affect play.</p><h2 class='text-xl font-extrabold text-white mt-8 mb-3'>How guides and tools are prepared</h2><p class='text-slate-300 leading-relaxed mb-4'>Redeem-code information is checked against publisher and game announcements and reader reports where available, but codes can expire or reach a redemption limit without notice. Sensitivity presets are starting points derived from device class, frame-rate tier, scope behaviour, and common control layouts; they are not a substitute for testing in training mode and adjusting to hand size, grip, and gyroscope preference.</p><p class='text-slate-300 leading-relaxed mb-4'>Top-up comparisons use the pack prices entered or published for the relevant storefront and currency. Regional pricing, taxes, promotions, and platform fees can change, so the final store checkout price controls.</p><h2 class='text-xl font-extrabold text-white mt-8 mb-3'>Fair play and independence</h2><p class='text-slate-300 leading-relaxed mb-4'>YallaPlayGuide is not affiliated with Tencent, Krafton, Garena, or the publishers of the games covered. We do not provide cheats, hacks, modified clients, account trading, or ways to bypass a game’s rules.</p><p class='text-slate-300 leading-relaxed mb-4'>Corrections are welcome, especially for expired codes and device presets that no longer match a game update. Please include the page address, device model, game version, and what changed.</p>"),
+        'privacy.html': ('Privacy Policy', 'How YallaPlayGuide handles tool inputs, hosting logs, cookies, affiliate links, and possible future advertising.', '<h1 class=\'text-3xl sm:text-4xl font-black text-white mb-4\'>Privacy Policy</h1><p class=\'text-slate-300 leading-relaxed mb-4\'><strong>Last updated: 20 December 2026.</strong> This policy explains how YallaPlayGuide processes information when you read a guide, copy a redeem code, or use a sensitivity or top-up tool.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>Tool inputs</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>Sensitivity values and top-up calculations are processed in your browser. We do not require an account and do not ask for your game password, payment-card number, or government identity document. Never enter a game password into a redeem-code page that asks for one; official redemption should take place through the publisher’s own channel.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>Hosting logs</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>Our hosting and content-delivery providers may process IP address, browser type, device information, requested pages, referring pages, and request times to deliver pages, prevent abuse, and diagnose technical problems. Aggregate traffic information may be used to understand which guides and devices readers need. We do not sell personal information.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>Cookies and possible advertising</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>YallaPlayGuide may apply to display advertising, including Google AdSense, to support its free guides and tools. If advertising is approved and switched on, Google and other advertising partners may use cookies or similar technologies to serve and measure ads, including personalised advertising based on visits to this and other websites. This wording describes a possible future service and should not be read as a claim that AdSense is already running.</p><p class=\'text-slate-300 leading-relaxed mb-4\'>If personalised ads are enabled, you will be able to manage Google ad personalisation through <a class="text-amber-400 hover:underline" href="https://adssettings.google.com/" rel="noopener noreferrer">Google Ad Settings</a>. Google’s explanation for partner sites is available at <a class="text-amber-400 hover:underline" href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a>. You can also control cookies in your browser settings.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>External links and top-up stores</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>Some links may lead to official stores, accessory retailers, or top-up providers, and some may be affiliate links. Those providers apply their own privacy policies to accounts, payments, and orders. YallaPlayGuide does not receive your store password or full payment-card details.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>Email and choices</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>If you contact us, we use your email address and message to respond and to investigate corrections. Do not send account passwords or payment receipts containing full card details. Depending on your location, you may have rights to request access to, correction of, or deletion of personal information we hold; write to <a class="text-amber-400 hover:underline" href="mailto:contact@yallaplayguide.com">contact@yallaplayguide.com</a>. We may update this policy and will change the date above when we do.</p>'),
+        'terms.html': ('Terms of Service', 'Terms for using YallaPlayGuide guides, redeem-code pages, sensitivity presets, and top-up tools.', '<h1 class=\'text-3xl sm:text-4xl font-black text-white mb-4\'>Terms of Service</h1><p class=\'text-slate-300 leading-relaxed mb-4\'><strong>Last updated: 20 December 2026.</strong> By using YallaPlayGuide, you agree to these terms.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>Guides and presets</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>Guides, sensitivity presets, redeem-code listings, and top-up comparisons are provided for general information. Game updates can change recoil, control response, code availability, pack prices, and regional offers without notice. Test sensitivity changes in training mode and confirm a code or price through the official game or store channel before relying on it.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>Fair play</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>You must not use this site to obtain or distribute cheats, hacks, modified game clients, stolen accounts, or methods for evading a publisher’s enforcement systems. YallaPlayGuide may remove or refuse material that promotes unfair play. Game names and trademarks belong to their respective owners; coverage does not imply endorsement.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>Purchases and external links</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>Top-up and accessory purchases are made with third-party stores, not with YallaPlayGuide. We are not responsible for a store’s pricing, delivery, refund, account, or regional eligibility decisions. Check the seller’s identity and the final checkout amount before paying, and never share a game password with a seller.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>Acceptable use and liability</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>Do not disrupt the site, attempt unauthorised access, overload it with automated requests, or republish its guides and datasets as your own. The site is provided “as is”; to the extent permitted by law, we are not liable for an expired code, a changed store price, account action taken by a game publisher, or losses arising from third-party services.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>Changes</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>We may update guides, tools, and these terms as games and storefronts change. Questions can be sent to <a class="text-amber-400 hover:underline" href="mailto:contact@yallaplayguide.com">contact@yallaplayguide.com</a>.</p>'),
+        'disclaimer.html': ('Affiliate Disclosure', 'How affiliate links to game accessories and top-up stores work on YallaPlayGuide.', "<h1 class='text-3xl sm:text-4xl font-black text-white mb-4'>Affiliate Disclosure</h1><p class='text-slate-300 leading-relaxed mb-4'>Some links on YallaPlayGuide may be affiliate links to official accessories, retailers, or top-up stores. If you buy through one, we may earn a commission at no additional cost to you.</p><p class='text-slate-300 leading-relaxed mb-4'>Affiliate status does not make a redeem code valid, guarantee a sensitivity preset, or change the pack prices shown by a store. Always confirm the seller, region, final price, and refund terms at checkout, and use official redemption channels for game codes.</p>"),
+        'contact.html': ('Contact Us', 'Contact YallaPlayGuide about expired codes, device presets, corrections, and guide requests.', '<h1 class=\'text-3xl sm:text-4xl font-black text-white mb-4\'>Contact Us</h1><p class=\'text-slate-300 leading-relaxed mb-4\'>For an expired redeem code, a device preset that no longer fits the current game version, a broken link, or a guide request, email <a class="text-amber-400 hover:underline" href="mailto:contact@yallaplayguide.com"><strong>contact@yallaplayguide.com</strong></a>.</p><p class=\'text-slate-300 leading-relaxed mb-4\'>Please include the page address and, for sensitivity reports, your device model, frame-rate setting, control layout, and game version. For a code report, include the game, region or server, and the message shown by the official redemption page.</p><p class=\'text-slate-300 leading-relaxed mb-4\'>Never send your game password, payment-card details, or identity documents. We cannot recover game accounts or reverse a publisher’s ban.</p>'),
     }
-    for fname, (lt, lb) in legal.items():
-        (DIST / fname).write_text(render_page(lt, lt, f"<div class='max-w-3xl mx-auto'>{lb}</div>", "en", f"/{fname}", f"/{fname}", f"/{fname}"), encoding="utf-8")
+    for fname, (lt, ld, lb) in legal.items():
+        (DIST / fname).write_text(render_page(lt, ld, f"<div class='max-w-3xl mx-auto'>{lb}</div>", "en", f"/{fname}", f"/{fname}", f"/{fname}"), encoding="utf-8")
 
+    write_site_infrastructure()
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     (DIST / "ads.txt").write_text("# Paste your Google AdSense pub-XXXXXXXXXXXXXXXX line here once approved\n", encoding="utf-8")
     (DIST / "rss.xml").write_text(build_rss(rss_items), encoding="utf-8")
-    sitemap_items = "\n".join(f"  <url><loc>{u}</loc></url>" for u in sorted(set(urls)))
+    sitemap_items = "\n".join(f"  <url><loc>{u}</loc></url>" for u in sorted({normalize_url(u) for u in urls}))
     (DIST / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sitemap_items}\n</urlset>\n', encoding="utf-8")
     print(f"Built {len(DEVICES)*2} bilingual device pages + {len(articles)} guides + {len(rss_items)} Pin PNGs + rss.xml into dist/")
 
