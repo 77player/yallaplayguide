@@ -68,6 +68,84 @@ def normalize_html_links(markup):
     return pattern.sub(repl, markup)
 
 
+# --- A5 E-E-A-T minimal set (2026-12-20): editorial byline, dates, sources ---
+PAGE_UPDATED = "2026-12-20"  # date byline/source/methodology links were added
+# Official game/store pages, each verified reachable (HTTP 200) on 2026-12-20.
+GAME_SOURCES = {
+    "PUBG Mobile": [("PUBG Mobile (official site)", "https://www.pubgmobile.com/")],
+    "PUBG Mobile & CODM": [("PUBG Mobile (official site)", "https://www.pubgmobile.com/")],
+    "Free Fire": [("Garena Free Fire (official site)", "https://ff.garena.com/en/")],
+    "EA Sports FC Mobile": [("EA Sports FC Mobile (EA official site)", "https://www.ea.com/games/ea-sports-fc/fc-mobile")],
+    "Whiteout Survival": [("Century Games (publisher site)", "https://www.centurygames.com/")],
+}
+STORE_SOURCES = [
+    ("Google Play Help: redeem codes", "https://support.google.com/googleplay/answer/2479637"),
+]
+
+def byline_html(lang, date_s):
+    is_ar = lang == "ar"
+    meth = "/methodology.html" if is_ar else "/en/methodology.html"
+    if is_ar:
+        return (f'<p class="text-xs sm:text-sm text-slate-400 mb-5">بقلم <span class="font-bold text-slate-200">فريق تحرير YallaPlayGuide</span> · '
+                f'نُشر في <time datetime="{html.escape(date_s)}">{html.escape(date_s)}</time> · '
+                f'حُدّثت الصفحة في <time datetime="{PAGE_UPDATED}">{PAGE_UPDATED}</time> · '
+                f'<a href="{meth}" class="text-amber-400 hover:underline">منهجيتنا ومصادرنا</a></p>')
+    return (f'<p class="text-xs sm:text-sm text-slate-400 mb-5">By <span class="font-bold text-slate-200">YallaPlayGuide Editorial Team</span> · '
+            f'Published <time datetime="{html.escape(date_s)}">{html.escape(date_s)}</time> · '
+            f'Page updated <time datetime="{PAGE_UPDATED}">{PAGE_UPDATED}</time> · '
+            f'<a href="{meth}" class="text-amber-400 hover:underline">Methodology &amp; sources</a></p>')
+
+def sources_html(lang, game):
+    is_ar = lang == "ar"
+    meth = "/methodology.html" if is_ar else "/en/methodology.html"
+    links = GAME_SOURCES.get(game, []) + STORE_SOURCES
+    items = "".join(
+        f'<li><a href="{url}" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">{html.escape(name)}</a></li>'
+        for name, url in links)
+    if is_ar:
+        return ('<section class="mt-10 rounded-2xl bg-slate-900 border border-slate-800 p-5">'
+                '<h2 class="text-base font-extrabold text-white mb-2">المصادر والمنهجية</h2>'
+                '<p class="text-xs sm:text-sm text-slate-300 leading-relaxed">إعدادات الحساسية والنصائح هنا '
+                'توصيات تحريرية للتجربة في وضع التدريب، وليست بيانات رسمية من مطوّر اللعبة. أكواد الاسترداد '
+                'والأسعار تتغير دون إشعار؛ تحقق دائماً عبر القناة الرسمية:</p>'
+                f'<ul class="list-disc ps-5 text-xs sm:text-sm space-y-1 mt-2">{items}</ul>'
+                f'<p class="text-xs sm:text-sm text-slate-300 leading-relaxed mt-2"><a href="{meth}" class="text-amber-400 hover:underline">كيف نعدّ الأدلة والأدوات</a></p></section>')
+    return ('<section class="mt-10 rounded-2xl bg-slate-900 border border-slate-800 p-5">'
+            '<h2 class="text-base font-extrabold text-white mb-2">Sources &amp; method</h2>'
+            '<p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Sensitivity presets and tips here are '
+            'editorial recommendations to test in training mode, not official data from the game developer. '
+            'Redeem codes and pack prices change without notice; always confirm through the official channel:</p>'
+            f'<ul class="list-disc ps-5 text-xs sm:text-sm space-y-1 mt-2">{items}</ul>'
+            f'<p class="text-xs sm:text-sm text-slate-300 leading-relaxed mt-2"><a href="{meth}" class="text-amber-400 hover:underline">How we prepare guides and tools</a></p></section>')
+
+def methodology_body(lang):
+    is_ar = lang == "ar"
+    src_items = "".join(
+        f'<li><a href="{url}" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">{html.escape(name)}</a></li>'
+        for links in list(GAME_SOURCES.values()) + [STORE_SOURCES] for name, url in links)
+    if is_ar:
+        return f"""<h1 class='text-3xl sm:text-4xl font-black text-white mb-4'>المنهجية والمصادر</h1>
+<p class='text-slate-300 leading-relaxed mb-4'>إعداد فريق تحرير YallaPlayGuide. حُدّثت الصفحة في {PAGE_UPDATED}. نستخدم توقيع «فريق التحرير» بدلاً من اختراع أسماء كتّاب أو خبرات شخصية، ولا ندّعي أن إعداداتنا قياسات رسمية من مطوّري الألعاب.</p>
+<h2 class='text-xl font-extrabold text-white mt-8 mb-3'>كيف تُعدّ الأدلة</h2>
+<p class='text-slate-300 leading-relaxed mb-4'>تُبنى أدلة الحساسية والتكتيك على إعدادات شائعة الاستخدام بين لاعبي الشرق الأوسط، مُكيّفة حسب فئة الجهاز ومعدل الإطارات، وتُقدَّم كنقطة بداية للتجربة في وضع التدريب لا كضمان لنتائج. تختلف النتيجة حسب قبضة اليد وحجم الشاشة وأسلوب اللعب، لذا عدّل القيم تدريجياً بدلاً من نسخها كما هي.</p>
+<h2 class='text-xl font-extrabold text-white mt-8 mb-3'>الأكواد والأسعار</h2>
+<p class='text-slate-300 leading-relaxed mb-4'>أكواد الاسترداد وعروض الشحن تتغير وتنتهي دون إشعار. نربط في كل دليل بالقناة الرسمية للعبة أو المتجر للتحقق قبل الاعتماد على أي كود أو سعر، ولا نبيع الأكواد ولا نطلب كلمات مرور الحسابات أبداً.</p>
+<h2 class='text-xl font-extrabold text-white mt-8 mb-3'>المصادر الرسمية</h2>
+<ul class='list-disc ps-5 text-slate-300 leading-relaxed mb-4 space-y-1'>{src_items}</ul>
+<h2 class='text-xl font-extrabold text-white mt-8 mb-3'>التواريخ والتصحيحات</h2>
+<p class='text-slate-300 leading-relaxed mb-4'>يعرض كل دليل تاريخ نشره الأصلي من سجلاتنا التحريرية، وتاريخاً منفصلاً لتحديث الصفحة عند إضافة المصادر أو تعديل المحتوى تعديلاً جوهرياً (الأحدث: {PAGE_UPDATED}). إذا وجدت كوداً منتهياً أو إعداداً لا يعمل على جهازك، أخبرنا عبر <a class='text-amber-400 hover:underline' href='/contact.html'>صفحة التواصل</a> مع ذكر الجهاز واللعبة.</p>"""
+    return f"""<h1 class='text-3xl sm:text-4xl font-black text-white mb-4'>Methodology &amp; Data Sources</h1>
+<p class='text-slate-300 leading-relaxed mb-4'>Prepared by the YallaPlayGuide Editorial Team. Page updated {PAGE_UPDATED}. We use an editorial-team byline rather than inventing individual author names or credentials, and we do not claim our presets are official measurements from game developers.</p>
+<h2 class='text-xl font-extrabold text-white mt-8 mb-3'>How guides are prepared</h2>
+<p class='text-slate-300 leading-relaxed mb-4'>Sensitivity and tactics guides start from settings commonly used by Middle East players, adapted by device class and frame rate, and are offered as a starting point to test in training mode — not a guarantee of results. Grip, screen size, and play style all change what works, so adjust values gradually instead of copying them blindly.</p>
+<h2 class='text-xl font-extrabold text-white mt-8 mb-3'>Codes and prices</h2>
+<p class='text-slate-300 leading-relaxed mb-4'>Redeem codes and top-up offers change and expire without notice. Each guide links to the official game or store channel so you can confirm before relying on a code or price. We never sell codes and never ask for account passwords.</p>
+<h2 class='text-xl font-extrabold text-white mt-8 mb-3'>Official sources</h2>
+<ul class='list-disc ps-5 text-slate-300 leading-relaxed mb-4 space-y-1'>{src_items}</ul>
+<h2 class='text-xl font-extrabold text-white mt-8 mb-3'>Dates and corrections</h2>
+<p class='text-slate-300 leading-relaxed mb-4'>Each guide shows its original publication date from our editorial records, plus a separate page-updated date when sourcing is added or content is materially revised (most recently {PAGE_UPDATED}). If a code has expired or a preset does not work on your device, tell us via the <a class='text-amber-400 hover:underline' href='/contact.html'>contact page</a> with your device and game.</p>"""
+
+
 def write_site_infrastructure():
     """Write canonical-host redirects and brand assets into the Pages output."""
     DIST.mkdir(parents=True, exist_ok=True)
@@ -414,6 +492,7 @@ def render_page(title, desc, body_html, lang="ar", canonical_path="/", alt_ar="/
         <a href="/rss.xml" class="hover:text-amber-400">RSS</a>
         <a href="{nav_codes}" class="hover:text-emerald-400">{lbl_codes}</a>
         <a href="{nav_sens}" class="hover:text-amber-400">{lbl_sens}</a>
+        <a href="{'/methodology.html' if is_ar else '/en/methodology.html'}" class="hover:text-white">{'المنهجية' if is_ar else 'Methodology'}</a>
         <a href="/about.html" class="hover:text-white">About</a>
         <a href="/privacy.html" class="hover:text-white">Privacy</a>
         <a href="/terms.html" class="hover:text-white">Terms</a>
@@ -479,6 +558,7 @@ def device_page_html(d, lang="ar"):
           <a href="{'/tools/codes.html' if is_ar else '/en/tools/codes.html'}" class="px-3.5 py-2 rounded-xl bg-emerald-400 text-slate-950 font-extrabold text-xs">{'أكواد اليوم' if is_ar else 'Codes'}</a>
         </div>
       </div>
+      <p class="text-xs sm:text-sm text-slate-400 mt-6">{'إعداد فريق تحرير YallaPlayGuide' if is_ar else 'Prepared by the YallaPlayGuide Editorial Team'} · {'حُدّثت الصفحة في' if is_ar else 'Page updated'} {PAGE_UPDATED} · <a href="{'/methodology.html' if is_ar else '/en/methodology.html'}" class="text-amber-400 hover:underline">{'المنهجية والمصادر' if is_ar else 'Methodology &amp; sources'}</a></p>
     </article>
     <script>
       document.getElementById('dev-copy').addEventListener('click', () => {{
@@ -599,7 +679,7 @@ def build():
         f"{SITE_URL}/tools/codes.html", f"{SITE_URL}/en/tools/codes.html",
         f"{SITE_URL}/tools/sensitivity.html", f"{SITE_URL}/en/tools/sensitivity.html",
         f"{SITE_URL}/tools/topup-calc.html", f"{SITE_URL}/en/tools/topup-calc.html",
-        f"{SITE_URL}/about.html", f"{SITE_URL}/privacy.html", f"{SITE_URL}/terms.html", f"{SITE_URL}/disclaimer.html", f"{SITE_URL}/contact.html",
+        f"{SITE_URL}/methodology.html", f"{SITE_URL}/en/methodology.html", f"{SITE_URL}/about.html", f"{SITE_URL}/privacy.html", f"{SITE_URL}/terms.html", f"{SITE_URL}/disclaimer.html", f"{SITE_URL}/contact.html",
     ]
     rss_items = []
     now_dt = datetime.datetime.now(datetime.timezone.utc)
@@ -729,7 +809,7 @@ def build():
                 pro_tip_html = f'<div class="my-6 rounded-2xl bg-emerald-950/60 border border-emerald-400/40 p-4 sm:p-5"><div class="text-xs font-black text-emerald-300 uppercase mb-1">{pt_hdr}</div><p class="text-xs sm:text-sm text-slate-200 leading-relaxed">{html.escape(pt_txt)}</p></div>'
 
             # WhatsApp Viral Share + Quick Tools Bar
-            wa_text = urllib.parse.quote(f"{title} - {SITE_URL}{link}")
+            wa_text = urllib.parse.quote(f"{title} - {SITE_URL}{canonical_path(link)}")
             wa_lbl = "شارك الدليل مع سكوادك على واتساب" if is_ar else "Share with Your Squad on WhatsApp"
             tools_bar = f"""
             <div class="my-8 p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
@@ -745,8 +825,9 @@ def build():
             </div>"""
 
             faq_title = "الأسئلة الشائعة" if is_ar else "Frequently Asked Questions"
-            art_body = f'<article class="max-w-3xl mx-auto"><div class="text-xs text-emerald-400 font-bold mb-2">{html.escape(game)} · {html.escape(date_s)}</div><h1 class="text-2xl sm:text-4xl font-black text-white leading-tight mb-4">{html.escape(title)}</h1><p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-5">{html.escape(intro)}</p>{preset_html}{table_html}{"".join(sec_parts)}{pro_tip_html}{tools_bar}<h3 class="text-lg font-extrabold text-white mt-8 mb-3">{faq_title}</h3><div class="space-y-3">{"".join(faq_parts)}</div></article>'
-            (DIST / ("articles" if is_ar else "en/articles") / f"{slug}.html").write_text(render_page(title, excerpt, art_body, lang, link, ar_path, en_path), encoding="utf-8")
+            art_body = f'<article class="max-w-3xl mx-auto"><div class="text-xs text-emerald-400 font-bold mb-2">{html.escape(game)} · {html.escape(date_s)}</div><h1 class="text-2xl sm:text-4xl font-black text-white leading-tight mb-4">{html.escape(title)}</h1>{byline_html(lang, date_s)}<p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-5">{html.escape(intro)}</p>{preset_html}{table_html}{"".join(sec_parts)}{pro_tip_html}{tools_bar}<h3 class="text-lg font-extrabold text-white mt-8 mb-3">{faq_title}</h3><div class="space-y-3">{"".join(faq_parts)}</div>{sources_html(lang, game)}</article>'
+            art_schema = {"@context": "https://schema.org", "@type": "Article", "headline": title, "inLanguage": lang, "datePublished": date_s, "dateModified": PAGE_UPDATED, "author": {"@type": "Organization", "name": "YallaPlayGuide Editorial Team"}, "publisher": {"@type": "Organization", "name": "YallaPlayGuide"}}
+            (DIST / ("articles" if is_ar else "en/articles") / f"{slug}.html").write_text(render_page(title, excerpt, art_body, lang, link, ar_path, en_path, schema_json=art_schema), encoding="utf-8")
 
         dev_links = "".join(
             f'<a href="{"/devices/" if is_ar else "/en/devices/"}{d["slug"]}.html" class="p-3 rounded-xl bg-slate-900 border border-slate-800 hover:border-amber-400/60 flex items-center justify-between text-xs font-bold text-slate-200"><span>{d["ar"] if is_ar else d["name"]}</span><span class="text-emerald-400">{d["fps"]}</span></a>'
@@ -784,6 +865,9 @@ def build():
     }
     for fname, (lt, ld, lb) in legal.items():
         (DIST / fname).write_text(render_page(lt, ld, f"<div class='max-w-3xl mx-auto'>{lb}</div>", "en", f"/{fname}", f"/{fname}", f"/{fname}"), encoding="utf-8")
+
+    (DIST / "methodology.html").write_text(render_page("المنهجية والمصادر", "كيف يعدّ فريق تحرير YallaPlayGuide الأدلة والأدوات، والمصادر الرسمية للتحقق من الأكواد والأسعار.", f"<div class='max-w-3xl mx-auto'>{methodology_body('ar')}</div>", "ar", "/methodology.html", "/methodology.html", "/en/methodology.html"), encoding="utf-8")
+    (DIST / "en/methodology.html").write_text(render_page("Methodology & Data Sources", "How the YallaPlayGuide editorial team prepares guides and tools, and the official sources for checking codes and prices.", f"<div class='max-w-3xl mx-auto'>{methodology_body('en')}</div>", "en", "/en/methodology.html", "/methodology.html", "/en/methodology.html"), encoding="utf-8")
 
     write_site_infrastructure()
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
