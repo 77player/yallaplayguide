@@ -261,7 +261,7 @@ def render_page(title, desc, body_html, lang="ar", canonical_path="/", alt_ar="/
     switch_href = alt_en if is_ar else alt_ar
     switch_label = "EN" if is_ar else "العربية"
 
-    lbl_codes = "أكواد اليوم" if is_ar else "Redeem Codes"
+    lbl_codes = "أكواد الاسترداد" if is_ar else "Redeem Codes"
     lbl_sens = "الحساسية" if is_ar else "Sensitivity"
     lbl_calc = "حاسبة الشحن" if is_ar else "Top-Up"
     sub_brand = "دليل ألعاب الشرق الأوسط" if is_ar else "MENA Mobile Gaming Hub"
@@ -371,11 +371,11 @@ def device_page_html(d, lang="ar"):
       <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
         <div>
           <div class="text-sm font-extrabold text-white">{'تريد تخصيص الحساسية لسلاح AKM أو 4 أصابع؟' if is_ar else 'Want custom AKM or 4-Finger Claw numbers?'}</div>
-          <div class="text-xs text-slate-400 mt-1">{'جرب مولد الحساسية التفاعلي المجاني أو تحقق من أكواد اليوم.' if is_ar else 'Use our interactive generator or check today’s redeem codes.'}</div>
+          <div class="text-xs text-slate-400 mt-1">{'جرب مولد الحساسية التفاعلي المجاني أو تحقق من أكواد الاسترداد.' if is_ar else 'Use our interactive generator or check the redeem codes.'}</div>
         </div>
         <div class="flex gap-2 shrink-0">
           <a href="{'/tools/sensitivity.html' if is_ar else '/en/tools/sensitivity.html'}" class="px-3.5 py-2 rounded-xl bg-amber-400 text-slate-950 font-extrabold text-xs">{'مولد الحساسية' if is_ar else 'Generator'}</a>
-          <a href="{'/tools/codes.html' if is_ar else '/en/tools/codes.html'}" class="px-3.5 py-2 rounded-xl bg-emerald-400 text-slate-950 font-extrabold text-xs">{'أكواد اليوم' if is_ar else 'Codes'}</a>
+          <a href="{'/tools/codes.html' if is_ar else '/en/tools/codes.html'}" class="px-3.5 py-2 rounded-xl bg-emerald-400 text-slate-950 font-extrabold text-xs">{'أكواد الاسترداد' if is_ar else 'Codes'}</a>
         </div>
       </div>
     </article>
@@ -389,15 +389,17 @@ def device_page_html(d, lang="ar"):
 
 def codes_hub_html(codes, lang="ar"):
     is_ar = lang == "ar"
-    today = datetime.date.today().isoformat()
+    # Badge shows when the codes list itself was last refreshed (data/codes.json),
+    # not the build date: a rebuild must not claim codes were checked today.
+    updated = max((str(c.get('updated','')) for c in codes), default='')
     cards_json = json.dumps(codes, ensure_ascii=False)
     return f"""
     <section class="max-w-4xl mx-auto">
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-bold mb-3">
-        <span>{'آخر تحديث:' if is_ar else 'Last Checked:'} {today}</span>
+        <span>{'آخر تحديث للقائمة:' if is_ar else 'Codes list updated:'} {updated}</span>
       </div>
-      <h1 class="text-2xl sm:text-4xl font-black text-white mb-2">{'أكواد استرداد الألعاب اليومية للشرق الأوسط 2026' if is_ar else 'Daily Middle East Mobile Game Redeem Codes (2026)'}</h1>
-      <p class="text-sm text-slate-400 mb-6">{'تحديث تلقائي يومي لأحدث أكواد الهدايا الرسمية لببجي موبايل، فري فاير، والنجاة في الصقيع.' if is_ar else 'Daily-updated gift & redeem code tracker for PUBG Mobile, Free Fire, and Whiteout Survival.'}</p>
+      <h1 class="text-2xl sm:text-4xl font-black text-white mb-2">{'أكواد استرداد ألعاب الجوال للشرق الأوسط 2026' if is_ar else 'Middle East Mobile Game Redeem Codes (2026)'}</h1>
+      <p class="text-sm text-slate-400 mb-6">{'بوابات الاسترداد الرسمية لببجي موبايل وفري فاير والنجاة في الصقيع، إضافة إلى أي أكواد يمكن التحقق منها من إعلانات الناشر. قد تنتهي الأكواد دون إشعار — تأكد عبر البوابة الرسمية قبل الاعتماد على أي كود.' if is_ar else 'Official redemption portals for PUBG Mobile, Free Fire, and Whiteout Survival, plus any codes we can verify from publisher announcements. Codes can expire without notice — confirm on the official portal before relying on one.'}</p>
       <div id="codes-list" class="space-y-3"></div>
       <div id="c-toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 hidden px-4 py-2 rounded-xl bg-emerald-400 text-slate-950 font-extrabold text-xs shadow-xl">{'تم نسخ الكود!' if is_ar else 'Copied!'}</div>
     </section>
@@ -481,7 +483,7 @@ def build_rss(items):
     return (
         '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">\n  <channel>\n'
         f"    <title>YallaPlayGuide — MENA Mobile Gaming Guides &amp; Sensitivity Presets</title>\n    <link>{SITE_URL}/</link>\n"
-        f"    <description>PUBG Mobile zero-recoil device sensitivity presets, daily redeem codes, and Middle East mobile gaming guides.</description>\n    <lastBuildDate>{now_rfc}</lastBuildDate>\n"
+        f"    <description>PUBG Mobile zero-recoil device sensitivity presets, redeem codes, and Middle East mobile gaming guides.</description>\n    <lastBuildDate>{now_rfc}</lastBuildDate>\n"
         + "\n".join(item_xml) + "\n  </channel>\n</rss>\n"
     )
 
@@ -605,8 +607,8 @@ def build():
     now_dt = datetime.datetime.now(datetime.timezone.utc)
 
     # 3 Interactive Tools (AR + EN)
-    (DIST / "tools/codes.html").write_text(render_page("أكواد استرداد الألعاب اليومية 2026", "أحدث أكواد ببجي وفري فاير", codes_hub_html(codes, "ar"), "ar", "/tools/codes.html", "/tools/codes.html", "/en/tools/codes.html"), encoding="utf-8")
-    (DIST / "en/tools/codes.html").write_text(render_page("Daily Mobile Game Redeem Codes 2026", "Updated PUBG Mobile & Free Fire redeem codes", codes_hub_html(codes, "en"), "en", "/en/tools/codes.html", "/tools/codes.html", "/en/tools/codes.html"), encoding="utf-8")
+    (DIST / "tools/codes.html").write_text(render_page("أكواد استرداد ألعاب الجوال 2026", "بوابات الاسترداد الرسمية لببجي وفري فاير", codes_hub_html(codes, "ar"), "ar", "/tools/codes.html", "/tools/codes.html", "/en/tools/codes.html"), encoding="utf-8")
+    (DIST / "en/tools/codes.html").write_text(render_page("Mobile Game Redeem Codes 2026", "Official PUBG Mobile & Free Fire redemption portals", codes_hub_html(codes, "en"), "en", "/en/tools/codes.html", "/tools/codes.html", "/en/tools/codes.html"), encoding="utf-8")
     (DIST / "tools/sensitivity.html").write_text(render_page("مولد حساسية ببجي موبايل 2026 بدون ارتداد — Sensitivity Generator", "أفضل كود وحاسبة حساسية ببجي موبايل 2026 بدون ارتداد لجهازك (جيروسكوب + ADS) لسيرفر الشرق الأوسط والسعودية", sensitivity_tool_html("ar"), "ar", "/tools/sensitivity.html", "/tools/sensitivity.html", "/en/tools/sensitivity.html"), encoding="utf-8")
     (DIST / "en/tools/sensitivity.html").write_text(render_page("PUBG Mobile Sensitivity Generator 2026", "Zero-recoil PUBG Mobile ADS and Gyroscope calculator", sensitivity_tool_html("en"), "en", "/en/tools/sensitivity.html", "/tools/sensitivity.html", "/en/tools/sensitivity.html"), encoding="utf-8")
     (DIST / "tools/topup-calc.html").write_text(render_page("حاسبة شحن ألعاب الخليج", "حاسبة شحن شدات ببجي بالريال والدرهم", topup_calc_html("ar"), "ar", "/tools/topup-calc.html", "/tools/topup-calc.html", "/en/tools/topup-calc.html"), encoding="utf-8")
@@ -753,7 +755,7 @@ def build():
                 <a href="https://wa.me/?text={wa_text}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs whitespace-nowrap transition-all">{wa_lbl} →</a>
               </div>
               <div class="pt-3 border-t border-slate-800 flex flex-wrap gap-2">
-                <a href="{'/tools/codes.html' if is_ar else '/en/tools/codes.html'}" class="px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 hover:border-emerald-400 text-xs font-bold text-emerald-300">{'أكواد الاسترداد اليومية' if is_ar else 'Daily Redeem Codes'}</a>
+                <a href="{'/tools/codes.html' if is_ar else '/en/tools/codes.html'}" class="px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 hover:border-emerald-400 text-xs font-bold text-emerald-300">{'أكواد الاسترداد' if is_ar else 'Redeem Codes'}</a>
                 <a href="{'/tools/sensitivity.html' if is_ar else '/en/tools/sensitivity.html'}" class="px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 hover:border-amber-400 text-xs font-bold text-amber-300">{'مولد حساسية ببجي' if is_ar else 'PUBG Sensitivity Tool'}</a>
                 <a href="{'/tools/topup-calc.html' if is_ar else '/en/tools/topup-calc.html'}" class="px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 hover:border-sky-400 text-xs font-bold text-sky-300">{'حاسبة الشحن (SAR/AED)' if is_ar else 'SAR/AED Top-Up Calc'}</a>
               </div>
@@ -772,9 +774,9 @@ def build():
         <section class="rounded-3xl bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 border border-slate-800 p-6 sm:p-10 mb-8">
           <div class="inline-block px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-bold mb-3">{'تحديث تلقائي يومي · السعودية والإمارات 2026' if is_ar else 'Daily Updated · Saudi Arabia & UAE 2026'}</div>
           <h1 class="text-3xl sm:text-5xl font-black text-white leading-tight mb-3">{'دليلك الاحترافي لأقوى <span class="gold-grad">ألعاب الموبايل</span> في الشرق الأوسط' if is_ar else 'Your Pro Hub for <span class="gold-grad">Middle East Mobile</span> Gaming'}</h1>
-          <p class="text-sm sm:text-base text-slate-300 max-w-2xl mb-6">{'أكواد الاسترداد اليومية، إعدادات حساسية ببجي لكل جهاز، حاسبة الشحن بالريال والدرهم، وأدلة عميقة للاعبي الخليج.' if is_ar else 'Daily redeem codes, device-specific PUBG sensitivity presets, SAR/AED top-up calculator, and deep MENA gaming guides.'}</p>
+          <p class="text-sm sm:text-base text-slate-300 max-w-2xl mb-6">{'أكواد الاسترداد، إعدادات حساسية ببجي لكل جهاز، حاسبة الشحن بالريال والدرهم، وأدلة عميقة للاعبي الخليج.' if is_ar else 'Redeem codes, device-specific PUBG sensitivity presets, SAR/AED top-up calculator, and deep MENA gaming guides.'}</p>
           <div class="flex flex-wrap gap-2.5">
-            <a href="{'/tools/codes.html' if is_ar else '/en/tools/codes.html'}" class="px-5 py-3 rounded-xl bg-emerald-400 text-slate-950 font-extrabold text-xs sm:text-sm">{'أكواد الاسترداد اليومية' if is_ar else 'Daily Redeem Codes'}</a>
+            <a href="{'/tools/codes.html' if is_ar else '/en/tools/codes.html'}" class="px-5 py-3 rounded-xl bg-emerald-400 text-slate-950 font-extrabold text-xs sm:text-sm">{'أكواد الاسترداد' if is_ar else 'Redeem Codes'}</a>
             <a href="{'/tools/sensitivity.html' if is_ar else '/en/tools/sensitivity.html'}" class="px-5 py-3 rounded-xl bg-amber-400 text-slate-950 font-extrabold text-xs sm:text-sm">{'مولد الحساسية المجاني' if is_ar else 'Sensitivity Generator'}</a>
             <a href="{'/tools/free-fire-dpi.html' if is_ar else '/en/tools/free-fire-dpi.html'}" class="px-5 py-3 rounded-xl bg-rose-500 hover:bg-rose-400 text-white font-extrabold text-sm">{"🎯 مولد DPI فري فاير" if is_ar else "🎯 Free Fire DPI Tool"}</a>
             <a href="{'/tools/topup-calc.html' if is_ar else '/en/tools/topup-calc.html'}" class="px-5 py-3 rounded-xl bg-slate-800 border border-slate-700 text-slate-200 font-extrabold text-xs sm:text-sm">{'حاسبة الشحن (SAR/AED)' if is_ar else 'GCC Top-Up Calc'}</a>
