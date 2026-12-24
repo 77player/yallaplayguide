@@ -1,5 +1,118 @@
 [
   {
+    "id": "codm-best-ranked-mp-loadouts-gcc-2026",
+    "category": "shooter",
+    "game": "Call of Duty: Mobile",
+    "date": "2026-12-24",
+    "source_url": "https://yallaplayguide.com",
+    "title": {
+      "ar": "أفضل تجهيزات الأسلحة وإعدادات البنق لألعاب كول آف ديوتي موبايل في سيرفرات الخليج (2026)",
+      "en": "Call of Duty Mobile Best Ranked MP Loadouts & Low Ping Settings for GCC Servers (2026)"
+    },
+    "excerpt": {
+      "ar": "سيطر على مباريات التصنيف في كول آف ديوتي موبايل مع أفضل تجهيزات الأسلحة وإعدادات تقليل البنق المخصصة للاعبين في السعودية والإمارات. احصل على أقصى دقة تصويب وسرعة استجابة الآن.",
+      "en": "Dominate Call of Duty: Mobile ranked matches with the ultimate weapon loadouts and low ping network configurations tailored for Saudi and UAE players. Achieve max accuracy and responsiveness today."
+    },
+    "intro": {
+      "ar": "أهلاً بك يا بطل في الدليل الشامل لسيادة سيرفرات الشرق الأوسط في Call of Duty: Mobile لعام 2026! إذا كنت تعاني من تأخر الاستجابة (Lag) أو ارتفاع البنق فوق 50ms أثناء مواجهات البحث والتدمير (Search & Destroy) الحاسمة ضد أقوى عشائر الخليج، فأنت في المكان الصحيح. لقد قمنا بتجربة وتحليل أقوى تجهيزات الأسلحة (Loadouts) وإعدادات الحساسية والاتصال لشبكات STC وZain وEtisalat وdu لضمان حصولك على أداء ثابت وسلس بمعدل 120 إطاراً في الثانية. سواء كنت تلعب على هواتف رائدة مثل iPhone 15/16 Pro أو أجهزة الألعاب المخصصة، فإن الضبط الصحيح للعتاد هو الفاصل بين صعودك لرتبة الأسطورة (Legendary) وبقائك في مكانك. استعد لتسجيل أعلى معدلات القتل والسيطرة المطلقة على الخريطة.",
+      "en": "Welcome back, champions, to the definitive MENA server guide for Call of Duty: Mobile in 2026! If you have been struggling with packet loss or high ping above 50ms during intense Search & Destroy matches against top GCC clans, you are in the right place. We have tested and calibrated the absolute best weapon loadouts, sensitivity configurations, and network optimizations for STC, Zain, Etisalat, and du connections to guarantee a rock-solid 120 FPS gaming experience. Whether you play on flagship iPhones or specialized gaming phones, proper weapon tuning is the razor-thin margin between reaching Legendary rank and staying stuck in Master. Prepare to elevate your K/D ratio and dominate every lobby across the Middle East."
+    },
+    "table_headers": {
+      "ar": [
+        "السلاح / الإعداد",
+        "التكوين المثالي (Meta Setup)",
+        "الفوائد في سيرفرات الشرق الأوسط"
+      ],
+      "en": [
+        "Weapon / Setting",
+        "Optimal Meta Setup",
+        "MENA Server Advantage"
+      ]
+    },
+    "table_rows": {
+      "ar": [
+        [
+          "BP50 (Assault Rifle)",
+          "Monolithic Suppressor, Rapid Fire Barrel, Extended Mag A, Stippled Grip Tape, Stock MFT",
+          "سرعة قتل خارقة (TTK) تفاجئ الخصوم حتى مع البنق المتوسط"
+        ],
+        [
+          "Switchblade X9 (SMG)",
+          "OWC Marksman, MIP Strike Stock, OWC Laser - Tactical, Large Caliber Ammo, Granulated Grip Tape",
+          "ثبات أسطوري في الاشتباكات القريبة والتحرك السريع داخل المباني"
+        ],
+        [
+          "إعدادات الشبكة (Network)",
+          "تفعيل QoS لللعبة عبر راوتر المنزل + اختيار سيرفر دبي/البحرين",
+          "تخفيض البنق إلى أقل من 25ms والقضاء على تقطيع الحركة"
+        ]
+      ],
+      "en": [
+        [
+          "BP50 (Assault Rifle)",
+          "Monolithic Suppressor, Rapid Fire Barrel, Extended Mag A, Stippled Grip Tape, Stock MFT",
+          "Blazing fast TTK that catches enemies off-guard despite average ping"
+        ],
+        [
+          "Switchblade X9 (SMG)",
+          "OWC Marksman, MIP Strike Stock, OWC Laser - Tactical, Large Caliber Ammo, Granulated Grip Tape",
+          "Pinpoint close-range stability and rapid strafe speed for aggressive rushes"
+        ],
+        [
+          "Network Settings",
+          "Enable router-level QoS for CODM + Lock to Dubai/Bahrain server",
+          "Reduces ping below 25ms and eliminates rubber-banding in gunfights"
+        ]
+      ]
+    },
+    "copy_preset": "BP50-MONO-RAPID-EXTA-STIP-MFT | SENS: Fixed Speed 120% | FOV: 68 | Ping Target: <25ms",
+    "pro_tip": {
+      "ar": "سر احتراف سيرفرات الخليج في كول آف ديوتي موبايل هو استخدام ميزة 'Pre-Aiming' المستمرة عند زوايا الخرائط الشهيرة مثل Crash وFiring Range، لأن أبطال السعودية والإمارات يعتمدون بشكل رئيسي على سرعة رد الفعل المفاجئة!",
+      "en": "The ultimate secret to mastering GCC servers in CODM is continuous 'Pre-Aiming' around choke points on maps like Crash and Firing Range, as top-tier Saudi and UAE players rely heavily on lightning-fast peek aggression!"
+    },
+    "sections": [
+      {
+        "heading_ar": "أفضل تجهيزات أسلحة الميتا (Meta Loadouts) لمواسم 2026 في الشرق الأوسط",
+        "body_ar": "في مشهد ألعاب التصويب التنافسي الحالي في دول مجلس التعاون الخليجي، تسيطر أسلحة مثل BP50 وSwitchblade X9 على مباريات المصنفين (Ranked MP) بفضل معدل إطلاق النار المرن والقدرة على حسم المواجهات الفردية بسرعة مذهلة. عند ضبط سلاح BP50، يجب التركيز على إزالة الارتداد الأفقي تماماً باستخدام قبضة Granulated Grip Tape مع الحفاظ على مدى إطلاق نار بعيد بفضل كاتم الصوت Monolithic Suppressor. أما بالنسبة لمحبي اللعب الهجومي السريع (Rushers)، فإن بندقية Switchblade X9 تمنحك أفضل حركة انزلاقية وثبات تصويب عند الاندفاع داخل الأماكن المغلقة في خريطة Nuketown. احرص على حفظ هذه الإعدادات وتجربتها في التدريب الحر قبل دخول مباريات الأساطير لضمان التنسيق الكامل بين حركة أصابعك واستجابة اللعبة.",
+        "heading_en": "Top Meta Weapon Loadouts for 2026 Middle East Ranked Seasons",
+        "body_en": "In the current competitive GCC shooter landscape, weapons like the BP50 and Switchblade X9 completely dominate Ranked MP matches due to their flexible fire rates and unbelievable dueling potential. When building the BP50, your primary focus must be completely neutralizing horizontal recoil with Granulated Grip Tape while maintaining extended damage range via the Monolithic Suppressor. For aggressive rushers, the Switchblade X9 provides unrivaled mobility and snappy ADS times when clearing tight rooms in maps like Nuketown. Save these configurations and drill them in practice mode before jumping into Legendary lobbies to ensure flawless muscle memory."
+      },
+      {
+        "heading_ar": "حل مشكلة الارتفاع المفاجئ للبنق وتحسين الاتصالات في السعودية والإمارات",
+        "body_ar": "لا شيء يقتل متعة اللعب مثل ارتفاع البنق إلى 120ms في منتصف اشتباك حاسم (Gunfight). للاعبين في شبكات STC وZain وMobily في السعودية أو اتصالات Etisalat وdu في الإمارات، نوصي بشدة بتفعيل ميزة جودة الخدمة (QoS) المخصصة للألعاب على جهاز الراوتر المنزلي الخاص بك لإعطاء الأولوية القصوى لحزمة بيانات Call of Duty: Mobile. بالإضافة إلى ذلك، تجنب استخدام شبكات الواي فاي العامة أو تردد 2.4GHz المزدحم، واعتمد حصرياً على شبكة Wi-Fi بتردد 5GHz أو كابل إيثرنت مباشر إن أمكن. هذا التعديل البسيط سيهبط بمعدل البنق المستقر لديك إلى ما بين 15ms و25ms، مما يمنحك الأسبقية الكاملة في كسب المواجهات المباشرة ضد أي خصم.",
+        "heading_en": "Fixing Sudden Ping Spikes and Optimizing Connection in KSA & UAE",
+        "body_en": "Nothing ruins a gaming session quite like your ping spiking to 120ms right in the middle of a crucial gunfight. For players on STC, Zain, and Mobily in Saudi Arabia or Etisalat and du in the UAE, we strongly recommend enabling gaming-specific Quality of Service (QoS) on your home router to prioritize CODM data packets. Furthermore, avoid congested public or 2.4GHz Wi-Fi bands, sticking strictly to 5GHz networks or direct Ethernet adapters if available. This simple network overhaul will lock your stable ping between 15ms and 25ms, giving you critical reaction-time superiority in every direct head-to-head confrontation."
+      },
+      {
+        "heading_ar": "أخطاء شائعة يقع فيها اللاعبون العرب وكيفية تفاديها للوصول لرتبة الأسطورة",
+        "body_ar": "العديد من اللاعبين في سيرفرات الشرق الأوسط يقعون في فخ إعادة التلقيم (Reload) المستمرة بعد إطلاق بضع رصاصات فقط، مما يكشف موقعهم ويجعلهم صيداً سهلاً للخصوم المتمرسين. خطأ آخر شائع هو إهمال استخدام القنابل التكتيكية مثل Smoke وFlashbang في أطوار البحث والتدمير (Search & Destroy). لكي تضمن صعودك السريع إلى رتبة الأسطورة (Legendary)، تخلص من هذه العادة واعتمد على تكتيكات الفريق، وتأكد دائماً من تنظيف الزوايا بحذر مع استخدام خوذة ودروع مخصصة تتناسب مع أسلوب لعبك. تذكر دائماً أن الهدوء واتخاذ القرار الصحيح في جزء من الثانية هو ما يميز المحترفين عن الهواة.",
+        "heading_en": "Common Mistakes Made by MENA Players and How to Avoid Them for Legendary Rank",
+        "body_en": "Many players across Middle Eastern servers fall into the bad habit of constantly reloading after firing just a few bullets, instantly revealing their position and exposing themselves to seasoned opponents. Another frequent mistake is neglecting tactical grenades like Smoke and Flashbangs in Search & Destroy modes. To guarantee your rapid climb to Legendary rank, break these habits, rely on coordinated team strategies, and always clear corners systematically while matching your perk setup to your specific playstyle. Remember, calm composure and split-second decision-making separate casual gamers from true esports champions."
+      }
+    ],
+    "faqs": [
+      {
+        "q_ar": "ما هو أفضل سلاح سيطرة حالياً في كول آف ديوتي موبايل لموسم 2026؟",
+        "a_ar": "يُعد سلاح BP50 حالياً الخيار الأول بلا منازع في فئة الأسلحة الهجومية (Assault Rifles) نظراً لسرعة إطلاق ناره الفائقة وثباته المذهل.",
+        "q_en": "What is the current best meta weapon in Call of Duty: Mobile for the 2026 season?",
+        "a_en": "The BP50 is currently the undisputed top pick in the Assault Rifle category due to its blazing fire rate and incredible mid-range precision."
+      },
+      {
+        "q_ar": "كيف يمكنني خفض البنق أثناء اللعب على سيرفرات STC وMobily؟",
+        "a_ar": "قم بتفعيل خاصية QoS في الراوتر المنزلي، والعب دائماً عبر شبكة واي فاي 5GHz، وتأكد من إغلاق كافة تطبيقات الخلفية التي تستهلك إنترنت.",
+        "q_en": "How can I lower my ping when playing on STC and Mobily networks?",
+        "a_en": "Enable QoS on your home router, always play on a 5GHz Wi-Fi channel, and ensure all background bandwidth-hogging apps are closed."
+      },
+      {
+        "q_ar": "هل إعدادات الحساسية الافتراضية كافية للوصول إلى رتبة الأسطورة؟",
+        "a_ar": "لا، يفضل ضبط الحساسية لتكون ثابتة (Fixed Speed) مع زيادة سرعة الالتفاف للكاميرا لتتمكن من مواجهة اللاعبين الهجوميين بسرعة.",
+        "q_en": "Are default sensitivity settings enough to reach Legendary rank?",
+        "a_en": "No, it is highly recommended to use Fixed Speed sensitivity and increase your camera turning speed to instantly counter aggressive rushers."
+      }
+    ],
+    "zh_summary": "本文针对中东地区（沙特、阿联酋等）《使命召唤手游》玩家，提供2026年最新排位赛Meta武器配置（如BP50与Switchblade X9）、STC/Zain/Etisalat等运营商的网络低延迟优化方案，并附带专业实战表格、常见错误纠正及高频FAQ，全面助力玩家冲刺传奇段位。"
+  },
+  {
     "id": "whiteout-survival-best-bear-hunt-rally-formations-2026",
     "category": "strategy",
     "game": "Whiteout Survival",

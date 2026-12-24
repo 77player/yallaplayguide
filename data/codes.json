@@ -1,26 +1,26 @@
 [
   {
     "game": "PUBG Mobile",
-    "code": "Check official PUBG Mobile redemption portal",
-    "reward_ar": "تحقق من الموقع الرسمي للحصول على المكافآت",
-    "reward_en": "Check the official portal for latest rewards",
+    "code": "Check official PUBG Mobile redemption center for latest codes",
+    "reward_ar": "تحقق من مركز الاسترداد الرسمي للحصول على المكافآت",
+    "reward_en": "Check the official redemption center for rewards",
     "redeem_url": "https://www.pubgmobile.com/redeem",
-    "updated": "2026-12-22"
+    "updated": "2026-12-24"
   },
   {
     "game": "Free Fire",
-    "code": "Check official Free Fire redemption portal",
-    "reward_ar": "تحقق من موقع غارينا الرسمي لاسترداد الرموز",
-    "reward_en": "Check the official Garena reward site for active codes",
+    "code": "Check official Free Fire rewards portal for latest codes",
+    "reward_ar": "تحقق من موقع استرداد جوائز فري فاير الرسمي",
+    "reward_en": "Check the official Free Fire rewards portal for codes",
     "redeem_url": "https://reward.ff.garena.com/",
-    "updated": "2026-12-22"
+    "updated": "2026-12-24"
   },
   {
     "game": "Whiteout Survival",
-    "code": "Check official Whiteout Survival redemption portal",
-    "reward_ar": "تحقق من بوابة الاسترداد الرسمية للعبة وايت أوت سرفايفل",
-    "reward_en": "Check the official gift code portal for Whiteout Survival",
+    "code": "Check official Whiteout Survival gift code portal",
+    "reward_ar": "تحقق من بوابة رموز الهدايا الرسمية للعبة وايت أوت سرفايفل",
+    "reward_en": "Check the official Whiteout Survival gift code portal",
     "redeem_url": "https://wos-giftcode.centurygame.com/",
-    "updated": "2026-12-22"
+    "updated": "2026-12-24"
   }
 ]
