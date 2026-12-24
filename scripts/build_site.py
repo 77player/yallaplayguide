@@ -2,7 +2,6 @@ import datetime
 import email.utils
 import html
 import json
-import re
 import urllib.parse
 import subprocess
 import sys
@@ -20,194 +19,6 @@ CODES_FILE = Path("data/codes.json")
 DIST = Path("dist")
 SITE_URL = "https://yallaplayguide.com"
 ADSENSE_CLIENT = ""  # 过审后填入 ca-pub-XXXXXXXXXXXXXXXX
-
-CANONICAL_HOST = "yallaplayguide.com"
-LEGACY_REDIRECTS = {}
-FAVICON_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="YP">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6C85F"/><stop offset="1" stop-color="#D99B26"/></linearGradient></defs>
-  <rect width="64" height="64" rx="14" fill="url(#g)"/>
-  <circle cx="50" cy="14" r="5" fill="#10B981"/>
-  <text x="32" y="41" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="900" fill="#0B0F19">YP</text>
-</svg>
-"""
-
-
-def canonical_path(path):
-    """Return the extensionless URL path used as this site's canonical form."""
-    path = str(path or "/")
-    suffix = ""
-    for marker in ("?", "#"):
-        if marker in path:
-            path, tail = path.split(marker, 1)
-            suffix = marker + tail
-            break
-    if path.endswith("/index.html"):
-        path = path[:-len("index.html")]
-    elif path.endswith(".html"):
-        path = path[:-len(".html")]
-    return (path or "/") + suffix
-
-
-def normalize_url(url):
-    url = str(url)
-    if url.startswith(SITE_URL):
-        return SITE_URL + canonical_path(url[len(SITE_URL):] or "/")
-    return url
-
-
-def normalize_html_links(markup):
-    """Normalize internal page links without rewriting external .html links."""
-    pattern = re.compile(r'(href=)(["\'])((?:' + re.escape(SITE_URL) + r')?/[^"\'<>]*?\.html)((?:[?#][^"\'<>]*)?)\2')
-    def repl(match):
-        prefix, quote, target, suffix = match.groups()
-        if target.startswith(SITE_URL):
-            target = normalize_url(target)
-        else:
-            target = canonical_path(target)
-        return f"{prefix}{quote}{target}{suffix or ''}{quote}"
-    return pattern.sub(repl, markup)
-
-
-# --- A5 E-E-A-T minimal set (2026-12-20): editorial byline, dates, sources ---
-PAGE_UPDATED = "2026-12-20"  # date byline/source/methodology links were added
-# Official game/store pages, each verified reachable (HTTP 200) on 2026-12-20.
-GAME_SOURCES = {
-    "PUBG Mobile": [("PUBG Mobile (official site)", "https://www.pubgmobile.com/")],
-    "PUBG Mobile & CODM": [("PUBG Mobile (official site)", "https://www.pubgmobile.com/")],
-    "Free Fire": [("Garena Free Fire (official site)", "https://ff.garena.com/en/")],
-    "EA Sports FC Mobile": [("EA Sports FC Mobile (EA official site)", "https://www.ea.com/games/ea-sports-fc/fc-mobile")],
-    "Whiteout Survival": [("Century Games (publisher site)", "https://www.centurygames.com/")],
-}
-STORE_SOURCES = [
-    ("Google Play Help: redeem codes", "https://support.google.com/googleplay/answer/2479637"),
-]
-
-def byline_html(lang, date_s):
-    is_ar = lang == "ar"
-    meth = "/methodology.html" if is_ar else "/en/methodology.html"
-    if is_ar:
-        return (f'<p class="text-xs sm:text-sm text-slate-400 mb-5">بقلم <span class="font-bold text-slate-200">فريق تحرير YallaPlayGuide</span> · '
-                f'نُشر في <time datetime="{html.escape(date_s)}">{html.escape(date_s)}</time> · '
-                f'حُدّثت الصفحة في <time datetime="{PAGE_UPDATED}">{PAGE_UPDATED}</time> · '
-                f'<a href="{meth}" class="text-amber-400 hover:underline">منهجيتنا ومصادرنا</a></p>')
-    return (f'<p class="text-xs sm:text-sm text-slate-400 mb-5">By <span class="font-bold text-slate-200">YallaPlayGuide Editorial Team</span> · '
-            f'Published <time datetime="{html.escape(date_s)}">{html.escape(date_s)}</time> · '
-            f'Page updated <time datetime="{PAGE_UPDATED}">{PAGE_UPDATED}</time> · '
-            f'<a href="{meth}" class="text-amber-400 hover:underline">Methodology &amp; sources</a></p>')
-
-def sources_html(lang, game):
-    is_ar = lang == "ar"
-    meth = "/methodology.html" if is_ar else "/en/methodology.html"
-    links = GAME_SOURCES.get(game, []) + STORE_SOURCES
-    items = "".join(
-        f'<li><a href="{url}" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">{html.escape(name)}</a></li>'
-        for name, url in links)
-    if is_ar:
-        return ('<section class="mt-10 rounded-2xl bg-slate-900 border border-slate-800 p-5">'
-                '<h2 class="text-base font-extrabold text-white mb-2">المصادر والمنهجية</h2>'
-                '<p class="text-xs sm:text-sm text-slate-300 leading-relaxed">إعدادات الحساسية والنصائح هنا '
-                'توصيات تحريرية للتجربة في وضع التدريب، وليست بيانات رسمية من مطوّر اللعبة. أكواد الاسترداد '
-                'والأسعار تتغير دون إشعار؛ تحقق دائماً عبر القناة الرسمية:</p>'
-                f'<ul class="list-disc ps-5 text-xs sm:text-sm space-y-1 mt-2">{items}</ul>'
-                f'<p class="text-xs sm:text-sm text-slate-300 leading-relaxed mt-2"><a href="{meth}" class="text-amber-400 hover:underline">كيف نعدّ الأدلة والأدوات</a></p></section>')
-    return ('<section class="mt-10 rounded-2xl bg-slate-900 border border-slate-800 p-5">'
-            '<h2 class="text-base font-extrabold text-white mb-2">Sources &amp; method</h2>'
-            '<p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Sensitivity presets and tips here are '
-            'editorial recommendations to test in training mode, not official data from the game developer. '
-            'Redeem codes and pack prices change without notice; always confirm through the official channel:</p>'
-            f'<ul class="list-disc ps-5 text-xs sm:text-sm space-y-1 mt-2">{items}</ul>'
-            f'<p class="text-xs sm:text-sm text-slate-300 leading-relaxed mt-2"><a href="{meth}" class="text-amber-400 hover:underline">How we prepare guides and tools</a></p></section>')
-
-def methodology_body(lang):
-    is_ar = lang == "ar"
-    src_items = "".join(
-        f'<li><a href="{url}" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline">{html.escape(name)}</a></li>'
-        for links in list(GAME_SOURCES.values()) + [STORE_SOURCES] for name, url in links)
-    if is_ar:
-        return f"""<h1 class='text-3xl sm:text-4xl font-black text-white mb-4'>المنهجية والمصادر</h1>
-<p class='text-slate-300 leading-relaxed mb-4'>إعداد فريق تحرير YallaPlayGuide. حُدّثت الصفحة في {PAGE_UPDATED}. نستخدم توقيع «فريق التحرير» بدلاً من اختراع أسماء كتّاب أو خبرات شخصية، ولا ندّعي أن إعداداتنا قياسات رسمية من مطوّري الألعاب.</p>
-<h2 class='text-xl font-extrabold text-white mt-8 mb-3'>كيف تُعدّ الأدلة</h2>
-<p class='text-slate-300 leading-relaxed mb-4'>تُبنى أدلة الحساسية والتكتيك على إعدادات شائعة الاستخدام بين لاعبي الشرق الأوسط، مُكيّفة حسب فئة الجهاز ومعدل الإطارات، وتُقدَّم كنقطة بداية للتجربة في وضع التدريب لا كضمان لنتائج. تختلف النتيجة حسب قبضة اليد وحجم الشاشة وأسلوب اللعب، لذا عدّل القيم تدريجياً بدلاً من نسخها كما هي.</p>
-<h2 class='text-xl font-extrabold text-white mt-8 mb-3'>الأكواد والأسعار</h2>
-<p class='text-slate-300 leading-relaxed mb-4'>أكواد الاسترداد وعروض الشحن تتغير وتنتهي دون إشعار. نربط في كل دليل بالقناة الرسمية للعبة أو المتجر للتحقق قبل الاعتماد على أي كود أو سعر، ولا نبيع الأكواد ولا نطلب كلمات مرور الحسابات أبداً.</p>
-<h2 class='text-xl font-extrabold text-white mt-8 mb-3'>المصادر الرسمية</h2>
-<ul class='list-disc ps-5 text-slate-300 leading-relaxed mb-4 space-y-1'>{src_items}</ul>
-<h2 class='text-xl font-extrabold text-white mt-8 mb-3'>التواريخ والتصحيحات</h2>
-<p class='text-slate-300 leading-relaxed mb-4'>يعرض كل دليل تاريخ نشره الأصلي من سجلاتنا التحريرية، وتاريخاً منفصلاً لتحديث الصفحة عند إضافة المصادر أو تعديل المحتوى تعديلاً جوهرياً (الأحدث: {PAGE_UPDATED}). إذا وجدت كوداً منتهياً أو إعداداً لا يعمل على جهازك، أخبرنا عبر <a class='text-amber-400 hover:underline' href='/contact.html'>صفحة التواصل</a> مع ذكر الجهاز واللعبة.</p>"""
-    return f"""<h1 class='text-3xl sm:text-4xl font-black text-white mb-4'>Methodology &amp; Data Sources</h1>
-<p class='text-slate-300 leading-relaxed mb-4'>Prepared by the YallaPlayGuide Editorial Team. Page updated {PAGE_UPDATED}. We use an editorial-team byline rather than inventing individual author names or credentials, and we do not claim our presets are official measurements from game developers.</p>
-<h2 class='text-xl font-extrabold text-white mt-8 mb-3'>How guides are prepared</h2>
-<p class='text-slate-300 leading-relaxed mb-4'>Sensitivity and tactics guides start from settings commonly used by Middle East players, adapted by device class and frame rate, and are offered as a starting point to test in training mode — not a guarantee of results. Grip, screen size, and play style all change what works, so adjust values gradually instead of copying them blindly.</p>
-<h2 class='text-xl font-extrabold text-white mt-8 mb-3'>Codes and prices</h2>
-<p class='text-slate-300 leading-relaxed mb-4'>Redeem codes and top-up offers change and expire without notice. Each guide links to the official game or store channel so you can confirm before relying on a code or price. We never sell codes and never ask for account passwords.</p>
-<h2 class='text-xl font-extrabold text-white mt-8 mb-3'>Official sources</h2>
-<ul class='list-disc ps-5 text-slate-300 leading-relaxed mb-4 space-y-1'>{src_items}</ul>
-<h2 class='text-xl font-extrabold text-white mt-8 mb-3'>Dates and corrections</h2>
-<p class='text-slate-300 leading-relaxed mb-4'>Each guide shows its original publication date from our editorial records, plus a separate page-updated date when sourcing is added or content is materially revised (most recently {PAGE_UPDATED}). If a code has expired or a preset does not work on your device, tell us via the <a class='text-amber-400 hover:underline' href='/contact.html'>contact page</a> with your device and game.</p>"""
-
-
-def write_site_infrastructure():
-    """Write canonical-host redirects and brand assets into the Pages output."""
-    DIST.mkdir(parents=True, exist_ok=True)
-    (DIST / "favicon.svg").write_text(FAVICON_SVG, encoding="utf-8")
-    redirect_lines = ["/index.html / 301"]
-    if CANONICAL_HOST == "yallaplayguide.com":
-        redirect_lines.append("/en/index.html /en/ 301")
-    for old, new in LEGACY_REDIRECTS.items():
-        redirect_lines.append(f"{old} {new} 301")
-        redirect_lines.append(f"{old}.html {new} 301")
-        stale = DIST / old.lstrip("/")
-        for candidate in (stale.with_suffix(".html"), DIST / "pins" / f"{stale.name}.png"):
-            if candidate.exists():
-                candidate.unlink()
-    (DIST / "_redirects").write_text("\n".join(redirect_lines) + "\n", encoding="utf-8")
-    worker = """const CANONICAL_HOST = "__CANONICAL_HOST__";
-const LEGACY_REDIRECTS = __LEGACY_REDIRECTS__;
-
-export default {
-  async fetch(request, env) {
-    const url = new URL(request.url);
-    const isCanonicalHost = url.hostname === CANONICAL_HOST;
-    const isWwwHost = url.hostname === `www.${CANONICAL_HOST}`;
-
-    if (url.pathname === "/favicon.ico") {
-      url.pathname = "/favicon.svg";
-      if (isWwwHost) url.hostname = CANONICAL_HOST;
-      return Response.redirect(url.toString(), 301);
-    }
-
-    if (isCanonicalHost || isWwwHost) {
-      let path = url.pathname;
-      if (path.endsWith("/index.html")) {
-        path = path.slice(0, -"index.html".length) || "/";
-      } else if (path.endsWith(".html")) {
-        path = path.slice(0, -".html".length);
-      }
-      if (Object.prototype.hasOwnProperty.call(LEGACY_REDIRECTS, path)) {
-        path = LEGACY_REDIRECTS[path];
-      }
-      if (isWwwHost || path !== url.pathname) {
-        url.protocol = "https:";
-        url.hostname = CANONICAL_HOST;
-        url.pathname = path;
-        return Response.redirect(url.toString(), 301);
-      }
-    }
-
-    return env.ASSETS.fetch(request);
-  },
-};
-""".replace("__CANONICAL_HOST__", CANONICAL_HOST).replace(
-        "__LEGACY_REDIRECTS__", json.dumps(LEGACY_REDIRECTS)
-    )
-    worker_dir = DIST.parent / "src"
-    worker_dir.mkdir(exist_ok=True)
-    (worker_dir / "worker.js").write_text(worker, encoding="utf-8")
-    (DIST / ".assetsignore").write_text("_worker.js\n", encoding="utf-8")
-    stale_worker = DIST / "_worker.js"
-    if stale_worker.exists():
-        stale_worker.unlink()
-
 
 DEFAULT_CODES = [
     {
@@ -236,18 +47,33 @@ DEFAULT_CODES = [
     },
 ]
 
-# 10 popular MENA mobile gaming devices -> 20 bilingual programmatic SEO pages
+# 25 popular MENA & GCC mobile gaming devices -> 50 bilingual programmatic SEO pages
 DEVICES = [
+    {"slug": "iphone-17-pro-max", "name": "iPhone 17 Pro Max", "ar": "آيفون 17 برو ماكس", "fps": "120 FPS", "red_ads": 59, "x3_ads": 28, "red_gyro": 340, "x3_gyro": 248},
     {"slug": "iphone-16-pro-max", "name": "iPhone 16 Pro Max", "ar": "آيفون 16 برو ماكس", "fps": "120 FPS", "red_ads": 58, "x3_ads": 28, "red_gyro": 335, "x3_gyro": 245},
+    {"slug": "iphone-16-pro", "name": "iPhone 16 Pro", "ar": "آيفون 16 برو", "fps": "120 FPS", "red_ads": 58, "x3_ads": 28, "red_gyro": 332, "x3_gyro": 242},
     {"slug": "iphone-15-pro", "name": "iPhone 15 Pro", "ar": "آيفون 15 برو", "fps": "120 FPS", "red_ads": 57, "x3_ads": 27, "red_gyro": 330, "x3_gyro": 240},
+    {"slug": "iphone-14-pro-max", "name": "iPhone 14 Pro Max", "ar": "آيفون 14 برو ماكس", "fps": "120 FPS", "red_ads": 56, "x3_ads": 27, "red_gyro": 325, "x3_gyro": 236},
     {"slug": "ipad-pro-m4", "name": "iPad Pro M4", "ar": "آيباد برو M4", "fps": "120 FPS", "red_ads": 50, "x3_ads": 24, "red_gyro": 280, "x3_gyro": 210},
+    {"slug": "ipad-pro-m2", "name": "iPad Pro M2", "ar": "آيباد برو M2", "fps": "120 FPS", "red_ads": 50, "x3_ads": 24, "red_gyro": 282, "x3_gyro": 212},
+    {"slug": "ipad-air-m2", "name": "iPad Air M2", "ar": "آيباد إير M2", "fps": "90 FPS", "red_ads": 51, "x3_ads": 24, "red_gyro": 288, "x3_gyro": 215},
     {"slug": "ipad-mini-7", "name": "iPad Mini 7", "ar": "آيباد ميني 7", "fps": "90 FPS", "red_ads": 52, "x3_ads": 25, "red_gyro": 295, "x3_gyro": 220},
+    {"slug": "redmagic-10-pro", "name": "RedMagic 10 Pro", "ar": "ريد ماجيك 10 برو", "fps": "120 FPS", "red_ads": 61, "x3_ads": 30, "red_gyro": 350, "x3_gyro": 255},
+    {"slug": "redmagic-9-pro", "name": "RedMagic 9 Pro", "ar": "ريد ماجيك 9 برو", "fps": "120 FPS", "red_ads": 60, "x3_ads": 29, "red_gyro": 346, "x3_gyro": 252},
+    {"slug": "asus-rog-phone-9", "name": "ASUS ROG Phone 9", "ar": "أسوس ROG Phone 9", "fps": "120 FPS", "red_ads": 61, "x3_ads": 30, "red_gyro": 348, "x3_gyro": 254},
+    {"slug": "asus-rog-phone-8", "name": "ASUS ROG Phone 8", "ar": "أسوس ROG Phone 8", "fps": "120 FPS", "red_ads": 60, "x3_ads": 29, "red_gyro": 345, "x3_gyro": 250},
     {"slug": "samsung-s25-ultra", "name": "Samsung S25 Ultra", "ar": "سامسونج S25 ألترا", "fps": "120 FPS", "red_ads": 59, "x3_ads": 29, "red_gyro": 340, "x3_gyro": 248},
     {"slug": "samsung-s24-ultra", "name": "Samsung S24 Ultra", "ar": "سامسونج S24 ألترا", "fps": "120 FPS", "red_ads": 58, "x3_ads": 28, "red_gyro": 332, "x3_gyro": 242},
+    {"slug": "samsung-s23-ultra", "name": "Samsung S23 Ultra", "ar": "سامسونج S23 ألترا", "fps": "120 FPS", "red_ads": 57, "x3_ads": 27, "red_gyro": 328, "x3_gyro": 238},
+    {"slug": "samsung-a56", "name": "Samsung Galaxy A56", "ar": "سامسونج جالكسي A56", "fps": "60 FPS", "red_ads": 55, "x3_ads": 26, "red_gyro": 310, "x3_gyro": 228},
     {"slug": "samsung-a55", "name": "Samsung Galaxy A55", "ar": "سامسونج جالكسي A55", "fps": "60 FPS", "red_ads": 54, "x3_ads": 26, "red_gyro": 305, "x3_gyro": 225},
+    {"slug": "samsung-a35", "name": "Samsung Galaxy A35", "ar": "سامسونج جالكسي A35", "fps": "60 FPS", "red_ads": 53, "x3_ads": 25, "red_gyro": 298, "x3_gyro": 218},
+    {"slug": "poco-x7-pro", "name": "POCO X7 Pro", "ar": "بوكو X7 برو", "fps": "120 FPS", "red_ads": 58, "x3_ads": 28, "red_gyro": 336, "x3_gyro": 244},
     {"slug": "poco-x6-pro", "name": "POCO X6 Pro", "ar": "بوكو X6 برو", "fps": "90 FPS", "red_ads": 56, "x3_ads": 27, "red_gyro": 325, "x3_gyro": 238},
+    {"slug": "poco-f6-pro", "name": "POCO F6 Pro", "ar": "بوكو F6 برو", "fps": "120 FPS", "red_ads": 59, "x3_ads": 28, "red_gyro": 338, "x3_gyro": 245},
+    {"slug": "redmi-note-14-pro", "name": "Redmi Note 14 Pro", "ar": "ريدمي نوت 14 برو", "fps": "90 FPS", "red_ads": 55, "x3_ads": 26, "red_gyro": 312, "x3_gyro": 230},
     {"slug": "redmi-note-13-pro", "name": "Redmi Note 13 Pro", "ar": "ريدمي نوت 13 برو", "fps": "60 FPS", "red_ads": 53, "x3_ads": 25, "red_gyro": 300, "x3_gyro": 220},
-    {"slug": "asus-rog-phone-8", "name": "ASUS ROG Phone 8", "ar": "أسوس ROG Phone 8", "fps": "120 FPS", "red_ads": 60, "x3_ads": 29, "red_gyro": 345, "x3_gyro": 250},
+    {"slug": "infinix-gt-20-pro", "name": "Infinix GT 20 Pro", "ar": "إنفينيكس GT 20 برو", "fps": "90 FPS", "red_ads": 56, "x3_ads": 27, "red_gyro": 322, "x3_gyro": 235},
 ]
 
 
@@ -407,9 +233,6 @@ def load_codes():
 
 
 def head_extras(canonical_path, alt_ar_path, alt_en_path, schema_json=None, og_image=None):
-    canonical_path = globals()["canonical_path"](canonical_path)
-    alt_ar_path = globals()["canonical_path"](alt_ar_path)
-    alt_en_path = globals()["canonical_path"](alt_en_path)
     adsense_tag = (
         f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_CLIENT}" crossorigin="anonymous"></script>'
         if ADSENSE_CLIENT
@@ -443,12 +266,11 @@ def render_page(title, desc, body_html, lang="ar", canonical_path="/", alt_ar="/
     lbl_calc = "حاسبة الشحن" if is_ar else "Top-Up"
     sub_brand = "دليل ألعاب الشرق الأوسط" if is_ar else "MENA Mobile Gaming Hub"
 
-    rendered = f"""<!DOCTYPE html>
+    return f"""<!DOCTYPE html>
 <html lang="{lang}" dir="{direction}" class="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <title>{html.escape(title)} | YallaPlayGuide</title>
   <meta name="description" content="{html.escape(desc)}" />
   <meta property="og:title" content="{html.escape(title)} | YallaPlayGuide" />
@@ -492,7 +314,6 @@ def render_page(title, desc, body_html, lang="ar", canonical_path="/", alt_ar="/
         <a href="/rss.xml" class="hover:text-amber-400">RSS</a>
         <a href="{nav_codes}" class="hover:text-emerald-400">{lbl_codes}</a>
         <a href="{nav_sens}" class="hover:text-amber-400">{lbl_sens}</a>
-        <a href="{'/methodology.html' if is_ar else '/en/methodology.html'}" class="hover:text-white">{'المنهجية' if is_ar else 'Methodology'}</a>
         <a href="/about.html" class="hover:text-white">About</a>
         <a href="/privacy.html" class="hover:text-white">Privacy</a>
         <a href="/terms.html" class="hover:text-white">Terms</a>
@@ -503,7 +324,6 @@ def render_page(title, desc, body_html, lang="ar", canonical_path="/", alt_ar="/
   </footer>
 </body>
 </html>"""
-    return normalize_html_links(rendered)
 
 
 def device_page_html(d, lang="ar"):
@@ -558,7 +378,6 @@ def device_page_html(d, lang="ar"):
           <a href="{'/tools/codes.html' if is_ar else '/en/tools/codes.html'}" class="px-3.5 py-2 rounded-xl bg-emerald-400 text-slate-950 font-extrabold text-xs">{'أكواد اليوم' if is_ar else 'Codes'}</a>
         </div>
       </div>
-      <p class="text-xs sm:text-sm text-slate-400 mt-6">{'إعداد فريق تحرير YallaPlayGuide' if is_ar else 'Prepared by the YallaPlayGuide Editorial Team'} · {'حُدّثت الصفحة في' if is_ar else 'Page updated'} {PAGE_UPDATED} · <a href="{'/methodology.html' if is_ar else '/en/methodology.html'}" class="text-amber-400 hover:underline">{'المنهجية والمصادر' if is_ar else 'Methodology &amp; sources'}</a></p>
     </article>
     <script>
       document.getElementById('dev-copy').addEventListener('click', () => {{
@@ -654,7 +473,6 @@ def topup_calc_html(lang="ar"):
 
 
 def build_rss(items):
-    items = [{**it, "link": normalize_url(it["link"])} for it in items]
     now_rfc = email.utils.format_datetime(datetime.datetime.now(datetime.timezone.utc))
     item_xml = [
         f"    <item>\n      <title>{html.escape(it['title'])}</title>\n      <link>{it['link']}</link>\n      <guid isPermaLink=\"true\">{it['link']}</guid>\n      <pubDate>{it['pubDate']}</pubDate>\n      <description>{html.escape(it['desc'])}</description>\n      <enclosure url=\"{it['img_url']}\" length=\"{it['img_len']}\" type=\"image/png\" />\n      <media:content url=\"{it['img_url']}\" medium=\"image\" type=\"image/png\" width=\"1000\" height=\"1500\" />\n    </item>"
@@ -668,6 +486,107 @@ def build_rss(items):
     )
 
 
+def free_fire_dpi_html(lang="ar"):
+    is_ar = lang == "ar"
+    title = "مولد أفضل DPI وحساسية فري فاير هيدشوت 2026" if is_ar else "Free Fire Best DPI & One-Tap Headshot Sensitivity Generator (2026)"
+    sub = "اختر نوع هاتفك والرام للحصول فوراً على أفضل DPI وحجم زر الضرب لإطلاق نار هيدشوت تلقائي بدون لاج." if is_ar else "Pick your phone brand and RAM to generate tuned DPI, headshot sensitivity, and fire-button size for 2026 Clash Squad & Ranked."
+    lbl_brand = "الشركة المصنعة" if is_ar else "Phone Brand"
+    lbl_ram = "حجم الرام (RAM)" if is_ar else "Device RAM"
+    lbl_style = "أسلوب اللعب" if is_ar else "Playstyle"
+    btn_copy = "نسخ إعدادات فري فاير" if is_ar else "Copy Free Fire Setup"
+    btn_copied = "تم النسخ ✓" if is_ar else "Copied ✓"
+    return f"""
+    <section class="max-w-4xl mx-auto">
+      <div class="mb-6">
+        <span class="inline-block px-3 py-1 rounded-full bg-rose-500/15 text-rose-400 text-xs font-extrabold mb-3">{"أداة مجانية · Free Fire 2026" if is_ar else "FREE TOOL · FREE FIRE 2026"}</span>
+        <h1 class="text-2xl sm:text-4xl font-extrabold text-white mb-3">{title}</h1>
+        <p class="text-slate-300 text-sm sm:text-base">{sub}</p>
+      </div>
+      <div class="rounded-2xl bg-slate-900 border border-slate-800 p-5 sm:p-6 mb-6">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+          <div>
+            <label class="block text-xs font-bold text-slate-400 mb-1.5">{lbl_brand}</label>
+            <select id="ffBrand" class="w-full rounded-xl bg-slate-950 border border-slate-700 text-white px-3 py-2.5 text-sm">
+              <option value="samsung">Samsung Galaxy</option>
+              <option value="xiaomi">Xiaomi / Redmi / POCO</option>
+              <option value="iphone">iPhone / iPad (iOS)</option>
+              <option value="infinix">Infinix / Tecno</option>
+              <option value="oppo">OPPO / Realme / Vivo</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-400 mb-1.5">{lbl_ram}</label>
+            <select id="ffRam" class="w-full rounded-xl bg-slate-950 border border-slate-700 text-white px-3 py-2.5 text-sm">
+              <option value="4">3GB – 4GB RAM</option>
+              <option value="6" selected>6GB – 8GB RAM</option>
+              <option value="12">12GB+ Flagship</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-400 mb-1.5">{lbl_style}</label>
+            <select id="ffStyle" class="w-full rounded-xl bg-slate-950 border border-slate-700 text-white px-3 py-2.5 text-sm">
+              <option value="onetap">{"ون تاب هيدشوت (Desert Eagle / M1887)" if is_ar else "One-Tap Headshot (Desert Eagle / M1887)"}</option>
+              <option value="smg">{"رش قريب (MP40 / UMP)" if is_ar else "Close-Range SMG Rush (MP40 / UMP)"}</option>
+              <option value="balanced">{"متوازن (رانكد)" if is_ar else "Balanced Ranked Push"}</option>
+            </select>
+          </div>
+        </div>
+        <div id="ffOut" class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-5"></div>
+        <div class="flex flex-wrap gap-3">
+          <button id="ffCopyBtn" type="button" class="px-5 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-sm">{btn_copy}</button>
+          <a href="{"/tools/sensitivity.html" if is_ar else "/en/tools/sensitivity.html"}" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-sm">{"مولد حساسية ببجي ←" if is_ar else "PUBG Sensitivity Generator →"}</a>
+        </div>
+      </div>
+      <div class="rounded-2xl bg-slate-900/70 border border-slate-800 p-5 text-sm text-slate-300 space-y-2">
+        <h2 class="text-lg font-extrabold text-white">{"نصيحة أمان DPI لهواتف الأندرويد" if is_ar else "Safe Android DPI Tip"}</h2>
+        <p>{"لا ترفع قيمة Minimum Width (DPI) في خيارات المطور فوق 620 على الهواتف المتوسطة حتى لا يتجمد النظام؛ ابدأ بالقيمة المقترحة أعلاه ثم اختبرها في ساحة التدريب 5 دقائق." if is_ar else "Avoid pushing Android Developer Options Minimum Width (DPI) above 620 on mid-range phones to prevent UI scaling glitches. Start with the tuned value above and test for 5 minutes in Training Grounds."}</p>
+      </div>
+    </section>
+    <script>
+    (function(){{
+      const isAr = {str(is_ar).lower()};
+      const brandB = {{ samsung: 510, xiaomi: 540, iphone: 0, infinix: 480, oppo: 500 }};
+      const ramAdj = {{ "4": 40, "6": 20, "12": 0 }};
+      let lastText = "";
+      function calc(){{
+        const b = document.getElementById("ffBrand").value;
+        const r = document.getElementById("ffRam").value;
+        const s = document.getElementById("ffStyle").value;
+        const dpi = b === "iphone" ? (isAr ? "Cursor 120 (iOS)" : "Gliding Cursor 120") : (brandB[b] + ramAdj[r] + (s === "onetap" ? 30 : s === "smg" ? 15 : 0));
+        const gen = s === "onetap" ? 196 : (s === "smg" ? 188 : 182);
+        const red = s === "onetap" ? 184 : 176;
+        const x2 = s === "balanced" ? 168 : 174;
+        const x4 = s === "balanced" ? 155 : 162;
+        const awm = 118;
+        const fire = s === "onetap" ? "46%" : (s === "smg" ? "52%" : "50%");
+        const items = [
+          [isAr ? "أفضل DPI" : "Recommended DPI", dpi],
+          [isAr ? "العام (General)" : "General", gen],
+          [isAr ? "نقطة حمراء (Red Dot)" : "Red Dot", red],
+          [isAr ? "سكوب 2x" : "2x Scope", x2],
+          [isAr ? "سكوب 4x" : "4x Scope", x4],
+          [isAr ? "قناصة (Sniper)" : "Sniper Scope", awm],
+          [isAr ? "حجم زر الضرب" : "Fire Button Size", fire],
+          [isAr ? "معدل الإطارات" : "Graphics / FPS", "High FPS"],
+        ];
+        document.getElementById("ffOut").innerHTML = items.map(([k,v]) =>
+          `<div class="rounded-xl bg-slate-950 border border-slate-800 p-3.5"><div class="text-[11px] font-bold text-slate-400 mb-1">${{k}}</div><div class="text-xl font-extrabold text-amber-400">${{v}}</div></div>`
+        ).join("");
+        lastText = `Free Fire 2026 Setup (${{b.toUpperCase()}} ${{r}}GB ${{s}}): DPI=${{dpi}} | General=${{gen}} | RedDot=${{red}} | 2x=${{x2}} | 4x=${{x4}} | Sniper=${{awm}} | FireBtn=${{fire}} — YallaPlayGuide.com`;
+      }}
+      ["ffBrand","ffRam","ffStyle"].forEach(id => document.getElementById(id).addEventListener("change", calc));
+      document.getElementById("ffCopyBtn").addEventListener("click", () => {{
+        navigator.clipboard.writeText(lastText);
+        const btn = document.getElementById("ffCopyBtn");
+        btn.textContent = "{btn_copied}";
+        setTimeout(() => btn.textContent = "{btn_copy}", 1800);
+      }});
+      calc();
+    }})();
+    </script>
+    """
+
+
 def build():
     articles = json.loads(DATA_FILE.read_text(encoding="utf-8")) if DATA_FILE.exists() else []
     codes = load_codes()
@@ -679,7 +598,8 @@ def build():
         f"{SITE_URL}/tools/codes.html", f"{SITE_URL}/en/tools/codes.html",
         f"{SITE_URL}/tools/sensitivity.html", f"{SITE_URL}/en/tools/sensitivity.html",
         f"{SITE_URL}/tools/topup-calc.html", f"{SITE_URL}/en/tools/topup-calc.html",
-        f"{SITE_URL}/methodology.html", f"{SITE_URL}/en/methodology.html", f"{SITE_URL}/about.html", f"{SITE_URL}/privacy.html", f"{SITE_URL}/terms.html", f"{SITE_URL}/disclaimer.html", f"{SITE_URL}/contact.html",
+        f"{SITE_URL}/tools/free-fire-dpi.html", f"{SITE_URL}/en/tools/free-fire-dpi.html",
+        f"{SITE_URL}/about.html", f"{SITE_URL}/privacy.html", f"{SITE_URL}/terms.html", f"{SITE_URL}/disclaimer.html", f"{SITE_URL}/contact.html",
     ]
     rss_items = []
     now_dt = datetime.datetime.now(datetime.timezone.utc)
@@ -687,10 +607,25 @@ def build():
     # 3 Interactive Tools (AR + EN)
     (DIST / "tools/codes.html").write_text(render_page("أكواد استرداد الألعاب اليومية 2026", "أحدث أكواد ببجي وفري فاير", codes_hub_html(codes, "ar"), "ar", "/tools/codes.html", "/tools/codes.html", "/en/tools/codes.html"), encoding="utf-8")
     (DIST / "en/tools/codes.html").write_text(render_page("Daily Mobile Game Redeem Codes 2026", "Updated PUBG Mobile & Free Fire redeem codes", codes_hub_html(codes, "en"), "en", "/en/tools/codes.html", "/tools/codes.html", "/en/tools/codes.html"), encoding="utf-8")
-    (DIST / "tools/sensitivity.html").write_text(render_page("مولد حساسية ببجي موبايل 2026", "حاسبة حساسية ببجي موبايل بدون ارتداد", sensitivity_tool_html("ar"), "ar", "/tools/sensitivity.html", "/tools/sensitivity.html", "/en/tools/sensitivity.html"), encoding="utf-8")
+    (DIST / "tools/sensitivity.html").write_text(render_page("مولد حساسية ببجي موبايل 2026 بدون ارتداد — Sensitivity Generator", "أفضل كود وحاسبة حساسية ببجي موبايل 2026 بدون ارتداد لجهازك (جيروسكوب + ADS) لسيرفر الشرق الأوسط والسعودية", sensitivity_tool_html("ar"), "ar", "/tools/sensitivity.html", "/tools/sensitivity.html", "/en/tools/sensitivity.html"), encoding="utf-8")
     (DIST / "en/tools/sensitivity.html").write_text(render_page("PUBG Mobile Sensitivity Generator 2026", "Zero-recoil PUBG Mobile ADS and Gyroscope calculator", sensitivity_tool_html("en"), "en", "/en/tools/sensitivity.html", "/tools/sensitivity.html", "/en/tools/sensitivity.html"), encoding="utf-8")
     (DIST / "tools/topup-calc.html").write_text(render_page("حاسبة شحن ألعاب الخليج", "حاسبة شحن شدات ببجي بالريال والدرهم", topup_calc_html("ar"), "ar", "/tools/topup-calc.html", "/tools/topup-calc.html", "/en/tools/topup-calc.html"), encoding="utf-8")
     (DIST / "en/tools/topup-calc.html").write_text(render_page("GCC Game Top-Up Calculator", "Compare PUBG UC and Free Fire packs in SAR & AED", topup_calc_html("en"), "en", "/en/tools/topup-calc.html", "/tools/topup-calc.html", "/en/tools/topup-calc.html"), encoding="utf-8")
+    ff_pin_url = f"{SITE_URL}/pins/free-fire-dpi.png"
+    ff_img_len = generate_pin_image(
+        DIST / "pins/free-fire-dpi.png",
+        "YallaPlayGuide · Free Fire",
+        "Best Free Fire One-Tap Headshot DPI & Sensitivity Generator (2026)",
+        "Tuned DPI, Red Dot, General & Fire Button Size for Samsung, Xiaomi, POCO & iPhone",
+        [
+            ("One-Tap Headshot", "DPI 520 – 600", "Safe Android & iOS Gliding Cursor presets"),
+            ("Sensitivity Tuning", "General 196 | Red Dot 184", "Instant drag-headshot lock on Clash Squad"),
+            ("Free Tool", "YallaPlayGuide.com", "Arabic & English — 1-tap copy"),
+        ],
+    )
+    (DIST / "tools/free-fire-dpi.html").write_text(render_page("أفضل DPI وحساسية فري فاير هيدشوت 2026", "مولد أفضل DPI لسرعة فري فاير وحساسية ون تاب هيدشوت لجميع الهواتف 2026", free_fire_dpi_html("ar"), "ar", "/tools/free-fire-dpi.html", "/tools/free-fire-dpi.html", "/en/tools/free-fire-dpi.html", og_image=ff_pin_url), encoding="utf-8")
+    (DIST / "en/tools/free-fire-dpi.html").write_text(render_page("Best Free Fire DPI & Headshot Sensitivity Generator (2026)", "Calculate the safest Free Fire DPI, General/Red Dot sensitivity and fire button size for one-tap headshots.", free_fire_dpi_html("en"), "en", "/en/tools/free-fire-dpi.html", "/tools/free-fire-dpi.html", "/en/tools/free-fire-dpi.html", og_image=ff_pin_url), encoding="utf-8")
+    rss_items.append({"title": "Best Free Fire DPI & One-Tap Headshot Sensitivity Generator (2026)", "link": f"{SITE_URL}/en/tools/free-fire-dpi.html", "pubDate": email.utils.format_datetime(now_dt), "desc": "Tuned Free Fire DPI & headshot sensitivity generator for Android and iOS players.", "img_url": ff_pin_url, "img_len": ff_img_len})
 
     # 10 Popular Devices x 2 Languages = 20 Programmatic SEO Pages + Pin PNGs
     for idx, dev in enumerate(DEVICES):
@@ -809,7 +744,7 @@ def build():
                 pro_tip_html = f'<div class="my-6 rounded-2xl bg-emerald-950/60 border border-emerald-400/40 p-4 sm:p-5"><div class="text-xs font-black text-emerald-300 uppercase mb-1">{pt_hdr}</div><p class="text-xs sm:text-sm text-slate-200 leading-relaxed">{html.escape(pt_txt)}</p></div>'
 
             # WhatsApp Viral Share + Quick Tools Bar
-            wa_text = urllib.parse.quote(f"{title} - {SITE_URL}{canonical_path(link)}")
+            wa_text = urllib.parse.quote(f"{title} - {SITE_URL}{link}")
             wa_lbl = "شارك الدليل مع سكوادك على واتساب" if is_ar else "Share with Your Squad on WhatsApp"
             tools_bar = f"""
             <div class="my-8 p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
@@ -825,9 +760,8 @@ def build():
             </div>"""
 
             faq_title = "الأسئلة الشائعة" if is_ar else "Frequently Asked Questions"
-            art_body = f'<article class="max-w-3xl mx-auto"><div class="text-xs text-emerald-400 font-bold mb-2">{html.escape(game)} · {html.escape(date_s)}</div><h1 class="text-2xl sm:text-4xl font-black text-white leading-tight mb-4">{html.escape(title)}</h1>{byline_html(lang, date_s)}<p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-5">{html.escape(intro)}</p>{preset_html}{table_html}{"".join(sec_parts)}{pro_tip_html}{tools_bar}<h3 class="text-lg font-extrabold text-white mt-8 mb-3">{faq_title}</h3><div class="space-y-3">{"".join(faq_parts)}</div>{sources_html(lang, game)}</article>'
-            art_schema = {"@context": "https://schema.org", "@type": "Article", "headline": title, "inLanguage": lang, "datePublished": date_s, "dateModified": PAGE_UPDATED, "author": {"@type": "Organization", "name": "YallaPlayGuide Editorial Team"}, "publisher": {"@type": "Organization", "name": "YallaPlayGuide"}}
-            (DIST / ("articles" if is_ar else "en/articles") / f"{slug}.html").write_text(render_page(title, excerpt, art_body, lang, link, ar_path, en_path, schema_json=art_schema), encoding="utf-8")
+            art_body = f'<article class="max-w-3xl mx-auto"><div class="text-xs text-emerald-400 font-bold mb-2">{html.escape(game)} · {html.escape(date_s)}</div><h1 class="text-2xl sm:text-4xl font-black text-white leading-tight mb-4">{html.escape(title)}</h1><p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-5">{html.escape(intro)}</p>{preset_html}{table_html}{"".join(sec_parts)}{pro_tip_html}{tools_bar}<h3 class="text-lg font-extrabold text-white mt-8 mb-3">{faq_title}</h3><div class="space-y-3">{"".join(faq_parts)}</div></article>'
+            (DIST / ("articles" if is_ar else "en/articles") / f"{slug}.html").write_text(render_page(title, excerpt, art_body, lang, link, ar_path, en_path), encoding="utf-8")
 
         dev_links = "".join(
             f'<a href="{"/devices/" if is_ar else "/en/devices/"}{d["slug"]}.html" class="p-3 rounded-xl bg-slate-900 border border-slate-800 hover:border-amber-400/60 flex items-center justify-between text-xs font-bold text-slate-200"><span>{d["ar"] if is_ar else d["name"]}</span><span class="text-emerald-400">{d["fps"]}</span></a>'
@@ -842,6 +776,7 @@ def build():
           <div class="flex flex-wrap gap-2.5">
             <a href="{'/tools/codes.html' if is_ar else '/en/tools/codes.html'}" class="px-5 py-3 rounded-xl bg-emerald-400 text-slate-950 font-extrabold text-xs sm:text-sm">{'أكواد الاسترداد اليومية' if is_ar else 'Daily Redeem Codes'}</a>
             <a href="{'/tools/sensitivity.html' if is_ar else '/en/tools/sensitivity.html'}" class="px-5 py-3 rounded-xl bg-amber-400 text-slate-950 font-extrabold text-xs sm:text-sm">{'مولد الحساسية المجاني' if is_ar else 'Sensitivity Generator'}</a>
+            <a href="{'/tools/free-fire-dpi.html' if is_ar else '/en/tools/free-fire-dpi.html'}" class="px-5 py-3 rounded-xl bg-rose-500 hover:bg-rose-400 text-white font-extrabold text-sm">{"🎯 مولد DPI فري فاير" if is_ar else "🎯 Free Fire DPI Tool"}</a>
             <a href="{'/tools/topup-calc.html' if is_ar else '/en/tools/topup-calc.html'}" class="px-5 py-3 rounded-xl bg-slate-800 border border-slate-700 text-slate-200 font-extrabold text-xs sm:text-sm">{'حاسبة الشحن (SAR/AED)' if is_ar else 'GCC Top-Up Calc'}</a>
           </div>
         </section>
@@ -857,23 +792,19 @@ def build():
         (DIST / ("index.html" if is_ar else "en/index.html")).write_text(render_page("دليل ألعاب الشرق الأوسط وأكواد وأدوات اللاعبين" if is_ar else "Middle East Mobile Gaming Guides, Codes & Tools", "MENA mobile gaming guides and tools", hero, lang, "/" if is_ar else "/en/", "/", "/en/"), encoding="utf-8")
 
     legal = {
-        'about.html': ('About YallaPlayGuide', 'Who operates YallaPlayGuide and how its Arabic and English mobile gaming guides, codes, and sensitivity tools are prepared.', "<h1 class='text-3xl sm:text-4xl font-black text-white mb-4'>About YallaPlayGuide</h1><p class='text-slate-300 leading-relaxed mb-4'>YallaPlayGuide is an independent bilingual mobile-gaming site for players in the Middle East and North Africa. It publishes Arabic and English guides, daily redeem-code pages, device-specific PUBG Mobile sensitivity presets, and a GCC top-up calculator for comparing game-currency packs in Saudi riyals and UAE dirhams.</p><p class='text-slate-300 leading-relaxed mb-4'>The site focuses on practical setup questions that regional players actually face: which sensitivity values suit a phone’s frame rate and touch response, whether a redeem code is still active, how much a top-up pack costs in local currency, and how Middle East server conditions affect play.</p><h2 class='text-xl font-extrabold text-white mt-8 mb-3'>How guides and tools are prepared</h2><p class='text-slate-300 leading-relaxed mb-4'>Redeem-code information is checked against publisher and game announcements and reader reports where available, but codes can expire or reach a redemption limit without notice. Sensitivity presets are starting points derived from device class, frame-rate tier, scope behaviour, and common control layouts; they are not a substitute for testing in training mode and adjusting to hand size, grip, and gyroscope preference.</p><p class='text-slate-300 leading-relaxed mb-4'>Top-up comparisons use the pack prices entered or published for the relevant storefront and currency. Regional pricing, taxes, promotions, and platform fees can change, so the final store checkout price controls.</p><h2 class='text-xl font-extrabold text-white mt-8 mb-3'>Fair play and independence</h2><p class='text-slate-300 leading-relaxed mb-4'>YallaPlayGuide is not affiliated with Tencent, Krafton, Garena, or the publishers of the games covered. We do not provide cheats, hacks, modified clients, account trading, or ways to bypass a game’s rules.</p><p class='text-slate-300 leading-relaxed mb-4'>Corrections are welcome, especially for expired codes and device presets that no longer match a game update. Please include the page address, device model, game version, and what changed.</p>"),
-        'privacy.html': ('Privacy Policy', 'How YallaPlayGuide handles tool inputs, hosting logs, cookies, affiliate links, and possible future advertising.', '<h1 class=\'text-3xl sm:text-4xl font-black text-white mb-4\'>Privacy Policy</h1><p class=\'text-slate-300 leading-relaxed mb-4\'><strong>Last updated: 20 December 2026.</strong> This policy explains how YallaPlayGuide processes information when you read a guide, copy a redeem code, or use a sensitivity or top-up tool.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>Tool inputs</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>Sensitivity values and top-up calculations are processed in your browser. We do not require an account and do not ask for your game password, payment-card number, or government identity document. Never enter a game password into a redeem-code page that asks for one; official redemption should take place through the publisher’s own channel.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>Hosting logs</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>Our hosting and content-delivery providers may process IP address, browser type, device information, requested pages, referring pages, and request times to deliver pages, prevent abuse, and diagnose technical problems. Aggregate traffic information may be used to understand which guides and devices readers need. We do not sell personal information.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>Cookies and possible advertising</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>YallaPlayGuide may apply to display advertising, including Google AdSense, to support its free guides and tools. If advertising is approved and switched on, Google and other advertising partners may use cookies or similar technologies to serve and measure ads, including personalised advertising based on visits to this and other websites. This wording describes a possible future service and should not be read as a claim that AdSense is already running.</p><p class=\'text-slate-300 leading-relaxed mb-4\'>If personalised ads are enabled, you will be able to manage Google ad personalisation through <a class="text-amber-400 hover:underline" href="https://adssettings.google.com/" rel="noopener noreferrer">Google Ad Settings</a>. Google’s explanation for partner sites is available at <a class="text-amber-400 hover:underline" href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a>. You can also control cookies in your browser settings.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>External links and top-up stores</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>Some links may lead to official stores, accessory retailers, or top-up providers, and some may be affiliate links. Those providers apply their own privacy policies to accounts, payments, and orders. YallaPlayGuide does not receive your store password or full payment-card details.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>Email and choices</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>If you contact us, we use your email address and message to respond and to investigate corrections. Do not send account passwords or payment receipts containing full card details. Depending on your location, you may have rights to request access to, correction of, or deletion of personal information we hold; write to <a class="text-amber-400 hover:underline" href="mailto:contact@yallaplayguide.com">contact@yallaplayguide.com</a>. We may update this policy and will change the date above when we do.</p>'),
-        'terms.html': ('Terms of Service', 'Terms for using YallaPlayGuide guides, redeem-code pages, sensitivity presets, and top-up tools.', '<h1 class=\'text-3xl sm:text-4xl font-black text-white mb-4\'>Terms of Service</h1><p class=\'text-slate-300 leading-relaxed mb-4\'><strong>Last updated: 20 December 2026.</strong> By using YallaPlayGuide, you agree to these terms.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>Guides and presets</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>Guides, sensitivity presets, redeem-code listings, and top-up comparisons are provided for general information. Game updates can change recoil, control response, code availability, pack prices, and regional offers without notice. Test sensitivity changes in training mode and confirm a code or price through the official game or store channel before relying on it.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>Fair play</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>You must not use this site to obtain or distribute cheats, hacks, modified game clients, stolen accounts, or methods for evading a publisher’s enforcement systems. YallaPlayGuide may remove or refuse material that promotes unfair play. Game names and trademarks belong to their respective owners; coverage does not imply endorsement.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>Purchases and external links</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>Top-up and accessory purchases are made with third-party stores, not with YallaPlayGuide. We are not responsible for a store’s pricing, delivery, refund, account, or regional eligibility decisions. Check the seller’s identity and the final checkout amount before paying, and never share a game password with a seller.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>Acceptable use and liability</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>Do not disrupt the site, attempt unauthorised access, overload it with automated requests, or republish its guides and datasets as your own. The site is provided “as is”; to the extent permitted by law, we are not liable for an expired code, a changed store price, account action taken by a game publisher, or losses arising from third-party services.</p><h2 class=\'text-xl font-extrabold text-white mt-8 mb-3\'>Changes</h2><p class=\'text-slate-300 leading-relaxed mb-4\'>We may update guides, tools, and these terms as games and storefronts change. Questions can be sent to <a class="text-amber-400 hover:underline" href="mailto:contact@yallaplayguide.com">contact@yallaplayguide.com</a>.</p>'),
-        'disclaimer.html': ('Affiliate Disclosure', 'How affiliate links to game accessories and top-up stores work on YallaPlayGuide.', "<h1 class='text-3xl sm:text-4xl font-black text-white mb-4'>Affiliate Disclosure</h1><p class='text-slate-300 leading-relaxed mb-4'>Some links on YallaPlayGuide may be affiliate links to official accessories, retailers, or top-up stores. If you buy through one, we may earn a commission at no additional cost to you.</p><p class='text-slate-300 leading-relaxed mb-4'>Affiliate status does not make a redeem code valid, guarantee a sensitivity preset, or change the pack prices shown by a store. Always confirm the seller, region, final price, and refund terms at checkout, and use official redemption channels for game codes.</p>"),
-        'contact.html': ('Contact Us', 'Contact YallaPlayGuide about expired codes, device presets, corrections, and guide requests.', '<h1 class=\'text-3xl sm:text-4xl font-black text-white mb-4\'>Contact Us</h1><p class=\'text-slate-300 leading-relaxed mb-4\'>For an expired redeem code, a device preset that no longer fits the current game version, a broken link, or a guide request, email <a class="text-amber-400 hover:underline" href="mailto:contact@yallaplayguide.com"><strong>contact@yallaplayguide.com</strong></a>.</p><p class=\'text-slate-300 leading-relaxed mb-4\'>Please include the page address and, for sensitivity reports, your device model, frame-rate setting, control layout, and game version. For a code report, include the game, region or server, and the message shown by the official redemption page.</p><p class=\'text-slate-300 leading-relaxed mb-4\'>Never send your game password, payment-card details, or identity documents. We cannot recover game accounts or reverse a publisher’s ban.</p>'),
+        "about.html": ("About YallaPlayGuide", "<h1 class='text-2xl font-black mb-4'>About YallaPlayGuide</h1><p class='text-slate-300'>Independent bilingual (Arabic &amp; English) mobile gaming portal for MENA gamers.</p>"),
+        "privacy.html": ("Privacy Policy", "<h1 class='text-2xl font-black mb-4'>Privacy Policy</h1><p class='text-slate-300'>YallaPlayGuide uses cookies and Google AdSense to serve ads. Users may manage personalized ads via Google Ad Settings.</p>"),
+        "terms.html": ("Terms of Service", "<h1 class='text-2xl font-black mb-4'>Terms of Service</h1><p class='text-slate-300'>All guides and tools are for informational purposes. We strictly prohibit cheats or hacks.</p>"),
+        "disclaimer.html": ("Affiliate Disclosure", "<h1 class='text-2xl font-black mb-4'>Affiliate Disclosure</h1><p class='text-slate-300'>Some links to official accessories or top-up stores may be affiliate links supporting our free tools.</p>"),
+        "contact.html": ("Contact Us", "<h1 class='text-2xl font-black mb-4'>Contact Us</h1><p class='text-slate-300'>Contact: <strong>contact@yallaplayguide.com</strong>.</p>"),
     }
-    for fname, (lt, ld, lb) in legal.items():
-        (DIST / fname).write_text(render_page(lt, ld, f"<div class='max-w-3xl mx-auto'>{lb}</div>", "en", f"/{fname}", f"/{fname}", f"/{fname}"), encoding="utf-8")
+    for fname, (lt, lb) in legal.items():
+        (DIST / fname).write_text(render_page(lt, lt, f"<div class='max-w-3xl mx-auto'>{lb}</div>", "en", f"/{fname}", f"/{fname}", f"/{fname}"), encoding="utf-8")
 
-    (DIST / "methodology.html").write_text(render_page("المنهجية والمصادر", "كيف يعدّ فريق تحرير YallaPlayGuide الأدلة والأدوات، والمصادر الرسمية للتحقق من الأكواد والأسعار.", f"<div class='max-w-3xl mx-auto'>{methodology_body('ar')}</div>", "ar", "/methodology.html", "/methodology.html", "/en/methodology.html"), encoding="utf-8")
-    (DIST / "en/methodology.html").write_text(render_page("Methodology & Data Sources", "How the YallaPlayGuide editorial team prepares guides and tools, and the official sources for checking codes and prices.", f"<div class='max-w-3xl mx-auto'>{methodology_body('en')}</div>", "en", "/en/methodology.html", "/methodology.html", "/en/methodology.html"), encoding="utf-8")
-
-    write_site_infrastructure()
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     (DIST / "ads.txt").write_text("# Paste your Google AdSense pub-XXXXXXXXXXXXXXXX line here once approved\n", encoding="utf-8")
     (DIST / "rss.xml").write_text(build_rss(rss_items), encoding="utf-8")
-    sitemap_items = "\n".join(f"  <url><loc>{u}</loc></url>" for u in sorted({normalize_url(u) for u in urls}))
+    sitemap_items = "\n".join(f"  <url><loc>{u}</loc></url>" for u in sorted(set(urls)))
     (DIST / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sitemap_items}\n</urlset>\n', encoding="utf-8")
     print(f"Built {len(DEVICES)*2} bilingual device pages + {len(articles)} guides + {len(rss_items)} Pin PNGs + rss.xml into dist/")
 
