@@ -1,5 +1,118 @@
 [
   {
+    "id": "whiteout-survival-best-bear-hunt-rally-formations-2026",
+    "category": "strategy",
+    "game": "Whiteout Survival",
+    "date": "2026-12-24",
+    "source_url": "https://yallaplayguide.com",
+    "title": {
+      "ar": "دليل Whiteout Survival: أفضل تشكيلات هجوم الدب القطبي وترتيب الأبطال لتحقيق أقصى ضرر في سيرفرات الشرق الأوسط (2026)",
+      "en": "Whiteout Survival Best Bear Hunt Rally Formations & Hero Tier List for Max Damage (2026)"
+    },
+    "excerpt": {
+      "ar": "اكتشف أفضل تشكيلات المسيرات وترتيب الأبطال في لعبة وايت أوت سرفايفل (Whiteout Survival) لتحقيق أعلى ضرر ممكن في هجوم الدب القطبي (Bear Hunt). دليلك الشامل لتعزيز قوة تحالفك في سيرفرات دول مجلس التعاون الخليجي.",
+      "en": "Master Whiteout Survival Bear Hunt rally formations and hero tier lists to maximize damage output. Dominate Middle East alliance events with proven troop ratios and pro tactics."
+    },
+    "intro": {
+      "ar": "أهلاً بك يا بطل الثلج في الدليل الشامل والأكثر دقة لفعالية هجوم الدب القطبي (Bear Hunt) في لعبة Whiteout Survival المصمم خصيصاً للاعبي دول مجلس التعاون الخليجي والشرق الأوسط! عندما يتعلق الأمر برفع قوة تحالفك وتحقيق مراكز متقدمة في سيرفرك، فإن العشوائية في إرسال الجنود لم تعد تجدي نفعاً. يعتمد المحترفون في سيرفراتنا على نسب دقيقة من جنود المشاة (Lancers)، الرماة (Marksmen)، وجنود الاستطلاع (Infantry) لضمان بقاء الدب مشغولاً بينما تمطر قوات الرماة أضراراً مدمرة بلا توقف. سواء كنت تلعب كلاعب مجاني (F2P) أو مستثمر باللعبة، سنكشف لك اليوم عن تشكيلات المسيرات المثالية وتوزيع الأبطال الأقوى مثل جيسي، سيرجي، وأيونيا لتحطيم الأرقام القياسية وتحقيق أعلى نقاط ضرر لسجل تحالفك بكل كفاءة وسلاسة.",
+      "en": "Welcome, frost survivalist, to the definitive Whiteout Survival Bear Hunt guide tailored for elite players across Saudi Arabia, the UAE, and the MENA region! When competing in alliance events, random troop dispatching simply will not cut it if you want to reach top damage leaderboards. Top alliance leaders rely on strict mathematical ratios of Infantry, Lancers, and Marksmen to keep the Bear distracted while high-DPS heroes deal catastrophic critical strikes. Whether you are an F2P commander or a heavy spender, this guide breaks down the ultimate rally formations, hero combinations like Jessie, Sergey, and Aethelflaed, and micro-tactics to help your Middle East alliance dominate the fierce freezing battlegrounds."
+    },
+    "table_headers": {
+      "ar": [
+        "دور القوات / البطل",
+        "التشكيلة المثالية (نسبة الجنود)",
+        "الهدف الاستراتيجي"
+      ],
+      "en": [
+        "Troop Role / Hero",
+        "Optimal Formation Ratio",
+        "Strategic Purpose"
+      ]
+    },
+    "table_rows": {
+      "ar": [
+        [
+          "جنود المشاة (Infantry - Sergey/Jeannie)",
+          "10% إلى 15% كحد أقصى",
+          "امتصاص الضرر فقط دون استنزاف مساحة هجوم الرماة الأقوياء."
+        ],
+        [
+          "الرماة (Marksmen - Jessie/Bahiti)",
+          "65% إلى 75% من إجمالي المسير",
+          "المصدر الأساسي لأضرار الهجوم الحرجة والمدمرة ضد الدب."
+        ],
+        [
+          "الفرسان / الرماح (Lancers - Molly/Aethelflaed)",
+          "15% إلى 20%",
+          "إحداث ضرر ثانوي إضافي وتفعيل مهارات تعزيز سرعة الهجوم الجماعي."
+        ]
+      ],
+      "en": [
+        [
+          "Infantry (Sergey / Jeannie)",
+          "10% to 15% maximum capacity",
+          "Absorbs initial boss fury without cluttering high-damage output slots."
+        ],
+        [
+          "Marksmen (Jessie / Bahiti)",
+          "65% to 75% of total march",
+          "Primary DPS engine unleashing critical attacks on the savage bear."
+        ],
+        [
+          "Lancers (Molly / Aethelflaed)",
+          "15% to 20% troop ratio",
+          "Provides secondary burst damage and team attack speed buffs."
+        ]
+      ]
+    },
+    "copy_preset": "WOS-BEAR-2026-MENA: Inf 10% | Lancers 20% | Marksmen 70% | Hero Leader: Jessie + Sergey + Aethelflaed",
+    "pro_tip": {
+      "ar": "لا تقم أبداً بإرسال قوات مشاة كاملة (100% Infantry) في مسيرات هجوم الدب؛ فهذا يقلل من أضرارك الإجمالية بنسبة تزيد عن 40%! حافظ دائماً على جعل الرماة يشكلون 70% من قواتك مع تفعيل بوفات طعام التحالف قبل الهجوم بخمس دقائق.",
+      "en": "Never dispatch full Infantry marches to the Bear Hunt; doing so tanks your overall damage output by over 40%! Keep Marksmen at a strict 70% ratio and always activate your 5-minute alliance attack food buffs right before rally impact."
+    },
+    "sections": [
+      {
+        "heading_ar": "1. استراتيجية نسب الجنود الصحيحة لهجوم الدب القطبي",
+        "body_ar": "الخطأ الأكبر الذي يقع فيه العديد من اللاعبين في سيرفرات الشرق الأوسط هو الاعتقاد بأن إرسال أضخم جنود الدفاع لديك يعني الحصول على نقاط أعلى. لعبة Whiteout Survival تعتمد في معارك الدب على نظام حسابي دقيق يسمى 'DPS Optimization'. الدب يمتلك هجوماً أساسياً أحادي الهدف يستهدف جبهة الجيش، مما يعني أنك تحتاج فقط لعدد قليل جداً من جنود المشاة (حوالي 10% إلى 15%) لصمود القافلة لفترة كافية. باقي مسيرتك يجب أن يُملأ بالكامل بجنود الرماة (Marksmen) والفرسان (Lancers) لتعظيم الأضرار في كل ثانية. تأكد من مراجعة إحصائيات معسكراتك وترقية أبطال الضرر الخالصين قبل إطلاق أي مسير رئيسي لتحالفك.",
+        "heading_en": "1. Correct Troop Ratio Strategy for Bear Hunt",
+        "body_en": "The biggest mistake players across MENA servers make is assuming that sending heavy defensive meatshield troops yields higher scores. Whiteout Survival operates on a strict DPS Optimization formula during boss rallies. The Bear targets the frontline single-target aggressively, meaning you only need a minimal 10% to 15% Infantry shield to absorb hits. The remaining 85% to 90% of your march must consist of heavy-hitting Marksmen and secondary Lancers. Always audit your training camps and maximize pure attack gear on your primary hero lineup before joining major alliance rally slots."
+      },
+      {
+        "heading_ar": "2. اختيار الأبطال الأفضل للمركز الأول والثاني والثالث",
+        "body_ar": "اختيار القائد وقادة الدعم في هجوم الدب يشكل الفارق بين تحقيق مليون نقطة أو عشرة ملايين نقطة. البطلة 'جيسي' (Jessie) تُعد الخيار الذهبي لجميع اللاعبين بفضل مهاراتها النشطة التي تزيد من سرعة هجوم وضرر جميع حلفائك في المسير المشترك. إلى جانبها، يُعتبر 'سيرجي' (Sergey) الاختيار الأمثل لخط الدفاع الأول بفضل قدرته على تقليل الإصابات. أما إذا كنت تمتلك أبطالاً من الجيل المتقدم، فاحرص على دمجهم لتحقيق توازن فتاك بين تعزيز الضرر الجماعي وسرعة تعبئة طاقة المهارة. التنسيق بين أعضاء التحالف في توقيت انطلاق المسيرات يضمن تداخل مهارات الأبطال وزيادة الفائدة المضاعفة.",
+        "heading_en": "2. Selecting the Best Hero Lineup for Rally Leadership",
+        "body_en": "Hero selection dictates whether your rally hits for modest damage or shatters server records. Jessie remains the absolute meta staple for her active skill that boosts squad-wide attack speed and damage output. Pair her with Sergey in the defensive slot to maintain structural integrity. For advanced servers, integrating newer generation heroes who scale attack buffs synergistically will push your personal ranking into the top tier. Communicate with your alliance R4/R5 officers to sync rally departure times so that multi-rally buffs overlap and multiply your total damage phase."
+      },
+      {
+        "heading_ar": "3. أخطاء شائعة يجب تجنبها ونصائح خبرا سيرفرات الخليج",
+        "body_ar": "من أبرز الأخطاء القاتلة التي يرتكبها القادة في منطقتنا هو الانضمام لهجمات الدب دون تفعيل مهارات الإحماء أو نسيان تفعيل تقوية المدينة (City Buffs) مثل زيادة الهجوم بنسبة 10% أو 20%. بالإضافة إلى ذلك، احرص دائماً على مسح طابور الاستكشاف وإرسال كافة القوات المتاحة لديك في المسير الرئيسي بدلاً من ترك جزء منها يحارب الوحوش البرية في الخريطة الخارجية. استغل أوقات ذروة نشاط التحالف في دول الخليج (عادةً بعد صلاة العشاء بتوقيت مكة المكرمة) لضمان مشاركة جميع الأعضاء الأقوياء وتفعيل أقصى استفادة من مكافآت الصناديق الجماعية.",
+        "heading_en": "3. Common Mistakes to Avoid & Gulf Server Pro Tips",
+        "body_en": "A critical blunder committed by regional commanders is launching into Bear rallies without activating general attack city buffs or forgetting to heal wounded troops beforehand. Always clear your wilderness queues and commit 100% of your available high-tier troops into the rally rather than leaving detachments farming resource tiles. Leverage peak alliance activity windows in the GCC (typically late evenings post-Isha prayer) to ensure full attendance from active whale players, guaranteeing maximum milestone chest rewards for your entire alliance roster."
+      }
+    ],
+    "faqs": [
+      {
+        "q_ar": "ما هي أفضل نسبة لتقسيم الجنود في هجوم الدب القطبي بـ Whiteout Survival؟",
+        "a_ar": "النسبة المثالية هي 10% إلى 15% مشاة (Infantry)، 15% إلى 20% فرسان (Lancers)، و70% رماة (Marksmen) لضمان أقصى ضرر ممكن.",
+        "q_en": "What is the best troop split ratio for the Whiteout Survival Bear Hunt?",
+        "a_en": "The optimal ratio is 10%–15% Infantry, 15%–20% Lancers, and 70% Marksmen to maximize damage output."
+      },
+      {
+        "q_ar": "هل يجب أن أستخدم أبطال التجميع أم أبطال القتال في هجوم الدب؟",
+        "a_ar": "يجب دائماً استخدام أبطال القتال والاعتداء (مثل جيسي وسيرجي) وتجنب أبطال التجميع تماماً لأن مهاراتهم لا تساهم في زيادة الضرر ضد الزعماء.",
+        "q_en": "Should I use gathering heroes or combat heroes for the Bear event?",
+        "a_en": "Always use combat heroes like Jessie and Sergey, and completely avoid gathering heroes whose skills offer no boss damage utility."
+      },
+      {
+        "q_ar": "كيف يمكنني زيادة نقاط تحالفي في سيرفرات الشرق الأوسط؟",
+        "a_ar": "عبر التنسيق مع قائد التحالف لتحديد وقت موحد لإطلاق المسيرات المشتركة (Rallies) وتفعيل بوفات الهجوم الغذائية قبل بدء الحدث بخمس دقائق.",
+        "q_en": "How can I boost my alliance score in Middle East servers?",
+        "a_en": "Coordinate with alliance leaders for synchronized rally launch times and activate attack food buffs 5 minutes prior."
+      }
+    ],
+    "zh_summary": "本文面向中东海湾地区（沙特、阿联酋等）Whiteout Survival玩家，深入解析2026年北极熊狩猎（Bear Hunt）活动的最优排兵布阵与英雄搭配策略。文章包含精确的兵种比例表（70%射手+10%步兵+20%骑兵）、核心英雄推荐（Jessie、Sergey）、常见误区及GCC服务器实战高分技巧，提供全套中英双语专业SEO内容。"
+  },
+  {
     "id": "ea-sports-fc-mobile-skill-moves-tier-list-2026",
     "category": "sports",
     "game": "EA Sports FC Mobile",

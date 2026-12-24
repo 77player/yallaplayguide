@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Free Fire DPI &amp; Headshot Sensitivity Generator (2026) | YallaPlayGuide</title>
+  <meta name="description" content="Calculate the safest Free Fire DPI, General/Red Dot sensitivity and fire button size for one-tap headshots." />
+  <meta property="og:title" content="Best Free Fire DPI &amp; Headshot Sensitivity Generator (2026) | YallaPlayGuide" />
+  <meta property="og:description" content="Calculate the safest Free Fire DPI, General/Red Dot sensitivity and fire button size for one-tap headshots." />
+  <meta property="og:type" content="website" />
+  
+  <link rel="canonical" href="https://yallaplayguide.com/en/tools/free-fire-dpi.html" />
+  <link rel="alternate" hreflang="ar" href="https://yallaplayguide.com/tools/free-fire-dpi.html" />
+  <link rel="alternate" hreflang="en" href="https://yallaplayguide.com/en/tools/free-fire-dpi.html" />
+  <link rel="alternate" hreflang="x-default" href="https://yallaplayguide.com/tools/free-fire-dpi.html" />
+  <link rel="alternate" type="application/rss+xml" title="YallaPlayGuide RSS" href="https://yallaplayguide.com/rss.xml" />
+  <meta property="og:image" content="https://yallaplayguide.com/pins/free-fire-dpi.png" />
+  <!-- AdSense script activates once ADSENSE_CLIENT is set -->
+  
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    html, body { background-color: #090C12; color: #F1F5F9; overflow-x: hidden; }
+    .gold-grad { background: linear-gradient(135deg,#F6C85F,#D99B26 55%,#10B981); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .glass { background: rgba(9,12,18,0.9); backdrop-filter: blur(12px); }
+  </style>
+</head>
+<body class="font-sans antialiased min-h-screen flex flex-col">
+  <header class="sticky top-0 z-30 glass border-b border-slate-800/80">
+    <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between gap-2">
+      <a href="/en/" class="flex items-center gap-2">
+        <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-amber-400 to-emerald-500 flex items-center justify-center text-slate-950 font-black text-sm">YP</span>
+        <span class="leading-tight">
+          <span class="block font-black text-white text-sm sm:text-base">YallaPlayGuide</span>
+          <span class="block text-[10px] text-amber-400 font-semibold">MENA Mobile Gaming Hub</span>
+        </span>
+      </a>
+      <nav class="flex items-center gap-1.5 sm:gap-3 text-xs font-bold text-slate-300">
+        <a href="/en/tools/codes.html" class="px-2.5 py-1.5 rounded-lg bg-emerald-500/15 border border-emerald-500/40 text-emerald-300">Redeem Codes</a>
+        <a href="/en/tools/sensitivity.html" class="px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 hover:border-amber-400 text-amber-300 hidden sm:inline">Sensitivity</a>
+        <a href="/en/tools/topup-calc.html" class="px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 hover:border-emerald-400 text-slate-200 hidden md:inline">Top-Up</a>
+        <a href="/tools/free-fire-dpi.html" class="px-3 py-1.5 rounded-lg bg-amber-400 text-slate-950 font-extrabold">العربية</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 py-7 flex-1 w-full">
+    
+    <section class="max-w-4xl mx-auto">
+      <div class="mb-6">
+        <span class="inline-block px-3 py-1 rounded-full bg-rose-500/15 text-rose-400 text-xs font-extrabold mb-3">FREE TOOL · FREE FIRE 2026</span>
+        <h1 class="text-2xl sm:text-4xl font-extrabold text-white mb-3">Free Fire Best DPI & One-Tap Headshot Sensitivity Generator (2026)</h1>
+        <p class="text-slate-300 text-sm sm:text-base">Pick your phone brand and RAM to generate tuned DPI, headshot sensitivity, and fire-button size for 2026 Clash Squad & Ranked.</p>
+      </div>
+      <div class="rounded-2xl bg-slate-900 border border-slate-800 p-5 sm:p-6 mb-6">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+          <div>
+            <label class="block text-xs font-bold text-slate-400 mb-1.5">Phone Brand</label>
+            <select id="ffBrand" class="w-full rounded-xl bg-slate-950 border border-slate-700 text-white px-3 py-2.5 text-sm">
+              <option value="samsung">Samsung Galaxy</option>
+              <option value="xiaomi">Xiaomi / Redmi / POCO</option>
+              <option value="iphone">iPhone / iPad (iOS)</option>
+              <option value="infinix">Infinix / Tecno</option>
+              <option value="oppo">OPPO / Realme / Vivo</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-400 mb-1.5">Device RAM</label>
+            <select id="ffRam" class="w-full rounded-xl bg-slate-950 border border-slate-700 text-white px-3 py-2.5 text-sm">
+              <option value="4">3GB – 4GB RAM</option>
+              <option value="6" selected>6GB – 8GB RAM</option>
+              <option value="12">12GB+ Flagship</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-400 mb-1.5">Playstyle</label>
+            <select id="ffStyle" class="w-full rounded-xl bg-slate-950 border border-slate-700 text-white px-3 py-2.5 text-sm">
+              <option value="onetap">One-Tap Headshot (Desert Eagle / M1887)</option>
+              <option value="smg">Close-Range SMG Rush (MP40 / UMP)</option>
+              <option value="balanced">Balanced Ranked Push</option>
+            </select>
+          </div>
+        </div>
+        <div id="ffOut" class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-5"></div>
+        <div class="flex flex-wrap gap-3">
+          <button id="ffCopyBtn" type="button" class="px-5 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-sm">Copy Free Fire Setup</button>
+          <a href="/en/tools/sensitivity.html" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-sm">PUBG Sensitivity Generator →</a>
+        </div>
+      </div>
+      <div class="rounded-2xl bg-slate-900/70 border border-slate-800 p-5 text-sm text-slate-300 space-y-2">
+        <h2 class="text-lg font-extrabold text-white">Safe Android DPI Tip</h2>
+        <p>Avoid pushing Android Developer Options Minimum Width (DPI) above 620 on mid-range phones to prevent UI scaling glitches. Start with the tuned value above and test for 5 minutes in Training Grounds.</p>
+      </div>
+    </section>
+    <script>
+    (function(){
+      const isAr = false;
+      const brandB = { samsung: 510, xiaomi: 540, iphone: 0, infinix: 480, oppo: 500 };
+      const ramAdj = { "4": 40, "6": 20, "12": 0 };
+      let lastText = "";
+      function calc(){
+        const b = document.getElementById("ffBrand").value;
+        const r = document.getElementById("ffRam").value;
+        const s = document.getElementById("ffStyle").value;
+        const dpi = b === "iphone" ? (isAr ? "Cursor 120 (iOS)" : "Gliding Cursor 120") : (brandB[b] + ramAdj[r] + (s === "onetap" ? 30 : s === "smg" ? 15 : 0));
+        const gen = s === "onetap" ? 196 : (s === "smg" ? 188 : 182);
+        const red = s === "onetap" ? 184 : 176;
+        const x2 = s === "balanced" ? 168 : 174;
+        const x4 = s === "balanced" ? 155 : 162;
+        const awm = 118;
+        const fire = s === "onetap" ? "46%" : (s === "smg" ? "52%" : "50%");
+        const items = [
+          [isAr ? "أفضل DPI" : "Recommended DPI", dpi],
+          [isAr ? "العام (General)" : "General", gen],
+          [isAr ? "نقطة حمراء (Red Dot)" : "Red Dot", red],
+          [isAr ? "سكوب 2x" : "2x Scope", x2],
+          [isAr ? "سكوب 4x" : "4x Scope", x4],
+          [isAr ? "قناصة (Sniper)" : "Sniper Scope", awm],
+          [isAr ? "حجم زر الضرب" : "Fire Button Size", fire],
+          [isAr ? "معدل الإطارات" : "Graphics / FPS", "High FPS"],
+        ];
+        document.getElementById("ffOut").innerHTML = items.map(([k,v]) =>
+          `<div class="rounded-xl bg-slate-950 border border-slate-800 p-3.5"><div class="text-[11px] font-bold text-slate-400 mb-1">${k}</div><div class="text-xl font-extrabold text-amber-400">${v}</div></div>`
+        ).join("");
+        lastText = `Free Fire 2026 Setup (${b.toUpperCase()} ${r}GB ${s}): DPI=${dpi} | General=${gen} | RedDot=${red} | 2x=${x2} | 4x=${x4} | Sniper=${awm} | FireBtn=${fire} — YallaPlayGuide.com`;
+      }
+      ["ffBrand","ffRam","ffStyle"].forEach(id => document.getElementById(id).addEventListener("change", calc));
+      document.getElementById("ffCopyBtn").addEventListener("click", () => {
+        navigator.clipboard.writeText(lastText);
+        const btn = document.getElementById("ffCopyBtn");
+        btn.textContent = "Copied ✓";
+        setTimeout(() => btn.textContent = "Copy Free Fire Setup", 1800);
+      });
+      calc();
+    })();
+    </script>
+    
+  </main>
+
+  <footer class="border-t border-slate-800/80 bg-slate-950/80 mt-12">
+    <div class="max-w-5xl mx-auto px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+      <div>© 2026 YallaPlayGuide.com · MENA Gaming &amp; Tools</div>
+      <div class="flex flex-wrap items-center gap-4 font-semibold">
+        <a href="/rss.xml" class="hover:text-amber-400">RSS</a>
+        <a href="/en/tools/codes.html" class="hover:text-emerald-400">Redeem Codes</a>
+        <a href="/en/tools/sensitivity.html" class="hover:text-amber-400">Sensitivity</a>
+        <a href="/about.html" class="hover:text-white">About</a>
+        <a href="/privacy.html" class="hover:text-white">Privacy</a>
+        <a href="/terms.html" class="hover:text-white">Terms</a>
+        <a href="/disclaimer.html" class="hover:text-white">Disclosure</a>
+        <a href="/contact.html" class="hover:text-white">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
