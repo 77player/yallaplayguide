@@ -1,5 +1,118 @@
 [
   {
+    "id": "last-war-survival-hero-tier-list-f2p-growth-guide-2026",
+    "category": "strategy",
+    "game": "Last War: Survival",
+    "date": "2026-12-25",
+    "source_url": "https://yallaplayguide.com",
+    "title": {
+      "ar": "دليل Last War Survival: أفضل أبطال التصنيف وقائمة ترقية معسكر F2P للسيطرة على خوادم الشرق الأوسط (2026)",
+      "en": "Last War Survival Best Hero Tier List & F2P Power Growth Guide for MENA Servers (2026)"
+    },
+    "excerpt": {
+      "ar": "سيطر على خوادم اللعبة في السعودية والإمارات مع أفضل استراتيجيات ترقية الأبطال وبناء القوة مجاناً بدون شحن. تعرف على أقوى تشكيلات الفرق وتوزيع الموارد للوصول إلى قمة سيرفرات الشرق الأوسط.",
+      "en": "Dominate Saudi and UAE game servers with the ultimate F2P hero tier list and resource growth strategy. Learn the best squad formations and power progression tips to rule Middle East servers."
+    },
+    "intro": {
+      "ar": "أهلاً بك يا بطل في الدليل الشامل للعبة Last War: Survival المصخصي خصيصاً للاعبي دول مجلس التعاون الخليجي والمنطقة العربية! إذا كنت تعاني من بطء تقدم القوة مقارنة باللاعبين الذين ينفقون أموال طائلة على الشحن، فلا تقلق بعد الآن. في هذا الدليل المحدث لعام 2026، سنكشف لك عن أسرار الصعود السريع مجاناً (F2P)، وتوزيع الموارد بحكمة، وأفضل تشكيلة أبطال تمنحك الغلبة في حروب السيرفرات وسحق الخصوم في الساحة. سواء كنت تلعب عبر اتصالات STC أو زين أو اتصالات الإمارات بسرعة أقل من 25 مللي ثانية، فإن الالتزام بهذه الاستراتيجيات المجربة سيضعك في صدارة التحالفات العربية الكبرى دون أن تبدد أموالك.",
+      "en": "Welcome, commander, to the ultimate Last War: Survival guide tailored specifically for GCC and Middle East mobile gamers! If you've been struggling to keep up with heavy spenders while playing on low-latency regional networks like STC, Zain, or du, this is your breakthrough. In this 2026 updated guide, we reveal the most efficient Free-to-Play (F2P) resource allocation pathways, smart hero investment strategies, and unstoppable squad compositions to dominate server wars and Arena battles. Master these battle-tested tactics to rise through alliance rankings without breaking the bank."
+    },
+    "table_headers": {
+      "ar": [
+        "فئة البطل",
+        "اسم البطل",
+        "دور التشكيلة وأسباب الاختيار"
+      ],
+      "en": [
+        "Hero Class",
+        "Hero Name",
+        "Squad Role & Meta Reason"
+      ]
+    },
+    "table_rows": {
+      "ar": [
+        [
+          "دبابة أمامية (Tank)",
+          "كيم (Kim)",
+          "ضرر خارق ومصدر DPS الأساسي في الخط الأمامي لصد هجمات الأعداء."
+        ],
+        [
+          "دعم وإسناد (Support)",
+          "ستتي (Stettmann)",
+          "تحكم ممتاز في الجموع ومقاومة عالية تضمن بقاء فريقك حياً لفترة أطول."
+        ],
+        [
+          "هجوم خلفي (Attacker)",
+          "فيليكس (Vilex)",
+          "سرعة حركة مذهلة وضرر انفجاري يمزق دفاعات الأعداء في ثوانٍ معدودة."
+        ]
+      ],
+      "en": [
+        [
+          "Frontline Tank",
+          "Kim",
+          "Exceptional burst damage and core DPS foundation for front-row defense."
+        ],
+        [
+          "Support / Crowd Control",
+          "Stettmann",
+          "Unmatched area denial and crowd control to sustain your squad during heavy rallies."
+        ],
+        [
+          "Backline Attacker",
+          "Vilex",
+          "High mobility and explosive damage output designed to shred rival defensive formations."
+        ]
+      ]
+    },
+    "copy_preset": "F2P Squad Priority: Kim (Max Skill) -> Stettmann (Unlock) -> Vilex (Shard Focus) | Base Tech: Economy First, Military Second",
+    "pro_tip": {
+      "ar": "لا تقم بتشتيت شظايا الأبطال الأسطوريين على جميع الشخصيات؛ ركز بنسبة 100% على ترقية بطل هجومي أساسي واحد مثل (كيم) ليصل إلى الحد الأقصى قبل الاستثمار في البقية لتسيطر على الفعاليات اليومية.",
+      "en": "Never spread your legendary hero shards across multiple characters. Focus 100% of your universal shards on maxing out a primary carry like Kim before touching secondary heroes to dominate daily ranking events."
+    },
+    "sections": [
+      {
+        "heading_ar": "استراتيجية ترقية الأبطال وتجنب الأخطاء القاتلة للاعبي F2P",
+        "body_ar": "الخطأ الأكبر الذي يقع فيه اللاعبون المجانيون في Last War هو محاولة ترقية جميع الأبطال بالتساوي، مما يؤدي إلى ضعف القوة الإجمالية للفرقة (Squad Power). يجب عليك اختيار بطل أساسي واحد يعتمد عليه الفريق بالكامل (Carry)، وتوجيه جميع شظايا الأبطال العامة وشاردز الفعاليات نحوه حصرياً. احرص على استغلال فعاليات العجلة المحظوظة (Lucky Wheel) وتجميع الأحجار الكريمة بذكاء وعدم إنفاقها على التسريع العشوائي للمبنى. تذكر أن بناء قاعدة اقتصادية قوية في الأيام الأولى يمنحك تدفقاً مستمراً للعملات والموارد التي تحتاجها لاحقاً لترقية معسكرات التدريب وتجاوز مراحل الصعوبة الكبرى في الحملة الرئيسية وسراديب الموتى.",
+        "heading_en": "F2P Hero Upgrading Strategy & Avoiding Critical Progression Traps",
+        "body_en": "The single biggest mistake free-to-play players make in Last War is leveling every hero equally, which severely bottlenecks your overall squad power. You must select one primary carry hero and funnel 100% of your universal shards and event rewards directly into them. Save your gems specifically for high-value events like the Lucky Wheel rather than burning them on random speedups. Building a robust economic foundation during your initial leveling phase ensures a steady stream of resources required to upgrade training camps and conquer high-level campaign chapters and zombie tunnels without spending real currency."
+      },
+      {
+        "heading_ar": "توزيع موارد القاعدة العسكرية وأسبقيات الأبحاث للتفوق العسكري",
+        "body_ar": "أبحاث التكنولوجيا هي مفتاحك الحقيقي للسيطرة بعيدة المدى في سيرفرات الشرق الأوسط. ابدأ دائماً بالتركيز على شجرة أبحاث الاقتصاد والتطوير (Economy Tech) خلال الأسبوعين الأولين لتقليل زمن البناء واستهلاك الموارد، ثم انتقل فوراً وبقوة إلى أبحاث القوة العسكرية وتطوير القوات لتوسيع حجم المسيرات وزيادة قوة الهجوم والدفاع. احرص على المشاركة الفعالة في حروب التحالفات الكبرى وسرقة الموارد المتاحة في الخريطة العالمية بحذر شديد لعدم خسارة جنودك. التنسيق الصوتي مع أعضاء التحالف باللغة العربية عبر ديسكورد أو دردشة اللعبة يصنع الفارق الحاسم في معارك الاستحواذ على المباني الاستراتيجية.",
+        "heading_en": "Base Resource Management & Research Priorities for Military Dominance",
+        "body_en": "Technology research is your true key to long-term dominance in Middle East servers. Dedicate your first two weeks heavily to Economy Tech to reduce building times and resource costs, then immediately transition to Military Tech to boost troop capacity, attack power, and defense multipliers. Participate actively in alliance wars and gather resources on the global map carefully to avoid unnecessary troop hospitalizations. Coordinating attacks via voice chat with your Arabic alliance members on Discord or in-game chat provides the tactical edge needed to capture high-value strategic buildings."
+      },
+      {
+        "heading_ar": "أخطاء شائعة يرتكبها اللاعبون العرب وكيفية تفاديها في السيرفرات النشطة",
+        "body_ar": "يعاني الكثير من اللاعبين في المنطقة العربية من خسارة القوات بسبب الهجوم العشوائي على قواعد اللاعبين الأقوى في السيرفر دون تفحص مستويات الدروع لديهم. تجنب تماماً ترك جيشك مكشوفاً في القاعدة عند الخروج من اللعبة، واحرص دائماً على إدخال القوات إلى الملجأ أو تفعيل درع الحماية (Peace Shield) المكتسب من الفعاليات. كما يُنصح بعدم ترقية المقر الرئيسي (Headquarters) بشكل متسارع دون ترقية الثكنات العسكرية والجدران والأبطال المرتبطين بها، لأن هذا سيعرضك لهجمات سهلة من المنافسين في حروب السيرفر ضد السيرفر (SvS).",
+        "heading_en": "Common Mistakes Made by MENA Players and How to Avoid Them on Active Servers",
+        "body_en": "Many players in the MENA region suffer heavy troop losses by blindly attacking stronger player bases without checking their shield status or reinforcement levels. Never leave your troops exposed in your base when logging off; always shelter them or activate a Peace Shield earned from events. Avoid rushing your Headquarters upgrades without concurrently leveling up your barracks, defensive walls, and core hero squads, as doing so inflates your power artificially and makes you an easy target during Server vs. Server (SvS) events."
+      }
+    ],
+    "faqs": [
+      {
+        "q_ar": "ما هو أفضل بطل يجب التركيز عليه كمجاني (F2P) في Last War؟",
+        "a_ar": "يعتبر (كيم - Kim) الخيار الأول بلا منازع نظراً للضرر الهائل الذي تسببه والقدرة على قيادة الفريق في المراحل الصعبة.",
+        "q_en": "Who is the absolute best F2P hero to focus on in Last War?",
+        "a_en": "Kim is widely regarded as the ultimate priority carry due to her massive burst damage and ability to carry both PVE and PVP squads."
+      },
+      {
+        "q_ar": "كيف أحصل على الأحجار الكريمة مجاناً بسرعة؟",
+        "a_ar": "عبر المشاركة اليومية في ساحة المعركة، إنجاز مهام التحالف، الفوز بالفعاليات الأسبوعية، وفتح صناديق الزومبي الخاصة.",
+        "q_en": "How can I farm gems quickly as a free-to-play player?",
+        "a_en": "Through daily Arena rankings, completing alliance milestone chests, winning weekly events, and clearing high-level zombie infected zones."
+      },
+      {
+        "q_ar": "هل أستطيع منافسة اللاعبين الذين يشحنون (Pay-to-Win) بدون دفع أموال؟",
+        "a_ar": "نعم، من خلال الانضمام إلى تحالف قوي عربي متماسك، والاستثمار الذكي في أبحاث الاقتصاد، وعدم إهدار الشظايا والموارد في أبطال غير أساسيين.",
+        "q_en": "Can I compete against paying players without spending money?",
+        "a_en": "Yes, by joining a top-tier active Arabic alliance, mastering smart resource hoarding, and strictly optimizing your tech tree and hero focus."
+      }
+    ],
+    "zh_summary": "本文为YallaPlayGuide在2026年12月25日发布的《Last War: Survival》中东地区零氪（F2P）英雄及资源成长深度攻略。针对沙特与阿联酋玩家设计，提供最优英雄阶梯榜（Kim核心培养）、军事与经济科技优先级排序、常见误区规避及详细中英双语FAQ，具备极高的本地化实用搜索价值。"
+  },
+  {
     "id": "codm-best-ranked-mp-loadouts-gcc-2026",
     "category": "shooter",
     "game": "Call of Duty: Mobile",
