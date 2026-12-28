@@ -2,6 +2,7 @@ import datetime
 import email.utils
 import html
 import json
+import re
 import urllib.parse
 import subprocess
 import sys
@@ -19,6 +20,17 @@ CODES_FILE = Path("data/codes.json")
 DIST = Path("dist")
 SITE_URL = "https://yallaplayguide.com"
 ADSENSE_CLIENT = ""  # 过审后填入 ca-pub-XXXXXXXXXXXXXXXX
+
+
+def clean_url(u):
+    """Cloudflare serves extensionless URLs; .html variants 301 to them.
+    Sitemap/canonical/RSS/internal links must all use the extensionless form."""
+    return u[:-5] if u.endswith('.html') else u
+
+def clean_html_links(page):
+    page = re.sub(r'href="(/[^"]*?)\.html(?=["?#])', r'href="\1', page)
+    page = re.sub(r'href="(https://yallaplayguide\.com/[^"]*?)\.html(?=["?#])', r'href="\1', page)
+    return page
 
 DEFAULT_CODES = [
     {
@@ -266,7 +278,7 @@ def render_page(title, desc, body_html, lang="ar", canonical_path="/", alt_ar="/
     lbl_calc = "حاسبة الشحن" if is_ar else "Top-Up"
     sub_brand = "دليل ألعاب الشرق الأوسط" if is_ar else "MENA Mobile Gaming Hub"
 
-    return f"""<!DOCTYPE html>
+    page = f"""<!DOCTYPE html>
 <html lang="{lang}" dir="{direction}" class="dark">
 <head>
   <meta charset="UTF-8" />
@@ -324,6 +336,7 @@ def render_page(title, desc, body_html, lang="ar", canonical_path="/", alt_ar="/
   </footer>
 </body>
 </html>"""
+    return clean_html_links(page)
 
 
 def device_page_html(d, lang="ar"):
@@ -477,7 +490,7 @@ def topup_calc_html(lang="ar"):
 def build_rss(items):
     now_rfc = email.utils.format_datetime(datetime.datetime.now(datetime.timezone.utc))
     item_xml = [
-        f"    <item>\n      <title>{html.escape(it['title'])}</title>\n      <link>{it['link']}</link>\n      <guid isPermaLink=\"true\">{it['link']}</guid>\n      <pubDate>{it['pubDate']}</pubDate>\n      <description>{html.escape(it['desc'])}</description>\n      <enclosure url=\"{it['img_url']}\" length=\"{it['img_len']}\" type=\"image/png\" />\n      <media:content url=\"{it['img_url']}\" medium=\"image\" type=\"image/png\" width=\"1000\" height=\"1500\" />\n    </item>"
+        f"    <item>\n      <title>{html.escape(it['title'])}</title>\n      <link>{clean_url(it['link'])}</link>\n      <guid isPermaLink=\"true\">{clean_url(it['link'])}</guid>\n      <pubDate>{it['pubDate']}</pubDate>\n      <description>{html.escape(it['desc'])}</description>\n      <enclosure url=\"{it['img_url']}\" length=\"{it['img_len']}\" type=\"image/png\" />\n      <media:content url=\"{it['img_url']}\" medium=\"image\" type=\"image/png\" width=\"1000\" height=\"1500\" />\n    </item>"
         for it in items
     ]
     return (
@@ -806,7 +819,7 @@ def build():
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     (DIST / "ads.txt").write_text("# Paste your Google AdSense pub-XXXXXXXXXXXXXXXX line here once approved\n", encoding="utf-8")
     (DIST / "rss.xml").write_text(build_rss(rss_items), encoding="utf-8")
-    sitemap_items = "\n".join(f"  <url><loc>{u}</loc></url>" for u in sorted(set(urls)))
+    sitemap_items = "\n".join(f"  <url><loc>{clean_url(u)}</loc></url>" for u in sorted(set(urls)))
     (DIST / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sitemap_items}\n</urlset>\n', encoding="utf-8")
     print(f"Built {len(DEVICES)*2} bilingual device pages + {len(articles)} guides + {len(rss_items)} Pin PNGs + rss.xml into dist/")
 
