@@ -1,5 +1,118 @@
 [
   {
+    "id": "mlbb-mena-ranked-meta-2026",
+    "category": "strategy",
+    "game": "Mobile Legends: Bang Bang",
+    "date": "2026-12-28",
+    "source_url": "https://yallaplayguide.com",
+    "title": {
+      "ar": "دليل محترفي موبايل ليجندز MENA: أفضل أبطال الجنجل والخط الذهبي للهروب من إبيك هيل (2026)",
+      "en": "Mobile Legends MENA Ranked Meta: Best Jungler & Gold Laner Picks to Escape Epic Hell (2026)"
+    },
+    "excerpt": {
+      "ar": "تخلص من جحيم رتبة إبيك للأبد مع أحدث دليل مخصص لسيرفرات الشرق الأوسط. تعرف على أفضل أبطال الجنجل والخط الذهبي مع أفضل إعدادات الحساسية والتحكم للسيطرة على خصومك بسلاسة.",
+      "en": "Escape Epic Hell for good with our latest tailored MENA server guide. Discover the top jungler and gold laner hero picks along with optimal settings to dominate your opponents."
+    },
+    "intro": {
+      "ar": "يا هلا بك يا بطل في دليل موبايل ليجندز الأقوى لسيرفرات الشرق الأوسط والسعودية والإمارات لعام 2026! إذا كنت طفشت من خسارة النقاط في رتبة 'Epic' بسبب اختيار العشوائيين لأبطال غير مناسبين أو الدخول المعشوائي في لورد ددون حساب، فوقتك وصل لتغيير اللعبة تماماً. في هذا الدليل الشامل، سنكشف لك أسرار الميتا الحالية، وأفضل أبطال الجنجل (Junglers) والخط الذهبي (Gold Laners) الذين يمتلكون القدرة الفردية الكاملة (Solo-Carry) على حمل الفريق والتغلب على أسوأ الظروف واللاق (Lag) في سيرفرات الشرق الأوسط، مع إعدادات تحكم تضمن لك استجابة فورية بكل مواجهة.",
+      "en": "Welcome, champion, to the ultimate Mobile Legends MENA server guide for 2026! If you are tired of dropping rank in Epic Hell because teammates lack map awareness or throw crucial Lord takes, it is time to turn the tides. In this comprehensive guide, we break down the current ranked meta, featuring top-tier Junglers and Gold Laners with unmatched solo-carry potential. Designed specifically for players across Saudi Arabia, the UAE, and the broader MENA region, this guide gives you the precise hero builds, rotation timings, and control configurations needed to dominate your lobbies."
+    },
+    "table_headers": {
+      "ar": [
+        "البطل (Hero)",
+        "الدور (Role)",
+        "سبب الاختيار والفعالية في الميتا"
+      ],
+      "en": [
+        "Hero",
+        "Role",
+        "Meta Effectiveness & Why They Work"
+      ]
+    },
+    "table_rows": {
+      "ar": [
+        [
+          "Ling",
+          "جنجل (Jungler)",
+          "سرعة حركة فائقة، قدرة خيالية على الهروب، وقتل الـ Marksman بضربتين."
+        ],
+        [
+          "Nolan",
+          "جنجل (Jungler)",
+          "سهل التعلم، ضرر انفجاري مبكر (Early Game Damage) يضمن لك السيطرة على السلحفاة."
+        ],
+        [
+          "Clint",
+          "خط ذهبي (Gold Laner)",
+          "قوة هجومية مذهلة من المدى البعيد، واعتماد أقل على العناصر المتقدمة."
+        ]
+      ],
+      "en": [
+        [
+          "Ling",
+          "Jungler",
+          "Unmatched wall mobility, exceptional burst damage, and elite backline assassination."
+        ],
+        [
+          "Nolan",
+          "Jungler",
+          "High early game pressure and low execution barrier for quick objective control."
+        ],
+        [
+          "Clint",
+          "Gold Laner",
+          "Exceptional poke damage, high true-burst capability, and strong F2P viability."
+        ]
+      ]
+    },
+    "copy_preset": "MLBB-MENA-PRO-2026: HWA=75% | Frame=High | CameraShift=ON | MinimapScale=1.2",
+    "pro_tip": {
+      "ar": "احرص دائماً على تأمين السلحفاة الأولى (First Turtle) في الدقيقة 2:00؛ فهي تمنح فريقك بأكمله دفعة ذهب وخبرة تضمن لك التفوق في الفتحات المبكرة بغض النظر عن أداء زملائك العشوائيين.",
+      "en": "Always prioritize securing the first Turtle at the 2:00 mark; it grants team-wide gold and XP advantages that single-handedly dictate early game snowballing on MENA servers."
+    },
+    "sections": [
+      {
+        "heading_ar": "أفضل أبطال الجنجل للسيطرة على سيرفرات الشرق الأوسط",
+        "body_ar": "يعتبر دور الجنجل هو المفتاح الأساسي للانتصار والخروج من فخ الرتب المنخفضة. في ميتا 2026، الأبطال الذين يعتمدون على التنقل السريع مثل Ling وNolan يسيطرون تماماً على ساحة المعركة في سيرفرات الشرق الأوسط. لكي تضمن الفوز، يجب عليك موازنة Farm الغابة مع التدخل السريع (Gank) في الخطوط المجاورة عندما ترى العدو متورطاً في دفع الكرييب. احرص على استخدام الـ Retribution في الوقت المناسب تماماً لتأمين اللورد والسلاحف، حيث إن خسارة هذه الأهداف أمام فريق منظم قد تقلب موازين المباراة في ثوانٍ معدودة.",
+        "heading_en": "Best Jungler Picks for MENA Server Dominance",
+        "body_en": "The jungle role remains the ultimate engine for climbing out of low-tier ranks. In the 2026 meta, high-mobility assassins like Ling and Nolan dominate MENA matches due to their ability to dictate map tempo. To succeed, you must balance efficient jungle pathing with calculated ganks whenever enemy laners overextend. Perfect your Retribution timing for Lord and Turtle contests, as losing objective control on high-latency peaks can instantly cost you the match."
+      },
+      {
+        "heading_ar": "استراتيجيات خط الذهب (Gold Lane) لحمل الفريق بمفردك",
+        "body_ar": "إذا كنت تفضل اللعب كـ Gold Laner، فأنت بحاجة إلى بطل يستطيع الصمود وحيداً تحت الضغط وتحقيق أقصى استفادة من الـ Minions مثل Clint أو Brody. تجنب الاشتباكات غير المجدية في الدقائق الثلاث الأولى، وركز بالكامل على الـ Last Hit للحصول على الذهب الإضافي بأسرع وقت ممكن. استخدم الشجيرات بذكاء لمفاجأة العدو، ولا تتقدم بمفردك أبداً إذا اختفى فريق الدعم أو الميدلانر الخاص بالخصم عن الخريطة المصغرة (Minimap).",
+        "heading_en": "Gold Lane Solo-Carry Strategies & Positioning",
+        "body_en": "Playing the Gold Lane effectively requires immense discipline, positioning mastery, and farming efficiency. Champions like Clint and Brody allow you to out-trade opponents while maintaining safe distances. Avoid unnecessary skirmishes during the first three minutes; instead, focus entirely on securing last-hits and keeping your item progression ahead of the enemy marksman. Always monitor the minimap before pushing towers to avoid multi-man ganks."
+      },
+      {
+        "heading_ar": "تجنب الأخطاء القاتلة: كيف تتغلب على عقبة 'Epic Hell'",
+        "body_ar": "السبب الرئيسي وراء تعثر اللاعبين في رتبة Epic هو سوء إدارة الوقت وعدم فهم متى يجب دفع الخطوط مقابل متى يجب التجمع (Grouping). عندما تفوز في اشتباك جماعي، لا تضيع الوقت في قتل وحوش الغابة الصغيرة، بل توجه فوراً نحو أقرب برج أو ابدأ في تدمير اللورد. تواصل دائماً مع فريقك باستخدام الإشارات السريعة (Quick Chat)، وتجنب الدخول في نقاشات جانبية عقيمة مع الزملاء المحبطين لأنها تشتت التركيز وتقلل من فرص الفوز بنسبة كبيرة.",
+        "heading_en": "Avoiding Epic Hell: Common Mistakes & Macro Tips",
+        "body_en": "The primary reason players stay stuck in Epic rank is poor macro decision-making, such as chasing kills instead of pushing objectives. After winning a team fight, immediately transition to pushing lanes or taking the Lord rather than farming jungle creeps. Maintain calm communication using quick pings, and never engage in toxic chat arguments with frustrated teammates, as mental resilience is your greatest asset in competitive ranked climbs."
+      }
+    ],
+    "faqs": [
+      {
+        "q_ar": "ما هو أفضل بطل جنجل للعب الفردي في سيرفرات الشرق الأوسط؟",
+        "a_ar": "يعتبر Ling وNolan الخيارين الأفضل نظراً لسرعتهم الفائقة وقدرتهم العالية على حمل الفريق بمفردهم.",
+        "q_en": "What is the best solo-queue jungler for MENA servers?",
+        "a_en": "Ling and Nolan stand out as the top choices due to their extreme mobility and exceptional solo-carry potential."
+      },
+      {
+        "q_ar": "كيف أتجنب التأثر بارتفاع البينغ (Ping) أثناء مباريات المصنفة؟",
+        "a_ar": "تأكد من الاتصال بشبكة واي فاي مستقرة أو بيانات الجوال عبر شبكات STC أو زين أو اتصالات وdu، وقم بتفعيل وضع الشبكة السريعة في الإعدادات.",
+        "q_en": "How can I minimize ping spikes during ranked matches?",
+        "a_en": "Ensure a stable connection via 5G or local fiber providers (STC, Zain, Etisalat, du) and enable Speed Mode in game settings."
+      },
+      {
+        "q_ar": "هل يمكنني الصوص (Solo-Carry) باستخدام أبطال الدعم (Supports)؟",
+        "a_ar": "من الصعب جداً الصعود بمفردك باستخدام أبطال الدعم البحتين في الرتب المنخفضة؛ يفضل الاعتماد على أبطال الجنجل أو الخط الذهبي حتى تصل إلى رتبة Legend وما فوقها.",
+        "q_en": "Can I solo-carry using pure support heroes?",
+        "a_en": "It is significantly harder to solo-carry with pure supports in lower ranks; focusing on Junglers or Gold Laners is recommended until you reach Legend and above."
+      }
+    ],
+    "zh_summary": "本文是一篇针对中东服务器（沙特、阿联酋等）《无尽对决》2026最新排位赛上分指南，重点解析打野与射手英雄梯度（Ling、Nolan、Clint），包含实战宏观策略、常见误区与高效排位技巧，附带专业对局表格与实用问答。"
+  },
+  {
     "id": "free-fire-clash-squad-ranked-best-character-skill-combos-2026",
     "category": "shooter",
     "game": "Free Fire",
