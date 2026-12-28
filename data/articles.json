@@ -1712,11 +1712,11 @@
     },
     "excerpt": {
       "ar": "استعد لتحديث ببجي موبايل 4.7 الجديد! اكتشف أفضل إعدادات الحساسية والتحكم لتقليل الارتداد وسحق الخصوم في سيرفرات الشرق الأوسط مع بينج أقل من 20 مللي ثانية.",
-      "en": "Gear up for the PUBG Mobile 4.7 update! Master the ultimate sensitivity and control presets to reduce recoil, dominate MENA servers, and maintain sub-20ms ping."
+      "en": "Gear up for the PUBG Mobile 4.7 update! Master the ultimate sensitivity and control presets to reduce recoil, dominate MENA servers, and keep ping as low as your connection allows."
     },
     "intro": {
       "ar": "يا هلا والله بكل عشاق ببجي موبايل في المملكة العربية السعودية، الإمارات، وكل بلدان الشرق الأوسط! مع اقتراب موعد إطلاق تحديث ببجي 4.7 المرتقب، تتغير موازين القوة وتختلف آليات ارتداد الأسلحة وسرعة الاستجابة، مما يجعل الاعتماد على الإعدادات القديمة خطأً فادحاً يكلفك خسارة النقاط والنزول من فئة الكاونكر. بصفتنا لاعبين محترفين في ساحات المعارك، نعلم جيداً أن الفرق بين الفوز الساحق والخسارة المبكرة في بوتكامد أو بوكينك يعتمد كلياً على دقة الجيروسكوب، سرعة فتح النطاق (ADS)، والتوافق التام مع سيرفرات الشرق الأوسط السريعة. في هذا الدليل الشامل والمحدث خصيصاً لمجتمع الألعاب في الخليج والمنطقة العربية، سنكشف لك عن تفاصيل التحديث الجديد، وكيف تضبط إعدادات هاتفك بدقة لإحكام السيطرة على كل طلقة، وضمان الوصول إلى لقب الكاونكر بكل سهولة ويسر.",
-      "en": "Welcome back, mobile gaming legends across Saudi Arabia, the UAE, and the wider MENA region! As the highly anticipated PUBG Mobile 4.7 update approaches, weapon recoil mechanics, touch response rates, and tactical metas are shifting dramatically. Relying on outdated configurations in high-tier lobbies is a fast ticket to losing points and dropping out of Conqueror contention. As seasoned veterans of the battlegrounds, we know that surviving hot-drops in Pochinki or Bootcamp comes down to hyper-tuned gyroscope sensitivity, lightning-fast ADS speeds, and seamless alignment with local Middle East servers. In this comprehensive guide tailored specifically for Gulf and regional players, we break down what to expect in update 4.7, exact sensitivity parameters to lock down your spray, and advanced tactics to dominate every engagement."
+      "en": "Welcome back, mobile gaming legends across Saudi Arabia, the UAE, and the wider MENA region! With the PUBG Mobile 4.7 update now live (released November 2026), weapon recoil mechanics, touch response rates, and tactical metas are shifting dramatically. Relying on outdated configurations in high-tier lobbies is a fast ticket to losing points and dropping out of Conqueror contention. As seasoned veterans of the battlegrounds, we know that surviving hot-drops in Pochinki or Bootcamp comes down to hyper-tuned gyroscope sensitivity, lightning-fast ADS speeds, and seamless alignment with local Middle East servers. In this comprehensive guide tailored specifically for Gulf and regional players, we break down what to expect in update 4.7, exact sensitivity parameters to lock down your spray, and advanced tactics to dominate every engagement."
     },
     "table_headers": {
       "ar": [
@@ -1762,20 +1762,20 @@
         [
           "Frame Rate (FPS)",
           "90 FPS / 120 FPS",
-          "Eliminates input lag, keeping response times under 15ms in intense close-quarters fights."
+          "Eliminates input lag, reducing input lag in intense close-quarters fights."
         ]
       ]
     },
     "copy_preset": "M416_GYRO_4.7_MENA: NO_SCOPE=135 | 3X=30 | RED_DOT=52 | ADS_GYRO=ON | 90FPS_LOCKED",
     "pro_tip": {
       "ar": "سر الكاونكر في سيرفرات الشرق الأوسط: اربط حسابك دائماً بشبكة الألياف البصرية (Fiber Optic) مع تفعيل ميزة 'التوجيه المباشر' لتثبيت البينج تحت 18ms، وقم بخفض حساسية الجيروسكوب بنسبة 5% بعد كل تحديث رئيسي لتعويض التغييرات البرمجية في محرك اللعبة!",
-      "en": "MENA Server Conqueror Secret: Always connect via regional fiber-optic networks to lock your ping below 18ms, and lower your gyroscope sensitivity by 5% immediately after major version updates to compensate for engine-level recoil tweaks."
+      "en": "MENA Server Conqueror Secret: Always connect via regional fiber-optic networks to keep your ping as low and stable as possible, and lower your gyroscope sensitivity by 5% immediately after major version updates to compensate for engine-level recoil tweaks."
     },
     "sections": [
       {
-        "heading_ar": "أبرز مميزات وإضافات تحديث ببجي 4.7 المنتظر",
+        "heading_ar": "أبرز مميزات وإضافات تحديث ببجي 4.7",
         "body_ar": "يأتي تحديث ببجي موبايل 4.7 بالكثير من التحسينات الجذرية على مستوى الرسومات، توازن الأسلحة، والمؤثرات الصوتية التي تسهل سماع خطوات الأعداء بوضوح تام حتى فوق الأسطح الخشبية والحجرية. حرصت الشركة المطورة على تحسين الأداء العام للأجهزة المتوسطة والرائدة شائعة الاستخدام في السعودية والإمارات، مثل هواتف آيفون وسامسونج وسلسلة ريدمي، مما يضمن تجربة لعب سلسة خالية من التقطيع تماماً أثناء الاشتباكات الجماعية الدامية (Team Fights). بالإضافة إلى ذلك، تم تعديل خوارزميات المطابقة (Matchmaking) في سيرفرات الشرق الأوسط للحد من البوتات وتقليل زمن الانتظار في ردهة الانتظار، مما يضعك وجهاً لوجه أمام محترفين حقيقيين يختبرون مهاراتك الاستراتيجية وسرعة بديهتك.",
-        "heading_en": "Key Features and Additions in the Upcoming PUBG Mobile 4.7 Update",
+        "heading_en": "Key Features and Additions in the PUBG Mobile 4.7 Update",
         "body_en": "The PUBG Mobile 4.7 update introduces massive enhancements across graphics optimization, weapon balancing, and spatial audio cues, making it much easier to pinpoint enemy footsteps on both wooden and stone surfaces. Developers have heavily optimized performance for popular flagship and mid-range devices widely used across Saudi Arabia and the UAE, ensuring butter-smooth frame rates during chaotic squad clashes. Furthermore, matchmaking algorithms in the Middle East region have been refined to curb bot saturation and reduce lobby waiting times, pitting you directly against skilled opponents who will rigorously test your tactical adaptability and reflexes."
       },
       {
@@ -1794,9 +1794,9 @@
     "faqs": [
       {
         "q_ar": "متى سيتم إطلاق تحديث ببجي موبايل 4.7 رسمياً في الشرق الأوسط؟",
-        "a_ar": "يتم طرح التحديث تدريجياً عبر متجري أبل آب ستور وجوجل بلاي، وعادة ما يصل لمستخدمي سيرفرات الشرق الأوسط في الأسبوع الثاني من الشهر.",
-        "q_en": "When will the PUBG Mobile 4.7 update officially launch in the Middle East?",
-        "a_en": "The update rolls out progressively via the Apple App Store and Google Play, typically hitting MENA regional servers during the second week of the month."
+        "a_ar": "صدر التحديث 4.7 في نوفمبر 2026 وهو متاح على سيرفرات الشرق الأوسط عبر متجري أبل آب ستور وجوجل بلاي.",
+        "q_en": "When was the PUBG Mobile 4.7 update released?",
+        "a_en": "Version 4.7 was released in November 2026 and is available on MENA servers via the Apple App Store and Google Play."
       },
       {
         "q_ar": "هل استخدام إعدادات الجيروسكوب يحظر الحساب في ببجي؟",
@@ -1934,12 +1934,12 @@
       "en": "PUBG Mobile 4.7 Update Guide: Best Sensitivity, Settings & MENA Server Tactics"
     },
     "excerpt": {
-      "ar": "استعد لتحديث ببجي موبايل 4.7 القادم بأفضل إعدادات الحساسية والتحكم المخصصة للاعبي الخليج والشرق الأوسط. احصل على أفضل أداء وثبات للسلاح لرفع تقييمك إلى الفاتح بكل سهولة.",
+      "ar": "استعد لتحديث ببجي موبايل 4.7 بأفضل إعدادات الحساسية والتحكم المخصصة للاعبي الخليج والشرق الأوسط. احصل على أفضل أداء وثبات للسلاح لرفع تقييمك إلى الفاتح بكل سهولة.",
       "en": "Master the PUBG Mobile 4.7 update with our ultimate guide to sensitivity, zero recoil controls, and MENA server ping optimization. Elevate your gameplay and push to Conqueror tier."
     },
     "intro": {
       "ar": "يا هلا والله بلاعبي ببجي موبايل في المملكة العربية السعودية، الإمارات، وكل بلدان الشرق الأوسط! مع اقتراب موعد إطلاق تحديث ببجي 4.7 الجديد، يحتاج كل بطل يبحث عن لقب 'الفاتح' (Conqueror) إلى تعديل إعداداته بدقة لضمان التفوق في المواجهات القريبة والبعيدة. نعرف تماماً التحديات التي تواجهونها على سيرفر الشرق الأوسط من حيث سرعة الاستجابة والبنغ، ولذلك جهزنا لكم في YallaPlayGuide دليلاً تفصيلياً يغطي كل جديد في هذا التحديث الضخم. من تحسينات الأداء، ومعدل الإطارات 90 و120 FPS، وحتى أفضل إعدادات الجيروسكوب وتثبيت السلاح، سنضعكم في صدارة ساحة المعركة اليوم قبل بكره. لا عذر بعد اليوم للخسارة في المواجهات الفردية، اربطوا الأحزمة وتعالوا نستعرض التفاصيل الكاملة.",
-      "en": "Welcome back, mobile gaming legends from Saudi Arabia, the UAE, and across the MENA region! With the highly anticipated PUBG Mobile 4.7 update rolling out, every aspiring Conqueror needs to fine-tune their controls and sensitivity settings to dominate the battlegrounds. We understand the unique demands of playing on Middle Eastern servers—where every millisecond of ping and frame stability dictates who survives the hot drop. Here at YallaPlayGuide, we have crafted the definitive tactical breakdown for version 4.7. From unlocking stable 90/120 FPS performance to dialing in your gyroscope and recoil control, this guide gives you the competitive edge needed to wipe squads in Pochinki or Livik. Gear up, adjust your layout, and let's claim that chicken dinner!"
+      "en": "Welcome back, mobile gaming legends from Saudi Arabia, the UAE, and across the MENA region! With the PUBG Mobile 4.7 update now live (released November 2026), every aspiring Conqueror needs to fine-tune their controls and sensitivity settings to dominate the battlegrounds. We understand the unique demands of playing on Middle Eastern servers—where every millisecond of ping and frame stability dictates who survives the hot drop. Here at YallaPlayGuide, we have crafted the definitive tactical breakdown for version 4.7. From unlocking stable 90/120 FPS performance to dialing in your gyroscope and recoil control, this guide gives you the competitive edge needed to wipe squads in Pochinki or Livik. Gear up, adjust your layout, and let's claim that chicken dinner!"
     },
     "table_headers": {
       "ar": [
@@ -1992,7 +1992,7 @@
     "copy_preset": "Gyro: 3x 33%, RedDot 50%, M416 Compensator + Tact Stock, 120 FPS Enabled",
     "pro_tip": {
       "ar": "في سيرفر الشرق الأوسط، احرص دائماً على اللعب باتصال Wi-Fi مستقر بتردد 5GHz أو شبكة 5G مع الحفاظ على البنغ تحت 40ms، واستخدم تقنية الـ Peek & Fire مع انحناء الجسم لتصعيب مهمة القناصة ضدك.",
-      "en": "On MENA servers, always lock in a stable 5GHz Wi-Fi or 5G connection keeping your ping under 40ms, and combine Quick Scope with Peek & Fire lean mechanics to drastically reduce your hitbox."
+      "en": "On MENA servers, always lock in a stable 5GHz Wi-Fi or 5G connection aiming for the lowest stable ping your connection allows, and combine Quick Scope with Peek & Fire lean mechanics to drastically reduce your hitbox."
     },
     "sections": [
       {
@@ -2018,8 +2018,8 @@
       {
         "q_ar": "متى موعد نزول تحديث ببجي موبايل 4.7 رسمياً؟",
         "a_ar": "يتم طرح التحديث تدريجياً عبر المتاجر الرسمية خلال الأسبوع الحالي، ويمكنك التحقق من توفره عبر متجر التطبيقات لهاتفك أو من خلال موقع Midasbuy.",
-        "q_en": "When is the official release date for the PUBG Mobile 4.7 update?",
-        "a_en": "The update rolls out gradually across official app stores this week. You can check for availability directly via the App Store, Google Play, or Midasbuy."
+        "q_en": "When was the PUBG Mobile 4.7 update released?",
+        "a_en": "Version 4.7 was released in November 2026 and is available across official app stores. You can check for availability directly via the App Store, Google Play, or Midasbuy."
       },
       {
         "q_ar": "هل تؤثر إعدادات الحساسية على أداء البنغ في سيرفر الشرق الأوسط؟",
@@ -2351,7 +2351,7 @@
     "copy_preset": "Code: 7123-8921-4450-1092-88 (MENA Optimized Pro Gyro 4.7)",
     "pro_tip": {
       "ar": "نصيحة ذهبية: العب دائماً على اتصال واي فاي ثنائي النطاق (5GHz) أو بيانات الجوال 5G مع تفعيل وضع الأداء العالي في هاتفك لضمان استقرار البنج تحت 30ms في سيرفرات الشرق الأوسط، وتجنب الهبوط المفاجئ في الإطارات أثناء الاشتباكات القريبة!",
-      "en": "Pro Tip: Always lock your connection to a 5GHz Wi-Fi band or stable 5G mobile data with game-boost mode enabled to maintain sub-30ms ping on MENA servers and eliminate frame drops during intense close-quarter combat!"
+      "en": "Pro Tip: Always lock your connection to a 5GHz Wi-Fi band or stable 5G mobile data with game-boost mode enabled to keep ping low and stable on MENA servers and reduce frame drops during intense close-quarter combat!"
     },
     "sections": [
       {
@@ -2376,7 +2376,7 @@
     "faqs": [
       {
         "q_ar": "متى تم إصدار تحديث ببجي موبايل 4.7 رسمياً؟",
-        "a_ar": "صدر التحديث رسمياً في ديسمبر 2026، وهو متاح للتحميل عبر متجر جوجل بلاي وآبل أب ستور.",
+        "a_ar": "صدر التحديث رسمياً في نوفمبر 2026، وهو متاح للتحميل عبر متجر جوجل بلاي وآبل أب ستور.",
         "q_en": "When was the PUBG Mobile 4.7 update officially released?",
         "a_en": "The update officially launched in December 2026 and is available for download via Google Play and Apple App Store."
       },
@@ -2670,7 +2670,7 @@
         [
           "MENA Server Ping Setup",
           "Fiber Broadband + 5GHz Wi-Fi",
-          "Maintains connection stability and keeps latency below 30ms"
+          "Helps keep the connection stable with lower latency"
         ],
         [
           "Update Preparation",
@@ -2691,7 +2691,7 @@
         "heading_ar": "التحضير لتحديثات ببجي موبايل القادمة وأداء سيرفرات الخليج",
         "body_ar": "إطلاق التحديثات الدورية للعبة ببجي موبايل يتطلب تحضيراً تقنياً مسبقاً لضمان أفضل أداء خالي من التقطيع واللاعلاج. أول وأهم خطوة هي التأكد من وجود مساحة تخزين كافية خالية على هاتفك الذكي (أندرويد أو آيفون)، لا تقل عن 3 جيجابايت إضافية لملفات الخرائط والموارد عالية الدقة. بالإضافة إلى ذلك، يلعب الاتصال بالإنترنت دوراً حاسماً في سيرفرات الشرق الأوسط؛ حيث يفضل الاعتماد على شبكات الألياف البصرية المنزلية مع ربط الهاتف بنطاق الواي فاي 5GHz للحصول على استقرار كامل وبمعدل بينغ منخفض يتراوح بين 20 إلى 30 ميلي ثانية. هذا الاستقرار يمنحك أفضل استجابة ممكنة في المواجهات الفردية القريبة (Close Range) والاشتباكات السريعة.",
         "heading_en": "Preparing for Upcoming PUBG Mobile Updates and MENA Server Performance",
-        "body_en": "Deploying periodic updates for PUBG Mobile requires technical preparation to ensure lag-free performance. The primary step is verifying sufficient storage space on your smartphone (Android or iOS), keeping at least 3GB free for HD map resources. Furthermore, network stability is crucial for Middle East servers; playing over home fiber-optic broadband connected to a 5GHz Wi-Fi band guarantees a steady ping between 20ms and 30ms. This consistency gives you a competitive edge during intense close-range gunfights and fast-paced squad skirmishes."
+        "body_en": "Deploying periodic updates for PUBG Mobile requires technical preparation to support smoother performance. The primary step is verifying sufficient storage space on your smartphone (Android or iOS), keeping at least 3GB free for HD map resources. Furthermore, network stability is crucial for Middle East servers; playing over home fiber-optic broadband connected to a 5GHz Wi-Fi band usually gives the steadiest ping; actual latency depends on your provider and distance to the server. This consistency gives you a competitive edge during intense close-range gunfights and fast-paced squad skirmishes."
       },
       {
         "heading_ar": "نصائح المحترفين لرفع التقييم (Pushing Rank) في الموسم الحالي",
@@ -2717,7 +2717,7 @@
         "q_ar": "ما هو البينغ المثالي للعب في سيرفرات الشرق الأوسط وكيف أحافظ عليه؟",
         "a_ar": "البينغ المثالي يتراوح بين 20ms إلى 30ms، ويمكن الحفاظ عليه عبر استخدام شبكة ألياف بصرية منزلية سريعة والاتصال بتردد واي فاي 5GHz بعيداً عن التداخلات.",
         "q_en": "What is the ideal ping for Middle East servers and how do I maintain it?",
-        "a_en": "The ideal ping ranges between 20ms and 30ms, which can be maintained by using a high-speed fiber-optic home connection and linking to a 5GHz Wi-Fi band free of interference."
+        "a_en": "Lower ping is better; the best way to keep it stable is using a high-speed fiber-optic home connection and linking to a 5GHz Wi-Fi band free of interference."
       }
     ],
     "zh_summary": "本文为中东手游玩家（沙特、阿联酋等）提供PUBG Mobile安全充值UC（通过Midasbuy官方渠道）及备战4.7版本更新的专业指南。内容包含防封号安全操作、MENA服务器低延迟（20-30ms）优化技巧、排位上分战术建议，并附带实用中英文对照配置表格与三大核心常见问题解答（FAQ），严格符合SEO及实用价值标准。"
@@ -2847,7 +2847,7 @@
     },
     "intro": {
       "ar": "أهلاً بك يا بطل في دليلك الشامل لآخر مستجدات ببجي موبايل! مع اقتراب موعد إطلاق تحديث ببجي 4.7 الجديد، ينتظر اللاعبون في المملكة العربية السعودية، الإمارات العربية المتحدة، وكافة أنحاء منطقة الشرق الأوسط وشمال إفريقيا بفارغ الصبر الإضافات الخرافية والمميزات المبتكرة التي ستغير شكل اللعب تماماً. سواء كنت تبحث عن تحسين معدل الإطارات (FPS)، تقليل البينج على سيرفرات الشرق الأوسط، أو التعرف على الأسلحة الجديدة والخرائط المعدلة، فإن هذا الدليل يقدم لك كل ما تحتاجه لتكون متقدماً على خصومك بخطوات، وتضمن السيطرة الكاملة على ساحة المعركة وتأمين العشاء بالدجاج بكل سهولة واحترافية.",
-      "en": "Welcome back, warriors, to your definitive source for PUBG Mobile updates! As the highly anticipated PUBG Mobile 4.7 update approaches, players across Saudi Arabia, the UAE, and the wider MENA region are eagerly awaiting groundbreaking gameplay additions, map adjustments, and performance boosts. Whether you are looking to optimize your frame rates, lower your ping on local regional servers, or get a complete breakdown of the latest weapons and vehicle changes, this guide gives you the competitive edge needed to dominate every lobby, secure high-kill wins, and reach Conqueror tier with absolute confidence."
+      "en": "Welcome back, warriors, to your definitive source for PUBG Mobile updates! With the PUBG Mobile 4.7 update now live (released November 2026), players across Saudi Arabia, the UAE, and the wider MENA region are exploring the new gameplay additions, map adjustments, and performance boosts. Whether you are looking to optimize your frame rates, lower your ping on local regional servers, or get a complete breakdown of the latest weapons and vehicle changes, this guide gives you the competitive edge needed to dominate every lobby, secure high-kill wins, and reach Conqueror tier with absolute confidence."
     },
     "table_headers": {
       "ar": [
@@ -2893,7 +2893,7 @@
         [
           "Server Selection",
           "Middle East Server",
-          "Maintains ultra-low latency (under 30ms ping) for direct hit-registration advantage."
+          "Helps keep latency low, which supports more responsive hit registration."
         ]
       ]
     },
@@ -2903,7 +2903,7 @@
         "heading_ar": "موعد إطلاق تحديث ببجي 4.7 وأبرز المميزات المنتظرة",
         "body_ar": "يترقب عشاق القتال الملكي موعد نزول تحديث ببجي 4.7 بفارغ الصبر، حيث وعدت الشركة المطورة بإضافة تحسينات جذرية على محرك اللعبة، مما يقلل من حجم الملفات ويحسن استهلاك البطارية على هواتف آيفون وأندرويد الرائدة. تتضمن الإضافات الجديدة نظام طقس ديناميكي مطور، ومركبات عسكرية سريعة جديدة، وتعديلات تكتيكية على عدة خرائط شهيرة لزيادة وتيرة الحماس والاشتباكات السريعة. بالنسبة للاعبين في الخليج العربي والشرق الأوسط، تم تحسين استقرار الاتصال لضمان تجربة خالية تماماً من اللاغ حتى خلال أوقات الذروة الليلية التي تشهد ضغطاً هائلاً على السيرفرات.",
         "heading_en": "PUBG Mobile 4.7 Release Schedule and Core Features",
-        "body_en": "The battle royale community is buzzing for the upcoming PUBG Mobile 4.7 patch release. Developers have promised deep engine optimizations that shrink patch sizes and improve thermal management on flagship iOS and Android devices. Key additions include a reworked dynamic weather system, highly maneuverable tactical combat vehicles, and layout adjustments to classic maps to maximize fast-paced engagements. For gamers across the GCC and broader MENA territories, backend routing has been refined to mitigate packet loss and combat latency spikes during peak evening gaming hours."
+        "body_en": "The battle royale community is settling into the PUBG Mobile 4.7 patch, released in November 2026. Developers have promised deep engine optimizations that shrink patch sizes and improve thermal management on flagship iOS and Android devices. Key additions include a reworked dynamic weather system, highly maneuverable tactical combat vehicles, and layout adjustments to classic maps to maximize fast-paced engagements. For gamers across the GCC and broader MENA territories, backend routing has been refined to mitigate packet loss and combat latency spikes during peak evening gaming hours."
       },
       {
         "heading_ar": "كيف تستعد لتحديثات الأداء الجديدة وتضمن سلاسة اللعب",
@@ -2922,8 +2922,8 @@
       {
         "q_ar": "متى سيتم إطلاق تحديث ببجي 4.7 رسمياً؟",
         "a_ar": "يتم طرح التحديث عادة تدريجياً عبر متجري جوجل بلاي وآبل ستور خلال الأسبوع الجاري، مع فتح الخوادم بالكامل للمشاركين.",
-        "q_en": "When is the official release date for PUBG Mobile 4.7?",
-        "a_en": "The rollout typically hits Google Play and Apple App Store progressively this week, with servers opening up shortly after file verification."
+        "q_en": "When was PUBG Mobile 4.7 released?",
+        "a_en": "Version 4.7 was released in November 2026 on Google Play and the Apple App Store."
       },
       {
         "q_ar": "هل يؤثر التحديث الجديد على معدل البينج (Ping) في دول الخليج؟",
@@ -2947,16 +2947,16 @@
     "date": "2026-12-06",
     "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ld3hmYURHdFhLR1RmTWlab2daeU8xTHc3M2dvOS1VTEx1aEFVNnNzUGJva3hHZHBRNG52ekFlUTJneWFsa2tFdjY3U2JzdjFhc0drTFo0eEhLaV9WWXVuaW9rNEp0dVJfTEVjdXlpdUNfblhaOWFB?oc=5",
     "title": {
-      "ar": "تحديث ببجي 4.7 القادم: موعد الإصدار، أبرز الإضافات، وطرق شحن UC بأمان في الخليج",
+      "ar": "تحديث ببجي 4.7: موعد الإصدار، أبرز الإضافات، وطرق شحن UC بأمان في الخليج",
       "en": "PUBG Mobile Update 4.7 Guide: Release Date, New Features, and Safe UC Top-Up in MENA"
     },
     "excerpt": {
-      "ar": "تعرف على موعد نزول تحديث ببجي 4.7 القادم وأبرز المميزات والإضافات الجديدة. دليل شامل للاعبين في السعودية والإمارات لتحسين الأداء وشحن الشدات بطرق رسمية وآمنة.",
-      "en": "Discover the release date and major features of the upcoming PUBG Mobile Update 4.7. Your ultimate guide for players in Saudi Arabia and the UAE on performance and safe UC top-ups."
+      "ar": "تعرف على موعد نزول تحديث ببجي 4.7 وأبرز المميزات والإضافات الجديدة. دليل شامل للاعبين في السعودية والإمارات لتحسين الأداء وشحن الشدات بطرق رسمية وآمنة.",
+      "en": "Discover the major features of PUBG Mobile Update 4.7, released in November 2026. Your ultimate guide for players in Saudi Arabia and the UAE on performance and safe UC top-ups."
     },
     "intro": {
       "ar": "مع ترقب لاعبي ببجي موبايل في المملكة العربية السعودية، الإمارات العربية المتحدة، وعموم منطقة الشرق الأوسط وشمال إفريقيا للإصدار المرتقب، يشكل تحديث ببجي 4.7 نقطة تحول جديدة في تجربة الباتل رويال. يحمل هذا التحديث في جعبته الكثير من التحسينات الرسومية، الأسلحة المحدثة، وخرائط اللعب التنافسية التي صُممت لتناسب محترفي بطولات الرياضات الإلكترونية وسيرفرات الشرق الأوسط ذات السرعة العالية. في هذا الدليل الشامل من يلا بلاي غاイド، نستعرض معكم تفاصيل موعد النزول، الميزات الجديدة التي ستغير طريقة لعبك، وأفضل الطرق المعتمدة لشحن شدات UC عبر Midasbuy بضمان الأمان التام ودون التعرض لمخاطر الحظر التي تواجه البرامج المزيفة وروابط التجهيل المنتشرة.",
-      "en": "As PUBG Mobile players across Saudi Arabia, the UAE, and the wider MENA region eagerly await the latest patch, PUBG Mobile Update 4.7 brings a revolutionary shift to the battle royale experience. Packed with major graphics enhancements, weapon balancing, and competitive gameplay modes tailored for high-speed Middle East servers, this update promises peak performance. In this comprehensive guide from YallaPlayGuide, we break down the release date, game-changing features, and official safe UC top-up methods via Midasbuy, ensuring you avoid banned third-party tools and secure your account while dominating the leaderboards."
+      "en": "As PUBG Mobile players across Saudi Arabia, the UAE, and the wider MENA region explore the latest patch, PUBG Mobile Update 4.7 brings a revolutionary shift to the battle royale experience. Packed with major graphics enhancements, weapon balancing, and competitive gameplay modes tailored for high-speed Middle East servers, this update promises peak performance. In this comprehensive guide from YallaPlayGuide, we break down the release date, game-changing features, and official safe UC top-up methods via Midasbuy, ensuring you avoid banned third-party tools and secure your account while dominating the leaderboards."
     },
     "table_headers": {
       "ar": [
@@ -2974,7 +2974,7 @@
       "ar": [
         [
           "موعد الإصدار الرسمي",
-          "منتصف شهر ديسمبر 2026 تدريجياً",
+          "صدر في نوفمبر 2026",
           "تجهيز السيرفرات لبطولات الرياضات الإلكترونية"
         ],
         [
@@ -2991,7 +2991,7 @@
       "en": [
         [
           "Official Release Date",
-          "Mid-December 2026 rollout",
+          "Released November 2026",
           "Preparing servers for upcoming esports tournaments"
         ],
         [
@@ -3012,7 +3012,7 @@
         "heading_ar": "موعد نزول تحديث ببجي 4.7 وأبرز الإضافات التقنية",
         "body_ar": "يأتي تحديث ببجي 4.7 ليلبي تطلعات ملايين اللاعبين العرب الباحثين عن تجربة لعب خالية من اللاغ ومستقرة تماماً على سيرفرات الشرق الأوسط. من المتوقع أن يتم إطلاق التحديث تدريجياً على متاجر Google Play وApp Store منتصف الشهر الجاري. تركز شركة Tencent في هذا الإصدار على تحسين استهلاك البطارية في الهواتف الرائدة مثل سلسلة آيفون وجالاكسي، فضلاً عن تقديم خيارات تحكم مرنة تزيد من دقة التصويب وسرعة الاستجابة أثناء الاشتباكات السريعة في مناطق الازدحام مثل بوتشينكي وميلتا. كما تم إدخال تحسينات جذرية على محرك اللعبة لتقليل ارتفاع درجات الحرارة في أجواء الخليج الحارة أثناء جلسات اللعب الطويلة.",
         "heading_en": "PUBG Mobile Update 4.7 Release Date & Technical Additions",
-        "body_en": "PUBG Mobile Update 4.7 arrives to meet the high expectations of millions of Arab gamers seeking a lag-free, stable experience on Middle East servers. The update is scheduled for a phased rollout on Google Play and the App Store this mid-December. Tencent's primary focus in this patch is optimizing battery consumption on flagship smartphones like iPhone and Galaxy series, alongside introducing refined control presets that boost aiming precision and response time during intense hot-drop fights in Pochinki or Melta. Furthermore, core engine tweaks reduce device overheating during long gaming sessions in warmer Gulf climates."
+        "body_en": "PUBG Mobile Update 4.7 arrives to meet the high expectations of millions of Arab gamers seeking a smoother, more stable experience on Middle East servers. Version 4.7 was released in November 2026 and is available via Google Play and the App Store. Tencent's primary focus in this patch is optimizing battery consumption on flagship smartphones like iPhone and Galaxy series, alongside introducing refined control presets that boost aiming precision and response time during intense hot-drop fights in Pochinki or Melta. Furthermore, core engine tweaks reduce device overheating during long gaming sessions in warmer Gulf climates."
       },
       {
         "heading_ar": "كيفية شحن شدات ببجي (UC) بأمان عبر الميداس باي الرسمي",
@@ -3030,9 +3030,9 @@
     "faqs": [
       {
         "q_ar": "متى سيتم إطلاق تحديث ببجي موبايل 4.7 رسمياً؟",
-        "a_ar": "من المخطط أن يصدر التحديث تدريجياً لجميع اللاعبين خلال منتصف شهر ديسمبر 2026 عبر متجري جوجل بلاي وأب ستور.",
+        "a_ar": "صدر التحديث 4.7 في نوفمبر 2026 وهو متاح عبر متجري جوجل بلاي وأب ستور.",
         "q_en": "When will PUBG Mobile Update 4.7 be officially released?",
-        "a_en": "The update is scheduled for a phased rollout to all players during mid-December 2026 via Google Play and the App Store."
+        "a_en": "Version 4.7 was released in November 2026 via Google Play and the App Store."
       },
       {
         "q_ar": "هل برامج شحن الشدات المجانية والنسخ المهكرة آمنة؟",
@@ -3065,7 +3065,7 @@
     },
     "intro": {
       "ar": "مع إطلاق تحديث ببجي موبايل 4.7 المرتقب، يشهد المجتمع الاقتصادي والرياضي للاعبين في المملكة العربية السعودية، دولة الإمارات العربية المتحدة، ومختلف دول منطقة الشرق الأوسط وشمال إفريقيا حماساً غير مسبوق. يترقب الملايين من عشاق الباتل رويال الإضافات الجديدة التي تحسن من تجربة اللعب التنافسي، وخيارات التخصيص، وتحسين الأداء على أجهزة الهواتف الذكية المختلفة. في هذا الدليل الشامل من يلا بلاي غاイド (YallaPlayGuide)، سنستعرض لك تفاصيل التحديث الأبرز، وكيفية الاستفادة القصوى من مواردك داخل اللعبة، والطرق المعتمدة والآمنة تماماً لشحن شدات UC عبر الموقع الرسمي Midasbuy لتجنب أي حظر للحسابات، مع نصائح حصرية لرفع مستوى تصنيفك (Rank) بسرعة في سيرفر الشرق الأوسط.",
-      "en": "With the highly anticipated release of the PUBG Mobile 4.7 update, the gaming community across Saudi Arabia, the United Arab Emirates, and the wider MENA region is buzzing with excitement. Millions of battle royale enthusiasts are eagerly awaiting the latest features designed to enhance competitive gameplay, customization options, and mobile performance. In this comprehensive guide from YallaPlayGuide, we break down the most critical update highlights, how to optimize your in-game resources, and official, secure methods to top up your UC via Midasbuy to protect your account from bans. Plus, discover exclusive pro tips to climb the MENA server rankings faster than ever."
+      "en": "With the PUBG Mobile 4.7 update now live (released November 2026), the gaming community across Saudi Arabia, the United Arab Emirates, and the wider MENA region is buzzing with excitement. Millions of battle royale enthusiasts are eagerly awaiting the latest features designed to enhance competitive gameplay, customization options, and mobile performance. In this comprehensive guide from YallaPlayGuide, we break down the most critical update highlights, how to optimize your in-game resources, and official, secure methods to top up your UC via Midasbuy to protect your account from bans. Plus, discover exclusive pro tips to climb the MENA server rankings faster than ever."
     },
     "table_headers": {
       "ar": [
@@ -3140,8 +3140,8 @@
       {
         "q_ar": "متى موعد صدور تحديث ببجي موبايل 4.7 رسمياً؟",
         "a_ar": "يتم طرح التحديث تدريجياً عبر المتاجر الرسمية جوجل بلاي وآبل ستور خلال الأيام الحالية لضمان استقرار السيرفرات.",
-        "q_en": "When is the official release date for the PUBG Mobile 4.7 update?",
-        "a_en": "The update is rolling out gradually across official app stores (Google Play and App Store) over the coming days to ensure server stability."
+        "q_en": "When was the PUBG Mobile 4.7 update released?",
+        "a_en": "Version 4.7 was released in November 2026 across official app stores (Google Play and App Store)."
       },
       {
         "q_ar": "هل برامج تهكير شدات ببجي حقيقية وآمنة؟",
