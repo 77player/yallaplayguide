@@ -349,7 +349,7 @@ def device_page_html(d, lang="ar"):
         {'إعدادات مخصصة لجهازك · 2026' if is_ar else 'DEVICE-SPECIFIC PRO PRESET · 2026'}
       </div>
       <h1 class="text-2xl sm:text-4xl font-black text-white leading-tight mb-3">
-        {f'أفضل إعدادات حساسية ببجي موبايل لجهاز {dname} ({d["fps"]}) بدون ارتداد 2026' if is_ar else f'Best PUBG Mobile Zero-Recoil Sensitivity for {dname} ({d["fps"]}) — 2026'}
+        {f'أفضل إعدادات حساسية ببجي موبايل لجهاز {dname} ({d["fps"]}) لتحكم أفضل بالارتداد 2026' if is_ar else f'Best PUBG Mobile Recoil-Control Sensitivity for {dname} ({d["fps"]}) — 2026'}
       </h1>
       <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-6">
         {f'تم ضبط هذه القيم خصيصاً لشاشة ومعدل إطارات {dname} ({d["fps"]}) لتقليل ارتداد سلاح M416 والسكوبات المتوسطة على سيرفر الشرق الأوسط.' if is_ar else f'Tuned specifically for {dname} ({d["fps"]}) touch sampling and recoil response on low-latency Middle East servers.'}
@@ -442,7 +442,7 @@ def sensitivity_tool_html(lang="ar"):
     is_ar = lang == "ar"
     return f"""
     <section class="max-w-3xl mx-auto">
-      <h1 class="text-2xl sm:text-4xl font-black text-white mb-2">{'مولد إعدادات حساسية ببجي موبايل 2026' if is_ar else 'PUBG Mobile Zero-Recoil Sensitivity Generator (2026)'}</h1>
+      <h1 class="text-2xl sm:text-4xl font-black text-white mb-2">{'مولد إعدادات حساسية ببجي موبايل 2026' if is_ar else 'PUBG Mobile Recoil-Control Sensitivity Generator (2026)'}</h1>
       <p class="text-sm text-slate-400 mb-6">{'اختر معدل الإطارات وأسلوب اللعب للحصول على قيم ADS والجيروسكوب المخصصة لك.' if is_ar else 'Pick your FPS tier, control style, and weapon to generate tuned ADS & Gyroscope presets.'}</p>
       <div class="rounded-2xl bg-slate-900 border border-slate-800 p-5 space-y-4">
         <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
@@ -497,7 +497,7 @@ def build_rss(items):
     return (
         '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">\n  <channel>\n'
         f"    <title>YallaPlayGuide — MENA Mobile Gaming Guides &amp; Sensitivity Presets</title>\n    <link>{SITE_URL}/</link>\n"
-        f"    <description>PUBG Mobile zero-recoil device sensitivity presets, redeem codes, and Middle East mobile gaming guides.</description>\n    <lastBuildDate>{now_rfc}</lastBuildDate>\n"
+        f"    <description>PUBG Mobile recoil-control device sensitivity presets, redeem codes, and Middle East mobile gaming guides.</description>\n    <lastBuildDate>{now_rfc}</lastBuildDate>\n"
         + "\n".join(item_xml) + "\n  </channel>\n</rss>\n"
     )
 
@@ -505,7 +505,7 @@ def build_rss(items):
 def free_fire_dpi_html(lang="ar"):
     is_ar = lang == "ar"
     title = "مولد أفضل DPI وحساسية فري فاير هيدشوت 2026" if is_ar else "Free Fire Best DPI & One-Tap Headshot Sensitivity Generator (2026)"
-    sub = "اختر نوع هاتفك والرام للحصول فوراً على أفضل DPI وحجم زر الضرب لإطلاق نار هيدشوت تلقائي بدون لاج." if is_ar else "Pick your phone brand and RAM to generate tuned DPI, headshot sensitivity, and fire-button size for 2026 Clash Squad & Ranked."
+    sub = "اختر نوع هاتفك والرام للحصول على إعدادات DPI وحجم زر ضرب مقترحة لتحسين الهيدشوت وتقليل اللاج حسب اتصالك." if is_ar else "Pick your phone brand and RAM to generate tuned DPI, headshot sensitivity, and fire-button size for 2026 Clash Squad & Ranked."
     lbl_brand = "الشركة المصنعة" if is_ar else "Phone Brand"
     lbl_ram = "حجم الرام (RAM)" if is_ar else "Device RAM"
     lbl_style = "أسلوب اللعب" if is_ar else "Playstyle"
@@ -624,7 +624,7 @@ def build():
     (DIST / "tools/codes.html").write_text(render_page("أكواد استرداد ألعاب الجوال 2026", "بوابات الاسترداد الرسمية لببجي وفري فاير", codes_hub_html(codes, "ar"), "ar", "/tools/codes.html", "/tools/codes.html", "/en/tools/codes.html"), encoding="utf-8")
     (DIST / "en/tools/codes.html").write_text(render_page("Mobile Game Redeem Codes 2026", "Official PUBG Mobile & Free Fire redemption portals", codes_hub_html(codes, "en"), "en", "/en/tools/codes.html", "/tools/codes.html", "/en/tools/codes.html"), encoding="utf-8")
     (DIST / "tools/sensitivity.html").write_text(render_page("مولد حساسية ببجي موبايل 2026 بدون ارتداد — Sensitivity Generator", "أفضل كود وحاسبة حساسية ببجي موبايل 2026 بدون ارتداد لجهازك (جيروسكوب + ADS) لسيرفر الشرق الأوسط والسعودية", sensitivity_tool_html("ar"), "ar", "/tools/sensitivity.html", "/tools/sensitivity.html", "/en/tools/sensitivity.html"), encoding="utf-8")
-    (DIST / "en/tools/sensitivity.html").write_text(render_page("PUBG Mobile Sensitivity Generator 2026", "Zero-recoil PUBG Mobile ADS and Gyroscope calculator", sensitivity_tool_html("en"), "en", "/en/tools/sensitivity.html", "/tools/sensitivity.html", "/en/tools/sensitivity.html"), encoding="utf-8")
+    (DIST / "en/tools/sensitivity.html").write_text(render_page("PUBG Mobile Sensitivity Generator 2026", "PUBG Mobile ADS and Gyroscope recoil-control calculator", sensitivity_tool_html("en"), "en", "/en/tools/sensitivity.html", "/tools/sensitivity.html", "/en/tools/sensitivity.html"), encoding="utf-8")
     (DIST / "tools/topup-calc.html").write_text(render_page("حاسبة شحن ألعاب الخليج", "حاسبة شحن شدات ببجي بالريال والدرهم", topup_calc_html("ar"), "ar", "/tools/topup-calc.html", "/tools/topup-calc.html", "/en/tools/topup-calc.html"), encoding="utf-8")
     (DIST / "en/tools/topup-calc.html").write_text(render_page("GCC Game Top-Up Calculator", "Compare PUBG UC and Free Fire packs in SAR & AED", topup_calc_html("en"), "en", "/en/tools/topup-calc.html", "/tools/topup-calc.html", "/en/tools/topup-calc.html"), encoding="utf-8")
     ff_pin_url = f"{SITE_URL}/pins/free-fire-dpi.png"
@@ -635,7 +635,7 @@ def build():
         "Tuned DPI, Red Dot, General & Fire Button Size for Samsung, Xiaomi, POCO & iPhone",
         [
             ("One-Tap Headshot", "DPI 520 – 600", "Safe Android & iOS Gliding Cursor presets"),
-            ("Sensitivity Tuning", "General 196 | Red Dot 184", "Instant drag-headshot lock on Clash Squad"),
+            ("Sensitivity Tuning", "General 196 | Red Dot 184", "Drag-headshot setup for Clash Squad"),
             ("Free Tool", "YallaPlayGuide.com", "Arabic & English — 1-tap copy"),
         ],
     )
@@ -652,17 +652,17 @@ def build():
             DIST / "pins" / f"{dev['slug']}.png",
             f"YallaPlayGuide · {dev['fps']}",
             f"PUBG Sensitivity: {dev['name']}",
-            "Zero-Recoil M416 ADS & Full Gyroscope Preset (2026)",
+            "M416 ADS & Full Gyroscope Recoil-Control Preset (2026)",
             [
-                ("Red Dot / Holo", f"ADS {dev['red_ads']}% | Gyro {dev['red_gyro']}%", "Instant close-range laser tracking"),
-                ("3x Scope Spray", f"ADS {dev['x3_ads']}% | Gyro {dev['x3_gyro']}%", "Mid-range M416 zero-recoil control"),
+                ("Red Dot / Holo", f"ADS {dev['red_ads']}% | Gyro {dev['red_gyro']}%", "Close-range tracking support"),
+                ("3x Scope Spray", f"ADS {dev['x3_ads']}% | Gyro {dev['x3_gyro']}%", "Mid-range M416 recoil control"),
                 ("Middle East Server", dev["fps"], "Copy full code at YallaPlayGuide.com"),
             ],
         )
         urls.extend([f"{SITE_URL}{ar_p}", f"{SITE_URL}{en_p}"])
         (DIST / f"devices/{dev['slug']}.html").write_text(render_page(f"حساسية ببجي {dev['ar']} ({dev['fps']})", f"أفضل إعدادات حساسية ببجي موبايل لجهاز {dev['ar']}", device_page_html(dev, "ar"), "ar", ar_p, ar_p, en_p, og_image=pin_url), encoding="utf-8")
         en_title = f"Best PUBG Mobile Sensitivity for {dev['name']} ({dev['fps']}) — 2026"
-        en_desc = f"Zero-recoil PUBG Mobile ADS & Gyroscope preset tuned for {dev['name']} ({dev['fps']}) on Middle East servers."
+        en_desc = f"PUBG Mobile ADS & Gyroscope recoil-control preset tuned for {dev['name']} ({dev['fps']}) on Middle East servers."
         (DIST / f"en/devices/{dev['slug']}.html").write_text(render_page(en_title, en_desc, device_page_html(dev, "en"), "en", en_p, ar_p, en_p, og_image=pin_url), encoding="utf-8")
         rss_items.append({"title": en_title, "link": f"{SITE_URL}{en_p}", "pubDate": email.utils.format_datetime(now_dt - datetime.timedelta(hours=idx)), "desc": en_desc, "img_url": pin_url, "img_len": img_len})
 
