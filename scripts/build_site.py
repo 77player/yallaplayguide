@@ -472,6 +472,7 @@ def topup_calc_html(lang="ar"):
     return f"""
     <section class="max-w-3xl mx-auto">
       <h1 class="text-2xl sm:text-4xl font-black text-white mb-2">{'حاسبة شحن الألعاب للخليج (SAR / AED)' if is_ar else 'GCC Mobile Game Top-Up Calculator (SAR / AED)'}</h1>
+      <p class="text-slate-400 text-xs sm:text-sm mt-2">{'الأسعار المعروضة تقديرية فقط، محسوبة من أسعار الدولار بأسعار صرف تقريبية، ولا تشمل الضرائب الإقليمية أو رسوم المتجر أو فروق قنوات الشراء؛ السعر النهائي يظهر عند الدفع في المتجر الرسمي.' if is_ar else 'Prices shown are estimates only, converted from USD pack prices at approximate exchange rates. They exclude regional taxes, store fees and channel price differences; the final price is shown at checkout in the official store.'}</p>
       <div class="rounded-2xl bg-slate-900 border border-slate-800 p-5 space-y-4 mt-4">
         <div class="grid grid-cols-2 gap-3">
           <select id="t-game" class="rounded-xl bg-slate-950 border border-slate-700 px-3 py-2.5 text-sm text-white"><option value="pubg">PUBG Mobile (UC)</option><option value="ff">Free Fire</option><option value="roblox">Roblox</option></select>
@@ -808,7 +809,21 @@ def build():
 
     legal = {
         "about.html": ("About YallaPlayGuide", "<h1 class='text-2xl font-black mb-4'>About YallaPlayGuide</h1><p class='text-slate-300'>Independent bilingual (Arabic &amp; English) mobile gaming portal for MENA gamers.</p>"),
-        "privacy.html": ("Privacy Policy", "<h1 class='text-2xl font-black mb-4'>Privacy Policy</h1><p class='text-slate-300'>YallaPlayGuide uses cookies and Google AdSense to serve ads. Users may manage personalized ads via Google Ad Settings.</p>"),
+        "privacy.html": ("Privacy Policy", """<h1 class='text-2xl font-black mb-4'>Privacy Policy</h1>
+<p class='text-slate-400 text-sm mb-4'>Last updated: 30 December 2026</p>
+<div class='text-slate-300 space-y-4 text-sm leading-relaxed'>
+<p>YallaPlayGuide is an independent bilingual gaming-guide site. We do not require an account, and our tools (sensitivity, DPI and top-up calculators) run in your browser; the values you enter are not sent to us. Never enter a game password on this site — official redemption and top-ups happen only through the publisher's or store's own channels.</p>
+<h2 class='text-lg font-bold text-white'>Information processed when you visit</h2>
+<p>Our hosting and content-delivery providers may process your IP address, browser and device type, requested pages, referring pages and request times to deliver pages, prevent abuse and diagnose technical problems. If you email us, we use your address and message only to reply and to investigate corrections. We do not sell personal information.</p>
+<h2 class='text-lg font-bold text-white'>Cookies and advertising</h2>
+<p>Advertising is not currently enabled on this site. If and when advertising is switched on — for example if the site is approved for Google AdSense — Google and other third-party advertising vendors and ad networks may collect information about your visits to this and other websites (such as IP address, cookie and device identifiers, pages viewed and ad interactions) in order to serve, personalize and measure ads, and may place and read cookies, web beacons or similar identifiers on your browser or device as a result of ad serving on this site. See how Google uses information from sites that use its services at policies.google.com/technologies/partner-sites.</p>
+<h2 class='text-lg font-bold text-white'>Your choices</h2>
+<p>You can opt out of personalized advertising via Google Ad Settings (adssettings.google.com) and aboutads.info, and you can block or delete cookies in your browser settings; some features may then work less well. Where consent is required (for example in the EEA/UK), ads and related cookies will only be used with your consent.</p>
+<h2 class='text-lg font-bold text-white'>External links</h2>
+<p>Some links lead to official stores, accessory retailers or top-up providers, and some may be affiliate links. Those providers apply their own privacy policies to accounts, payments and orders; we never receive your store password or full payment-card details.</p>
+<h2 class='text-lg font-bold text-white'>Your rights and contact</h2>
+<p>Depending on your location, you may request access to, correction of, or deletion of personal information we hold. Contact: <strong>contact@yallaplayguide.com</strong>. We may update this policy and will change the date above when we do.</p>
+</div>"""),
         "terms.html": ("Terms of Service", "<h1 class='text-2xl font-black mb-4'>Terms of Service</h1><p class='text-slate-300'>All guides and tools are for informational purposes. We strictly prohibit cheats or hacks.</p>"),
         "disclaimer.html": ("Affiliate Disclosure", "<h1 class='text-2xl font-black mb-4'>Affiliate Disclosure</h1><p class='text-slate-300'>Some links to official accessories or top-up stores may be affiliate links supporting our free tools.</p>"),
         "contact.html": ("Contact Us", "<h1 class='text-2xl font-black mb-4'>Contact Us</h1><p class='text-slate-300'>Contact: <strong>contact@yallaplayguide.com</strong>.</p>"),

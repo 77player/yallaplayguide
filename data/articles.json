@@ -10,7 +10,7 @@
       "en": "PUBG Mobile Erangel Hot-Drop Survival & Late-Zone Rotation Guide for MENA Squads (2026)"
     },
     "excerpt": {
-      "ar": "تريد السيطرة على مدارس وشينكي في سيرفرات الشرق الأوسط؟ إليك أفضل خطط الهبوط الساخن، توزيع الأسلحة، واختيار المركبات لتحقيق فوز مؤكد مع فريقك.",
+      "ar": "تريد السيطرة على مدارس وشينكي في سيرفرات الشرق الأوسط؟ إليك أفضل خطط الهبوط الساخن، توزيع الأسلحة، واختيار المركبات لرفع فرص فوز فريقك.",
       "en": "Want to dominate School and Pochinki in Middle East servers? Master elite hot-drop survival, early-game weapon grabs, and safe rotation tactics for your squad."
     },
     "intro": {
@@ -43,7 +43,7 @@
         ],
         [
           "ميلتا باور (Mylta Power)",
-          "هبوط جماعي في المبنى الرئيسي للحصول على دروع المستوى 3 وأسلحة الـAR",
+          "هبوط جماعي في المبنى الرئيسي لفرصة جيدة للحصول على دروع المستوى 3 وأسلحة الـAR",
           "عالي (آمنة نسبياً للمدى المتوسط)"
         ]
       ],
@@ -60,15 +60,15 @@
         ],
         [
           "Mylta Power",
-          "Full squad drop in main warehouse for guaranteed Level 3 gear",
+          "Full squad drop in main warehouse for a good chance at Level 3 gear",
           "High (Safer mid-game transition)"
         ]
       ]
     },
     "copy_preset": "Drop Speed: 234 km/h | Parachute Deploy: 180m | Squad Split: 2 Fraggers, 1 Support, 1 Sniper",
     "pro_tip": {
-      "ar": "احتفظ دائماً بسيارة Dacia أو Buggy مخفية خلف التلال عند أطراف مناطق الهبوط الساخن؛ فهذا يضمن لك هروباً آمناً عندما يطبق عليك أكثر من سكواد في الزاوية الأولى!",
-      "en": "Always stash a Dacia or Buggy behind distant compound walls right on the edge of hot-drop zones; it guarantees a clean escape when multiple enemy squads converge on your building!"
+      "ar": "احتفظ دائماً بسيارة Dacia أو Buggy مخفية خلف التلال عند أطراف مناطق الهبوط الساخن؛ فهذا يحسّن كثيراً فرص هروبك بأمان عندما يطبق عليك أكثر من سكواد في الزاوية الأولى!",
+      "en": "Always stash a Dacia or Buggy behind distant compound walls right on the edge of hot-drop zones; it greatly improves your chance of a clean escape when multiple enemy squads converge on your building!"
     },
     "sections": [
       {
@@ -192,15 +192,15 @@
       },
       {
         "heading_ar": "استراتيجيات مودات Hot Zone وBrawl Ball للاعبين العرب",
-        "body_ar": "مودات Brawl Ball وHot Zone هي الأكثر شعبية بين اللاعبين في السعودية والإمارات والكويت. الفوز في هذه المودات لا يعتمد فقط على التصويب السريع، بل يعتمد على التحكم في الخريطة وتوزيع الأدوار (Draft Phase). احرص دائماً على اختيار بطل ذو تحكم في المساحات (Zone Control) مثل Emz أو Sprout إذا كانت الخريطة ضيقة، أو اختر دبابات (Tanks) مثل Frank بعد تحديثات الـ Hypercharge الأخيرة لامتصاص الضرر وفتح الطريق أمام زملائك. التنسيق الصوتي مع فريقك وتجنب الاشتباكات الفردية العشوائية سيضاعف نسبة فوزك بنسبة تزيد عن 75% في رانكات الـ Diamond وما فوق.",
+        "body_ar": "مودات Brawl Ball وHot Zone هي الأكثر شعبية بين اللاعبين في السعودية والإمارات والكويت. الفوز في هذه المودات لا يعتمد فقط على التصويب السريع، بل يعتمد على التحكم في الخريطة وتوزيع الأدوار (Draft Phase). احرص دائماً على اختيار بطل ذو تحكم في المساحات (Zone Control) مثل Emz أو Sprout إذا كانت الخريطة ضيقة، أو اختر دبابات (Tanks) مثل Frank بعد تحديثات الـ Hypercharge الأخيرة لامتصاص الضرر وفتح الطريق أمام زملائك. التنسيق الصوتي مع فريقك وتجنب الاشتباكات الفردية العشوائية قد يحسّن نسبة فوزك بشكل ملحوظ في رانكات الـ Diamond وما فوق.",
         "heading_en": "Tactical Mastery for Brawl Ball and Hot Zone Modes",
-        "body_en": "Brawl Ball and Hot Zone remain the absolute favorites among GCC and North African players. Winning consistently in these modes requires smart draft phase picks and map control rather than mindless button mashing. Pick heavy crowd-control brawlers like Emz or Sprout on bottleneck maps, or utilize newly buffed tanks to absorb incoming enemy fire. Clear communication and maintaining positioning discipline will easily push your win rate past 75% in high-ranked lobbies."
+        "body_en": "Brawl Ball and Hot Zone remain the absolute favorites among GCC and North African players. Winning consistently in these modes requires smart draft phase picks and map control rather than mindless button mashing. Pick heavy crowd-control brawlers like Emz or Sprout on bottleneck maps, or utilize newly buffed tanks to absorb incoming enemy fire. Clear communication and maintaining positioning discipline can noticeably improve your win rate in high-ranked lobbies."
       },
       {
         "heading_ar": "الأخطاء الشائعة وكيفية تجنبها للوصول السريع إلى رانك Master",
-        "body_ar": "من أكبر الأخطاء التي يقع فيها اللاعبون العرب في برول ستارز هي التسرع في استهلاك الـ Gadgets في بداية الجيم وعدم الانظباط في توزيع الخطوط الدفاعية والهجومية. تذكر دائماً أن الـ Gadgets الثلاثة محدودة وعليك توقيتها بحكمة لتفادي ضربات الخصوم القوية. بالإضافة إلى ذلك، احرص على اللعب باتصال إنترنت مستقر وثابت (مثل شبكات الألياف البصرية STC أو du) لتفادي أي تقطيع يفسد عليك توقيت الـ Dodging والتصويب بدقة.",
+        "body_ar": "من أكبر الأخطاء التي يقع فيها اللاعبون العرب في برول ستارز هي التسرع في استهلاك الـ Gadgets في بداية الجيم وعدم الانظباط في توزيع الخطوط الدفاعية والهجومية. تذكّر أن الـ Gadgets ليست محدودة بعدد مرات استخدام في الجيم: بعد انتهاء فترة التبريد (عادة 7-30 ثانية حسب الأداة) يمكنك استخدامها مجدداً، فاختر توقيت كل استخدام بحكمة لتفادي ضربات الخصوم القوية. بالإضافة إلى ذلك، احرص على اللعب باتصال إنترنت مستقر وثابت (مثل شبكات الألياف البصرية STC أو du) لتفادي أي تقطيع يفسد عليك توقيت الـ Dodging والتصويب بدقة.",
         "heading_en": "Common Mistakes and Pro Tips for a Fast Master Rank Push",
-        "body_en": "One of the most frequent mistakes players make is wasting limited Gadgets early in the match and failing to maintain proper map spacing. Always conserve your special abilities for critical defensive stops or game-winning pushes. Furthermore, ensure you are connected to a stable, low-latency broadband network to eliminate input delay, allowing for precise dodging and flawless skill-shot execution during clutch moments."
+        "body_en": "One of the most frequent mistakes players make is firing Gadgets at the wrong moment early in the match and failing to maintain proper map spacing. Gadgets are not limited to a fixed number of uses per match: after a cooldown (typically 7-30 seconds depending on the gadget) they can be used again, so time each use for critical defensive stops or game-winning pushes instead of hoarding them. Furthermore, ensure you are connected to a stable, low-latency broadband network to eliminate input delay, allowing for precise dodging and flawless skill-shot execution during clutch moments."
       }
     ],
     "faqs": [
@@ -1254,16 +1254,16 @@
     "date": "2026-12-19",
     "source_url": "https://yallaplayguide.com",
     "title": {
-      "ar": "كيفية إصلاح البينغ العالي في ببجي موبايل وكول آف ديوتي على STC و Zain و du: دليلك للحصول على 20ms",
-      "en": "How to Fix High Ping in PUBG Mobile & CODM on STC, Zain, Etisalat & du (20ms Setup)"
+      "ar": "كيفية إصلاح البينغ العالي في ببجي موبايل وكول آف ديوتي على STC و Zain و du: دليل تحسين استقرار الاتصال",
+      "en": "How to Fix High Ping in PUBG Mobile & CODM on STC, Zain, Etisalat & du (Stability Setup)"
     },
     "excerpt": {
-      "ar": "تخلص من الـ Lag وارتفاع البينغ في ساحات معارك ببجي وكول آف ديوتي موبايل على سيرفرات الشرق الأوسط. تعرف على أفضل إعدادات شبكات STC، زين، واتصالات لتثبيت البينغ تحت 20ms.",
-      "en": "Eliminate lag spikes and high ping in PUBG Mobile and CODM across MENA servers. Optimize your STC, Zain, Etisalat, and du network settings to lock in a stable 20ms ping."
+      "ar": "تخلص من الـ Lag وارتفاع البينغ في ساحات معارك ببجي وكول آف ديوتي موبايل على سيرفرات الشرق الأوسط. تعرف على أفضل إعدادات شبكات STC، زين، واتصالات لتحسين استقرار الاتصال وتقليل قفزات البينغ.",
+      "en": "Eliminate lag spikes and high ping in PUBG Mobile and CODM across MENA servers. Optimize your STC, Zain, Etisalat, and du network settings to improve connection stability and reduce ping spikes."
     },
     "intro": {
-      "ar": "لا شيء أسوأ في ساحات معارك ببجي موبايل وكول آف ديوتي من خسارة مواجهة ثنائية حاسمة (1v1) بسبب ارتفاع مفاجئ في البينغ أو تقطيع المراسلة (Lag Spike) بينما تمتلك أفضل سلاح ومعدات على سيرفرات الشرق الأوسط. بالنسبة للاعبي المملكة العربية السعودية والإمارات والكويت، فإن الاتصال بشبكات مثل STC وZain وEtisalat وdu يلعب دوراً محورياً في تحديد سرعة الاستجابة بالمللي ثانية. لقد قمنا في يالا بلاي جايد باختبار وتحليل أفضل الحيل التقنية، وإعدادات الـ DNS، وخيارات التوجيه لضمان استقرار البينغ لديك بين 15ms و20ms، مما يمنحك الغلبة المطلقة في كل اشتباك قريب أو بعيد دون أي تأخير مزعج.",
-      "en": "Nothing ruins a high-stakes 1v1 gunfight in PUBG Mobile or Call of Duty: Mobile quite like a sudden lag spike or jumping ping right as you peek the corner on Middle East servers. For gamers across Saudi Arabia, the UAE, and the broader GCC, your connection via STC, Zain, Etisalat, or du dictates whether your bullet registers first. Here at Yalla Play Guide, we've tested and benchmarked top network tweaks, DNS configurations, and routing methods to lock your ping between a pristine 15ms and 20ms, giving you the millisecond advantage needed to dominate every clutch situation without frustrating rubber-banding."
+      "ar": "لا شيء أسوأ في ساحات معارك ببجي موبايل وكول آف ديوتي من خسارة مواجهة ثنائية حاسمة (1v1) بسبب ارتفاع مفاجئ في البينغ أو تقطيع المراسلة (Lag Spike) بينما تمتلك أفضل سلاح ومعدات على سيرفرات الشرق الأوسط. بالنسبة للاعبي المملكة العربية السعودية والإمارات والكويت، فإن الاتصال بشبكات مثل STC وZain وEtisalat وdu يلعب دوراً محورياً في تحديد سرعة الاستجابة بالمللي ثانية. قد تساعد هذه الإعدادات وإعدادات الراوتر على تحسين استقرار الاتصال وتقليل قفزات البينغ. لا يمكن لأي إعداد ضمان قيمة بينغ محددة، فهي تعتمد على بعدك عن السيرفر ومسار مزود الخدمة والازدحام المحلي، لكن الاتصال الأكثر استقراراً يساعد في الاشتباكات الحاسمة.",
+      "en": "Nothing ruins a high-stakes 1v1 gunfight in PUBG Mobile or Call of Duty: Mobile quite like a sudden lag spike or jumping ping right as you peek the corner on Middle East servers. For gamers across Saudi Arabia, the UAE, and the broader GCC, your connection via STC, Zain, Etisalat, or du dictates whether your bullet registers first. Here at Yalla Play Guide, these network tweaks and router settings may improve connection stability and reduce ping spikes. No setup can guarantee a specific ping value, which depends on your distance to the server, your ISP's routing and local congestion, but a steadier connection helps in clutch situations."
     },
     "table_headers": {
       "ar": [
@@ -1282,7 +1282,7 @@
         [
           "DNS الأساسي والثانوي",
           "Cloudflare (1.1.1.1 / 1.0.0.1) أو Google (8.8.8.8)",
-          "يقلل زمن الاستجابة (Latency) ويحسن توجيه حزم البيانات نحو سيرفرات الشرق الأوسط."
+          "يسرّع تحليل أسماء النطاقات فقط؛ الـ DNS لا يغيّر بينغ اللعبة بعد الاتصال."
         ],
         [
           "تردد الواي فاي (Wi-Fi Band)",
@@ -1299,7 +1299,7 @@
         [
           "Primary & Secondary DNS",
           "Cloudflare (1.1.1.1 / 1.0.0.1) or Google (8.8.8.8)",
-          "Lowers lookup latency and optimizes routing packets directly to MENA server nodes."
+          "Speeds up domain name lookups only; DNS does not change your in-game ping once connected."
         ],
         [
           "Wi-Fi Frequency Band",
@@ -1321,15 +1321,15 @@
     "sections": [
       {
         "heading_ar": "تحسين إعدادات الراوتر وشبكات الألياف البصرية في السعودية والإمارات",
-        "body_ar": "يعتمد الحصول على بينغ مستقر بقيمة 20ms على تهيئة شبكة الإنترنت المنزلية بشكل صحيح. غالباً ما يعاني اللاعبون من ارتفاع البينغ بسبب الازدحام على نطاق الواي فاي 2.4GHz القابل للتأثر بالجدران والأجهزة الإلكترونية المنزلية الأخرى. الحل الفوري هو فصل أجهزة المنزل وربط هاتفك حصرياً بشبكة 5GHz، أو استخدام موزع إيثرنت مخصص للألعاب. بالإضافة إلى ذلك، تأكد من إيقاف التحديثات التلقائية في خلفية الهاتف وجهاز الراوتر أثناء وقت اللعب لتفادي الاستهلاك المفاجئ للبيانات الذي يتسبب في حدوث الـ Lag اللحظي أثناء تبادل إطلاق النار.",
+        "body_ar": "يعتمد الحصول على اتصال أكثر استقراراً وأقل قفزات على تهيئة شبكة الإنترنت المنزلية بشكل صحيح. غالباً ما يعاني اللاعبون من ارتفاع البينغ بسبب الازدحام على نطاق الواي فاي 2.4GHz القابل للتأثر بالجدران والأجهزة الإلكترونية المنزلية الأخرى. الحل الفوري هو فصل أجهزة المنزل وربط هاتفك حصرياً بشبكة 5GHz، أو استخدام موزع إيثرنت مخصص للألعاب. بالإضافة إلى ذلك، تأكد من إيقاف التحديثات التلقائية في خلفية الهاتف وجهاز الراوتر أثناء وقت اللعب لتفادي الاستهلاك المفاجئ للبيانات الذي يتسبب في حدوث الـ Lag اللحظي أثناء تبادل إطلاق النار.",
         "heading_en": "Optimizing Fiber & Router Settings Across Saudi Arabia and UAE",
-        "body_en": "Achieving a rock-solid 20ms ping starts with proper home network configuration. Many GCC players suffer from latency spikes due to network congestion on the 2.4GHz Wi-Fi band, which easily interferes with walls and household appliances. The immediate fix is switching your connection exclusively to the 5GHz frequency band or utilizing an Ethernet adapter if you game on a tablet. Additionally, disable background cloud backups and auto-updates on your mobile device and router firmware during peak gaming hours to prevent sudden bandwidth starvation right when you enter a gunfight."
+        "body_en": "A steadier, lower-spike connection starts with proper home network configuration. Many GCC players suffer from latency spikes due to network congestion on the 2.4GHz Wi-Fi band, which easily interferes with walls and household appliances. The immediate fix is switching your connection exclusively to the 5GHz frequency band or utilizing an Ethernet adapter if you game on a tablet. Additionally, disable background cloud backups and auto-updates on your mobile device and router firmware during peak gaming hours to prevent sudden bandwidth starvation right when you enter a gunfight."
       },
       {
         "heading_ar": "دور مزودي الخدمة (STC, Zain, du, Etisalat) في تقليل زمن الاستجابة",
-        "body_ar": "تلعب شركات الاتصالات الكبرى في الخليج دوراً رئيسياً في مسار حزم البيانات نحو خوادم الألعاب في دبي والبحرين والرياض. استخدام خوادم DNS العامة مثل Cloudflare (1.1.1.1) يقلل بشكل ملحوظ من وقت الاستجابة مقارنة بـ DNS الافتراضي الخاص بشركات الاتصالات والذي قد يسلك مسارات أطول عبر أوروبا أحياناً. كما يُنصح بشدة بتفعيل ميزة 'تسريع الشبكة المزدوجة' الموجودة داخل إعدادات الألعاب الشهيرة، والتي تدمج اتصال الواي فاي مع بيانات شبكة الجوال 5G لضمان عدم انقطع الاتصال نهائياً حتى في حال حدوث هبوط مؤقت في إشارة الواي فاي المنزلية.",
+        "body_ar": "تلعب شركات الاتصالات الكبرى في الخليج دوراً رئيسياً في مسار حزم البيانات نحو خوادم الألعاب في دبي والبحرين والرياض. استخدام خادم DNS عام مثل Cloudflare (1.1.1.1) قد يسرّع تحليل أسماء النطاقات، لكن الـ DNS يترجم الأسماء إلى عناوين قبل الاتصال فقط؛ هو لا يوجّه حزم بيانات اللعبة ولا يخفض بينغ اللعبة، الذي يحدده مسار مزود الخدمة إلى سيرفر اللعبة. كما يُنصح بشدة بتفعيل ميزة 'تسريع الشبكة المزدوجة' الموجودة داخل إعدادات الألعاب الشهيرة، والتي تدمج اتصال الواي فاي مع بيانات شبكة الجوال 5G لتقليل أثر أي انقطاع مؤقت في الاتصال حتى في حال حدوث هبوط مؤقت في إشارة الواي فاي المنزلية.",
         "heading_en": "Leveraging Local ISP Routes (STC, Zain, du, Etisalat) for Minimal Latency",
-        "body_en": "Major telecom providers in the GCC dictate how data packets travel to regional game servers in Dubai, Bahrain, and Riyadh. Switching to optimized public DNS servers like Cloudflare (1.1.1.1) dramatically cuts down DNS lookup times compared to default ISP servers that sometimes route data through international hubs. Furthermore, enable 'Dual-Channel Network Acceleration' inside your game settings to seamlessly bridge your home Wi-Fi with your 5G mobile data, acting as an instant fail-safe against micro-drops in your wireless connection during critical tournament matches."
+        "body_en": "Major telecom providers in the GCC dictate how data packets travel to regional game servers in Dubai, Bahrain, and Riyadh. Switching to a public DNS resolver like Cloudflare (1.1.1.1) can speed up domain name lookups, but DNS only translates names to addresses before you connect; it does not route your in-game packets or lower in-game ping, which is set by your ISP path to the game server. Furthermore, enable 'Dual-Channel Network Acceleration' inside your game settings to seamlessly bridge your home Wi-Fi with your 5G mobile data, acting as an instant fail-safe against micro-drops in your wireless connection during critical tournament matches."
       },
       {
         "heading_ar": "أخطاء شائعة يرتكبها اللاعبون تؤدي لارتفاع البينغ وفقدان الحزم (Packet Loss)",
@@ -1353,12 +1353,12 @@
       },
       {
         "q_ar": "ما هي أفضل قيمة بينغ مقبولة للمنافسة باحترافية في سيرفرات الشرق الأوسط؟",
-        "a_ar": "تعتبر القيمة بين 15ms إلى 25ms مثالية جداً وتمنحك استجابة فورية للأوامر تضاهي اللاعبين المحترفين في بطولات الشرق الأوسط.",
+        "a_ar": "كلما انخفض البينغ كان أفضل، وكثير من اللاعبين التنافسيين يستهدفون حوالي 15-25ms، لكن القيمة الفعلية تعتمد على المسافة ومسار مزود الخدمة والازدحام؛ والاستقرار (قلة القفزات) مهم بقدر الرقم نفسه.",
         "q_en": "What is the ideal acceptable ping range for competitive play on MENA servers?",
-        "a_en": "A ping between 15ms and 25ms is considered elite, granting you instantaneous registration comparable to professional esports competitors."
+        "a_en": "Lower is better, and many competitive players aim for roughly 15-25ms, but the value you actually get depends on distance, ISP routing and congestion; stability (few spikes) matters as much as the number."
       }
     ],
-    "zh_summary": "本文面向沙特、阿联酋等中东地区的《绝地求生M》与《使命召唤M》玩家，提供了一份硬核的网络优化指南。重点介绍了如何通过配置Cloudflare DNS、切换5GHz Wi-Fi、启用QoS以及锁定中东服务器，将游戏Ping值稳定在15ms-20ms之间。内含实用的中英文对照表格、性能配置参数及高阶排障技巧。"
+    "zh_summary": "本文面向沙特、阿联酋等中东地区的《绝地求生M》与《使命召唤M》玩家，提供了一份硬核的网络优化指南。重点介绍了如何通过配置Cloudflare DNS、切换5GHz Wi-Fi、启用QoS以及锁定中东服务器，改善连接稳定性、减少Ping跳动（不保证具体延迟）。内含实用的中英文对照表格、性能配置参数及高阶排障技巧。"
   },
   {
     "id": "whiteout-survival-f2p-furnace-upgrade-priority-2026",
@@ -1937,11 +1937,11 @@
       "en": "PUBG Mobile 4.7 Update Guide: Best Sensitivity & Control Settings for MENA Players"
     },
     "excerpt": {
-      "ar": "استعد لتحديث ببجي موبايل 4.7 الجديد! اكتشف أفضل إعدادات الحساسية والتحكم لتقليل الارتداد وسحق الخصوم في سيرفرات الشرق الأوسط مع بينج أقل من 20 مللي ثانية.",
+      "ar": "استعد لتحديث ببجي موبايل 4.7 الجديد! اكتشف أفضل إعدادات الحساسية والتحكم لتقليل الارتداد وسحق الخصوم في سيرفرات الشرق الأوسط مع اتصال مستقر قدر الإمكان.",
       "en": "Gear up for the PUBG Mobile 4.7 update! Master the ultimate sensitivity and control presets to reduce recoil, dominate MENA servers, and keep ping as low as your connection allows."
     },
     "intro": {
-      "ar": "يا هلا والله بكل عشاق ببجي موبايل في المملكة العربية السعودية، الإمارات، وكل بلدان الشرق الأوسط! مع اقتراب موعد إطلاق تحديث ببجي 4.7 (نوفمبر 2026) المرتقب، تتغير موازين القوة وتختلف آليات ارتداد الأسلحة وسرعة الاستجابة، مما يجعل الاعتماد على الإعدادات القديمة خطأً فادحاً يكلفك خسارة النقاط والنزول من فئة الكاونكر. بصفتنا لاعبين محترفين في ساحات المعارك، نعلم جيداً أن الفرق بين الفوز الساحق والخسارة المبكرة في بوتكامد أو بوكينك يعتمد كلياً على دقة الجيروسكوب، سرعة فتح النطاق (ADS)، والتوافق التام مع سيرفرات الشرق الأوسط السريعة. في هذا الدليل الشامل والمحدث خصيصاً لمجتمع الألعاب في الخليج والمنطقة العربية، سنكشف لك عن تفاصيل التحديث الجديد، وكيف تضبط إعدادات هاتفك بدقة لإحكام السيطرة على كل طلقة، وضمان الوصول إلى لقب الكاونكر بكل سهولة ويسر.",
+      "ar": "يا هلا والله بكل عشاق ببجي موبايل في المملكة العربية السعودية، الإمارات، وكل بلدان الشرق الأوسط! بعد إطلاق تحديث ببجي 4.7 في نوفمبر 2026 وأصبح متاحاً الآن، تتغير موازين القوة وتختلف آليات ارتداد الأسلحة وسرعة الاستجابة، مما يجعل الاعتماد على الإعدادات القديمة خطأً فادحاً يكلفك خسارة النقاط والنزول من فئة الكاونكر. بصفتنا لاعبين محترفين في ساحات المعارك، نعلم جيداً أن الفرق بين الفوز الساحق والخسارة المبكرة في بوتكامد أو بوكينك يعتمد كلياً على دقة الجيروسكوب، سرعة فتح النطاق (ADS)، والتوافق التام مع سيرفرات الشرق الأوسط السريعة. في هذا الدليل الشامل والمحدث خصيصاً لمجتمع الألعاب في الخليج والمنطقة العربية، سنكشف لك عن تفاصيل التحديث الجديد، وكيف تضبط إعدادات هاتفك بدقة لإحكام السيطرة على كل طلقة، وضمان الوصول إلى لقب الكاونكر بكل سهولة ويسر.",
       "en": "Welcome back, mobile gaming legends across Saudi Arabia, the UAE, and the wider MENA region! With the PUBG Mobile 4.7 update now live (released November 2026), weapon recoil mechanics, touch response rates, and tactical metas are shifting dramatically. Relying on outdated configurations in high-tier lobbies is a fast ticket to losing points and dropping out of Conqueror contention. As seasoned veterans of the battlegrounds, we know that surviving hot-drops in Pochinki or Bootcamp comes down to hyper-tuned gyroscope sensitivity, lightning-fast ADS speeds, and seamless alignment with local Middle East servers. In this comprehensive guide tailored specifically for Gulf and regional players, we break down what to expect in update 4.7, exact sensitivity parameters to lock down your spray, and advanced tactics to dominate every engagement."
     },
     "table_headers": {
@@ -1971,7 +1971,7 @@
         [
           "معدل الإطارات (FPS)",
           "90 FPS / 120 FPS",
-          "تثبيت معدل الإطارات يقلل زمن الاستجابة إلى أقل من 15 مللي ثانية في الاشتباكات القريبة."
+          "تثبيت معدل الإطارات يساعد على تقليل زمن الاستجابة وتحسين السلاسة في الاشتباكات القريبة."
         ]
       ],
       "en": [
@@ -1994,7 +1994,7 @@
     },
     "copy_preset": "M416_GYRO_4.7_MENA: NO_SCOPE=135 | 3X=30 | RED_DOT=52 | ADS_GYRO=ON | 90FPS_LOCKED",
     "pro_tip": {
-      "ar": "سر الكاونكر في سيرفرات الشرق الأوسط: اربط حسابك دائماً بشبكة الألياف البصرية (Fiber Optic) مع تفعيل ميزة 'التوجيه المباشر' لتثبيت البينج تحت 18ms، وقم بخفض حساسية الجيروسكوب بنسبة 5% بعد كل تحديث رئيسي لتعويض التغييرات البرمجية في محرك اللعبة!",
+      "ar": "سر الكاونكر في سيرفرات الشرق الأوسط: اربط حسابك دائماً بشبكة الألياف البصرية (Fiber Optic) مع تفعيل ميزة 'التوجيه المباشر' للحفاظ على بينج منخفض ومستقر قدر الإمكان، وقم بخفض حساسية الجيروسكوب بنسبة 5% بعد كل تحديث رئيسي لتعويض التغييرات البرمجية في محرك اللعبة!",
       "en": "MENA Server Conqueror Secret: Always connect via regional fiber-optic networks to keep your ping as low and stable as possible, and lower your gyroscope sensitivity by 5% immediately after major version updates to compensate for engine-level recoil tweaks."
     },
     "sections": [
