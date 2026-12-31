@@ -1,5 +1,118 @@
 [
   {
+    "id": "pubg-mobile-sniper-vs-dmr-meta-2026-12-31",
+    "category": "shooter",
+    "game": "PUBG Mobile",
+    "date": "2026-12-31",
+    "source_url": "https://yallaplayguide.com",
+    "title": {
+      "ar": "دليل القنص في ببجي موبايل 2026: AWM ضد Mini14 وأفضل إعدادات المنظار لخريطة ليفيك وميرامار",
+      "en": "PUBG Mobile Sniper vs DMR Meta 2026: AWM, Mini14 & MK12 Scope Settings for Livik & Miramar"
+    },
+    "excerpt": {
+      "ar": "احترف الاشتباكات بعيدة المدى على سيرفرات الشرق الأوسط مع أفضل إعدادات الحساسية والمنظار لأسلحة الـ Sniper والـ DMR في خريطة ليفيك وميرامار لتسجيل الهيدشات المضمونة.",
+      "en": "Master long-range engagements on Middle East servers with optimized sensitivity and scope settings for Snipers and DMRs in Livik and Miramar to secure guaranteed headshots."
+    },
+    "intro": {
+      "ar": "يا هلا والله بلاعبة ولاعبي ببجي موبايل في السعودية والإمارات وكل الوطن العربي! إذا كنت تعاني من ضياع الطلقات (Bullet Drop) في خريطة ميرامار الواسعة أو الاشتباكات السريعة في ليفيك، فأنت في المكان الصحيح. مع تحديثات 2026 وتطور الميتا على سيرفرات الشرق الأوسط، أصبح الفرق بين استخدام قناصة بولت آكشن مثل AWM وبندقية تعشيق سريعة (DMR) مثل Mini14 أو MK12 هو الفارق بين الفوز بـ Chicken Dinner أو العودة للوبي بخيبة أمل. في هذا الدليل الشامل، سنكشف لك عن أفضل إعدادات الحساسية للمنظار (3x, 4x, 6x, 8x)، وأفضل الإضافات لثبات السلاح، وطرق قراءة حركة الأعداء على المسافات الطويلة لضمان السيطرة المطلقة في رتبة كونكرر.",
+      "en": "Welcome back, PUBG Mobile warriors across Saudi Arabia, the UAE, and the wider MENA region! If you are struggling with bullet drop on wide-open Miramar expanses or fast-paced sniper duels in Livik, you are in the right place. With the 2026 meta evolution on Middle East servers, knowing the precise mechanical difference between bolt-action snipers like the AWM and high-fire-rate DMRs like the Mini14 or MK12 separates a Conqueror tier player from an early lobby ticket. In this comprehensive guide, we break down the ultimate scope sensitivity settings (3x, 4x, 6x, 8x), recoil attachment loadouts, and long-range tracking tactics to help you dominate sniper duels on high-ping-free GCC routes."
+    },
+    "table_headers": {
+      "ar": [
+        "نوع السلاح",
+        "المنظار الموصى به",
+        "أفضل إعداد حساسية (Gyro / Non-Gyro)"
+      ],
+      "en": [
+        "Weapon Type",
+        "Recommended Scope",
+        "Best Sensitivity Setup (Gyro / Non-Gyro)"
+      ]
+    },
+    "table_rows": {
+      "ar": [
+        [
+          "AWM / M24 (Bolt-Action)",
+          "منظار 8x أو 6x مضبوط",
+          "حساسية 8x: 12% | الجيروسكوب: 14%"
+        ],
+        [
+          "Mini14 / QBU (DMR)",
+          "منظار 4x أو 3x سريع",
+          "حساسية 4x: 22% | الجيروسكوب: 25%"
+        ],
+        [
+          "MK12 / SKS (DMR الثقيلة)",
+          "منظار 6x (مثبت على 3x)",
+          "حساسية 6x: 15% | الجيروسكوب: 18%"
+        ]
+      ],
+      "en": [
+        [
+          "AWM / M24 (Bolt-Action)",
+          "Adjusted 8x or 6x Scope",
+          "8x Sensitivity: 12% | Gyro: 14%"
+        ],
+        [
+          "Mini14 / QBU (DMR)",
+          "Fast 4x or 3x Scope",
+          "4x Sensitivity: 22% | Gyro: 25%"
+        ],
+        [
+          "MK12 / SKS (Heavy DMR)",
+          "6x Scope (Down-scaled to 3x)",
+          "6x Sensitivity: 15% | Gyro: 18%"
+        ]
+      ]
+    },
+    "copy_preset": "Scope 3x: 32% | Scope 4x: 24% | Scope 6x: 16% | Scope 8x: 12% | Gyroscope Enabled (Camera 300%)",
+    "pro_tip": {
+      "ar": "احتراف الـ Peek والـ Jiggle مع القناصات: استخدم زر الحركة اليسرى بزاوية 45 درجة مع ضغطة سريعة على زر إطلاق النار بدون فتح المنظار تماماً (Blind Fire) عندما يفاجئك عدو مسافة قريبة، ثم حول سريعاً على AWM للهيدشات الفوري!",
+      "en": "Mastering Sniper Peek & Jiggle: Use your left movement joystick at a 45-degree angle paired with a quick un-scoped blind-fire tap when an enemy surprises you at close quarters, then instantly switch to hard scope for the follow-up headshot!"
+    },
+    "sections": [
+      {
+        "heading_ar": "الفرق بين البولت آكشن (AWM/M24) والـ DMR (Mini14/MK12) في ميتا 2026",
+        "body_ar": "عندما تدخل معركة حاسمة في الدوائر الأخيرة على خريطة ميرامار، يكون اختيار السلاح المناسب هو الفاصل بين الحياة والموت. قناصات البولت آكشن مثل AWM تضمن إسقاط الخصم من ضربة رأس واحدة بغض النظر عن خوذة الفئة الثالثة (باستثناء تحديثات الدرع الخاصة)، مما يجعلها الخيار الأول للاعبين المحترفين الذين يمتلكون دقة تصويب عالية. في المقابل، توفر بنادق الـ DMR مثل Mini14 و MK12 معدل إطلاق نار أسرع بكثير، مما يتيح لك تتبع الأعداء المتحركين في السيارات أو المرتفعات وإمطارهم بالطلقات المتتالية دون الحاجة لإعادة التلقيد بعد كل رصاصة. إذا كنت تلعب في سواتل جماعية (Squads)، يُفضل دائماً وجود لاعب بـ AWM لإسقاط الأهداف الثابتة ولاعب آخر بـ Mini14 لتشتيت الفريق المقابل وتقليل دروعهم بسرعة.",
+        "heading_en": "Bolt-Action (AWM/M24) vs. DMR (Mini14/MK12) in the 2026 Meta",
+        "body_en": "When entering intense late-game circles on Miramar, selecting the correct long-range weapon dictates your team's survival rate. Bolt-action sniper rifles like the AWM guarantee an instant knockdown on a Level 3 helmet, making them the ultimate pick for players with pinpoint accuracy. Conversely, DMRs such as the Mini14 and MK12 offer a significantly faster fire rate, allowing you to track moving targets in vehicles or ridge lines and suppress enemy squads without un-scoping between shots. In high-tier MENA squad compositions, running one AWM sniper for high-value picks alongside one Mini14 user for relentless suppression creates an unstoppable long-range duo."
+      },
+      {
+        "heading_ar": "أفضل إعدادات الحساسية والمنظار لتجنب ضياع الطلقات على سيرفرات الشرق الأوسط",
+        "body_ar": "نعلم جميعاً أن استقرار البث وسرعة الاستجابة على سيرفرات الشرق الأوسط تتطلب إعدادات حساسية دقيقة تتناسب مع الهواتف الذكية الشائعة مثل سلسلة آيفون برو أو أجهزة أندرويد القوية. للحصول على أفضل أداء عند استخدام منظار 6x و 8x، يجب عليك تقليل سرعة حركة الكاميرا بنسبة 5% إلى 10% لمنع اهتزاز اليد أثناء التركيز على الأهداف البعيدة. إذا كنت تستخدم الجيروسكوب (Gyroscope)، فاحرص على ضبط حساسيات المنظارات الكبيرة بحيث تستجيب بسلاسة عند ميل الهاتف تدريجياً دون قفزات مفاجئة. جرب الأكواد المذكورة في الجدول أعلاه وقم بتعديلها تدريجياً في غرفة التدريب (Cheer Park) لمدة 10 دقائق قبل خوض مباريات رانك حقيقية في رتبة كراون أو كونكرر.",
+        "heading_en": "Optimized Sensitivity & Scope Settings to Eliminate Bullet Drop on GCC Servers",
+        "body_en": "Achieving stable frame rates and responsive aiming on Middle East servers requires dialed-in sensitivity settings tailored to popular high-refresh-rate mobile devices. For precision 6x and 8x scope tracking, lowering your free-camera sensitivity by 5% to 10% prevents hand jitters when locking onto distant targets across sand dunes. If you play with Gyroscope enabled, ensure your ADS gyro values scale smoothly so that subtle wrist tilts translate to pinpoint headshot tracking without screen shaking. Test the recommended values in Cheer Park for at least 10 minutes before jumping into Crown or Conqueror tier matchmaking."
+      },
+      {
+        "heading_ar": "أخطاء شائعة يقع فيها لاعبو العرب وكيف تتجنبها في المرتفعات",
+        "body_ar": "من أكبر الأخطاء التي يقع فيها لاعبو ببجي موبايل في السعودية والإمارات هي البقاء مكشوفين لفترة طويلة بعد إطلاق كل رصاصة بقناصة AWM، مما يتر aع عرضة للقنص المعاكس. القاعدة الذهبية هي: أطلق النار، اختفِ خلف الصخرة فوراً (Peek & Cover)، وغير مكانك (Reposition) قبل إخراج رأسك مرة أخرى. خطأ شائع آخر هو استخدام منظار 8x على مسافات متوسطة في خريطة ليفيك، حيث يكون العدو قريباً جداً لدرجة أن سرعة حركة العدو تخرج عن إطار المنظار. استخدم منظار 3x أو 4x في ليفيك، واحتفظ بمنظار 6x و 8x لمسافات ميرامار وإرنغل الواسعة، وستلاحظ ارتفاعاً ملحوظاً في نسبة قتلك وعدم خسارة نقاط الرانك الخاصة بك.",
+        "heading_en": "Common Mistakes MENA Players Make and How to Avoid Them on Ridge Fights",
+        "body_en": "One of the most common mistakes made by Gulf mobile gamers is exposing themselves for too long after firing a bolt-action shot, making them easy targets for counter-snipers. The golden rule of sniping is: shoot, duck back behind cover instantly, and reposition before peaking again. Another frequent error is forcing an 8x scope in close-to-medium engagements on Livik, where target tracking becomes impossible due to extreme zoom magnification. Stick to 3x and 4x scopes on compact maps like Livik, reserve 6x and 8x setups for Miramar and Erangel open fields, and watch your K/D ratio and tier ranking soar."
+      }
+    ],
+    "faqs": [
+      {
+        "q_ar": "ما هو أفضل سلاح DMR لقتل الأعداء المتحركون بالسيارات في ببجي موبايل؟",
+        "a_ar": "تعتبر Mini14 هي الأفضل بلا منازع بفضل سرعة انتقال رصاصاتها العالية (Bullet Velocity) مما يقلل الحاجة لتوقع حركة العدو (Pre-aiming) بشكل مبالغ فيه.",
+        "q_en": "What is the best DMR for hitting moving cars in PUBG Mobile?",
+        "a_en": "The Mini14 is widely considered the best choice due to its exceptionally high bullet velocity, requiring minimal target leading compared to other DMRs."
+      },
+      {
+        "q_ar": "هل يجب استخدام الجيروسكوب عند اللعب بالقناصات في خريطة ميرامار؟",
+        "a_ar": "نعم بشدة! الجيروسكوب يتيح لك تعديل مكان الهيدشات بأجزاء من الثانية عبر تحريك الهاتف طفيفاً دون الحاجة لسحب الإصبع على الشاشة.",
+        "q_en": "Should I use a gyroscope when sniping on Miramar?",
+        "a_en": "Absolutely! Gyroscope allows micro-adjustments for headshots within fractions of a second simply by tilting your phone without dragging your thumb across the screen."
+      },
+      {
+        "q_ar": "كيف أتخلص من مشكلة الـ Recoil العالي عند استخدام بندقية SKS أو MK12؟",
+        "a_ar": "يجب تركيب Compensator و Lightweight Grip أو Cheek Pad لتقليل اهتزاز الفوهة وثبات السلاح أثناء الضغط السريع على زر إطلاق النار.",
+        "q_en": "How do I control heavy recoil when using the SKS or MK12?",
+        "a_en": "Equip a Compensator, Lightweight Grip, and Cheek Pad to drastically reduce muzzle kick and stabilize rapid tap-firing."
+      }
+    ],
+    "zh_summary": "本文为中东地区（沙特、阿联酋）《绝地求生M》玩家量身打造2026年最新狙击枪与连狙（DMR）对决指南。详细对比了AWM与Mini14/MK12的实战优劣势，提供了精确的灵敏度、3x/4x/6x/8x瞄准镜设置及高分段战术建议，内含专业表格与常见错误规避FAQ，具备极高搜索转化与实用价值。"
+  },
+  {
     "id": "pubg-mobile-erangel-hot-drop-survival-guide-2026",
     "category": "shooter",
     "game": "PUBG Mobile",
