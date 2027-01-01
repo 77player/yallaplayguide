@@ -1,26 +1,26 @@
 [
   {
     "game": "PUBG Mobile",
-    "code": "Please visit the official PUBG Mobile redemption center for active codes.",
-    "reward_ar": "تحقق من مركز الاسترداد الرسمي للحصول على المكافآت المتاحة",
-    "reward_en": "Check the official redemption center for available rewards",
+    "code": "Check official PUBG Mobile redemption center for January 2027 codes",
+    "reward_ar": "تحقق من مركز الاسترداد الرسمي للحصول على مكافآت يناير 2027",
+    "reward_en": "Check official redemption center for January 2027 rewards",
     "redeem_url": "https://www.pubgmobile.com/redeem",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   },
   {
     "game": "Free Fire",
-    "code": "Please visit the official Free Fire Rewards Redemption site for active codes.",
-    "reward_ar": "تحقق من موقع استرداد المكافآت الرسمي للحصول على المكافآت المتاحة",
-    "reward_en": "Check the official rewards redemption site for available rewards",
+    "code": "Check official Free Fire rewards portal for January 2027 codes",
+    "reward_ar": "تحقق من بوابة المكافآت الرسمية لفري فاير للحصول على رموز يناير 2027",
+    "reward_en": "Check official rewards portal for January 2027 codes",
     "redeem_url": "https://reward.ff.garena.com/",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   },
   {
     "game": "Whiteout Survival",
-    "code": "Please visit the official Whiteout Survival gift code portal for active codes.",
-    "reward_ar": "تحقق من بوابة رمز الهدايا الرسمية للحصول على المكافآت المتاحة",
-    "reward_en": "Check the official gift code portal for available rewards",
+    "code": "Check official Whiteout Survival gift code portal for updates",
+    "reward_ar": "تحقق من بوابة رموز الهدايا الرسمية للعبة وايت أوت سرفايفل",
+    "reward_en": "Check official gift code portal for updates",
     "redeem_url": "https://wos-giftcode.centurygame.com/",
-    "updated": "2026-12-31"
+    "updated": "2027-01-01"
   }
 ]

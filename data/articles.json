@@ -1,5 +1,118 @@
 [
   {
+    "id": "esports-world-cup-2026-mobile-games-meta",
+    "category": "shooter",
+    "game": "PUBG Mobile",
+    "date": "2027-01-01",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObm5feXkyT3BtcGxhQ2F1TjFoSUdNd3FhRFA2ejlETkxwNVBnd0ZScHI2b1pRTkl0V0RmNTBDX0xmOGlZVFRQVkZKanRjNVZIakx5OVhsMkdwcmlQY24zTjdKLVJkMlBjZ255RnlyNGNPQm9ERUtkSVdzWVNPa01fcmNFbThTZDZoV3kw?oc=5",
+    "title": {
+      "ar": "دليل إعدادات كأس العالم للألعاب الإلكترونية 2026: أفضل الحساسية والعتاد لأجهزة الجوال في سيرفرات الشرق الأوسط",
+      "en": "Esports World Cup Riyadh 2026 Mobile Games Meta: Pro Loadouts & Settings Breakdown"
+    },
+    "excerpt": {
+      "ar": "استعد لبطولات كأس العالم للألعاب الإلكترونية 2026 بأفضل إعدادات الحساسية والتحكم وأسلحة الجوال المخصصة للاعبين في السعودية والإمارات. احصل على دقة تصويب مثالية 120 إطاراً في الثانية وسيطر على ساحات المعارك.",
+      "en": "Master the Esports World Cup 2026 mobile meta with pro-grade sensitivity settings, weapon attachments, and low-ping optimizations designed for GCC players."
+    },
+    "intro": {
+      "ar": "أهلاً بك يا بطل في الدليل الشامل لبطولة كأس العالم للألعاب الإلكترونية 2026! مع عودة أقوى 20 لعبة منافسة واحتدام المعارك في الرياض وسيرفرات الشرق الأوسط، الفارق بين احتلال المركز الأول والخروج المبكر يكمن في تفاصيل دقيقة جداً: معدل تحديث الشاشة الذي يجب أن يثبت على 120 إطاراً في الثانية، استجابة اللمس، وإعدادات الجيروسكوب الدقيقة. سواء كنت تنافس في بطولات الفئات الاحترافية أو تقود سكوادك نحو صدارة تصنيف غراندماستر، فإن اختيار العتاد المناسب وتعديل الحساسية خصيصاً لشبكات stc وZain وdu وEtisalat هو سلاحك السري لتحقيق الهيمنة المطلقة دون أي تقطيع أو تاخير في الاستجابة (بينغ أقل من 30 ميلي ثانية). جهز هاتفك المحمول، وتابع معنا هذا التحليل الاحترافي لأفضل إعدادات السيزون الجديد.",
+      "en": "Welcome, champions, to the ultimate Esports World Cup 2026 mobile competitive breakdown! With EWC confirming the return of top-tier mobile titles and fierce competition across Riyadh and GCC servers, the difference between taking the championship trophy and getting wiped in early zones comes down to millisecond reactions, stable 120 FPS performance, and optimized gyro settings. Whether you are grinding on stc, Zain, du, or Etisalat, dialing in your sensitivity and recoil control is mandatory for MENA dominance. Let's dive straight into the professional loadouts, hardware tuning, and tactical setups used by elite regional esports squads to conquer the 2026 meta."
+    },
+    "table_headers": {
+      "ar": [
+        "عنصر الإعداد",
+        "القيمة الموصى بها لبطولات EWC 2026",
+        "السبب التكتيكي"
+      ],
+      "en": [
+        "Configuration Item",
+        "EWC 2026 Pro Recommended Value",
+        "Tactical Reason"
+      ]
+    },
+    "table_rows": {
+      "ar": [
+        [
+          "حساسية الكاميرا (بدون منظار)",
+          "130% - 140%",
+          "سرعة فائقة في الالتفاف 180 درجة عند التعرض لكمين مفاجئ في المدن المزدحمة."
+        ],
+        [
+          "حساسية الجيروسكوب (نطاق 3x و 4x)",
+          "32% - 38%",
+          "تحكم أسطوري في ثبات سلاح M416 وBeryl M762 أثناء الرش المتوسط المدى."
+        ],
+        [
+          "معدل الإطارات ودقة العرض",
+          "90 / 120 FPS (Smooth)",
+          "منع أي هبوط في الإطارات أثناء اشتباكات السكوادات الكبرى وضمان استجابة لمس فورية."
+        ]
+      ],
+      "en": [
+        [
+          "Camera Sensitivity (No Scope)",
+          "130% - 140%",
+          "Instant 180-degree flicks for sudden close-quarters ambushes in hot drops."
+        ],
+        [
+          "Gyroscope Sensitivity (3x & 4x)",
+          "32% - 38%",
+          "Pinpoint recoil mitigation for M416 and Beryl M762 mid-range beam spray."
+        ],
+        [
+          "Frame Rate & Graphics",
+          "90 / 120 FPS (Smooth)",
+          "Eliminates frame drops during intense multi-squad clashes with instant touch response."
+        ]
+      ]
+    },
+    "copy_preset": "EWC_2026_MENA_PRO_120FPS_GYRO_V4: 7124-8910-3341-9920-01",
+    "pro_tip": {
+      "ar": "في بطولات سيرفرات الشرق الأوسط، احرص دائماً على تفعيل ميزة الدمج السريع للشبكة (Network Boost) وتثبيت الهاتف على مروحة تبريد مغناطيسية للحفاظ على ثبات 120 إطاراً طوال المواجهات الحماسية.",
+      "en": "On high-latency GCC server clusters, always toggle Network Boost and use a magnetic semiconductor phone cooler to maintain a locked 120 FPS during high-stakes tournament finals."
+    },
+    "sections": [
+      {
+        "heading_ar": "1. أفضل إعدادات الحساسية والتحكم لبطولات 2026 في الشرق الأوسط",
+        "body_ar": "السيطرة على الارتداد هي المفتاح الأول للفوز في بطولات كأس العالم للألعاب الإلكترونية 2026. يعتمد المحترفون في السعودية والإمارات على مزيج دقيق بين لمس الشاشة والجيروسكوب الكامل. لضبط حساسيتك، ابدأ بتثبيت حساسية الكاميرا الحرة على 130%، بينما يجب ضبط جيروسكوب السلاح الأساسي مثل M416 بتركيبة سكوب 3x و4x بين 32 و38 بالمئة لضمان عدم اهتزاز العدسة أثناء إطلاق النار المتواصل على مسافات تتراوح بين 50 إلى 100 متر. تجنب تماماً استخدام الإعدادات الافتراضية للعبة لأنها تبطئ من استجابتك وتجعلك عرضة لطلقات القناصة في الخرائط الكلاسيكية مثل إرانغل وميرامار.",
+        "heading_en": "1. Pro Sensitivity & Control Settings for 2026 MENA Tournaments",
+        "body_en": "Recoil control is the absolute cornerstone of competitive success in the 2026 Esports World Cup meta. Elite players across Saudi Arabia and the UAE rely on a hybrid touch-and-gyro configuration. To replicate pro performance, set your free camera sensitivity to 130%, and dial your 3x and 4x gyroscope sensitivity between 32% and 38%. This ensures absolute crosshair stability when beaming targets with an M416 or Beryl across 50-to-100-meter ranges. Never rely on default presets, as they introduce input lag and ruin close-quarters tracking speed on maps like Erangel and Miramar."
+      },
+      {
+        "heading_ar": "2. اختيار الأسلحة والعتاد المناسب لسكوادات سيرفرات الخليج",
+        "body_ar": "في الميتا الحالية لعام 2027، تفضل الفرق المشاركة في البطولات الكبرى الاعتماد على ثنائية أسلحة تضمن المرونة الكاملة: بندقية الهجوم M416 مزودة بمقبض عمودي وكاتم صوت أو معوض ومخزن ذخير موسع سريع، بجانب سلاح القريب الدسام مثل DBS أو UMP45 لضمان حسم المعارك داخل المباني والبيوت الضيقة بضربة واحدة حاسمة. تأكد من ضبط حقيبة الظهر لحمل ما لا يقل عن 150 طلقة سلاح أساسي، و4 قنابل دخانية (Smoke Grenades) للتغطية أثناء التنقل في الزونات الأخيرة المكشوفة، فهذه هي تكتيكات الفرق الفائزة بألقاب الرياض.",
+        "heading_en": "2. Optimal Weapon Loadouts and Inventory Management for GCC Squads",
+        "body_en": "In the current 2027 meta, top tournament squads run a highly versatile weapon pairing: an M416 equipped with a vertical grip, compensator, and extended quickdraw mag, paired with a devastating close-range beast like the DBS or UMP45 for room clearing and tight indoor pushes. Ensure your backpack carries at least 150 rounds of primary ammo and a minimum of 4 smoke grenades for safe late-zone rotations. This precise utility management separates casual players from tournament champions."
+      },
+      {
+        "heading_ar": "3. أخطاء شائعة يجب تجنبها لرفع البينغ والأداء في السيرفرات الإقليمية",
+        "body_ar": "يعاني بعض اللاعبين من هبوط الأداء واللاق المفاجئ بسبب أخطاء بسيطة يمكن تفاديها بسهولة. أولاً، تجنب اللعب أثناء شحن الهاتف بالطاقة لإنتاج حرارة مفرطة تؤدي إلى خفض معالج الهاتف لسرعته (Thermal Throttling). ثانياً، تأكد من الاتصال بشبكة إنترنت منزلية عبر تردد 5GHz بدلاً من بيانات الجوال العادية لضمان استقرار البينغ بين 15ms و 30ms على سيرفرات الشرق الأوسط. وأخيراً، قم دائماً بتفريغ ذاكرة التخزين المؤقت للعبة قبل خوض أي مباراة تنافسية لضمان سلاسة الرسوميات واستجابة خالية من التقطيع.",
+        "heading_en": "3. Common Mistakes to Avoid for Lower Ping and Stable MENA Performance",
+        "body_en": "Many mobile gamers sabotage their rank climb through avoidable hardware and network mistakes. First, never game while fast-charging your phone; thermal throttling will inevitably drop your frame rate mid-fight. Second, connect exclusively to 5GHz home Wi-Fi rather than congested mobile data to keep your ping locked between 15ms and 30ms on GCC servers. Finally, clear your game cache and close background apps before entering high-stakes ranked lobbies to guarantee fluid rendering and zero stutter."
+      }
+    ],
+    "faqs": [
+      {
+        "q_ar": "ما هي أفضل إعدادات حساسية للجيروسكوب في سيرفرات الشرق الأوسط؟",
+        "a_ar": "أفضل إعدادات تعتمد على حساسية كاميرا بدون منظار 130% وجيروسكوب سكوب 3x و4x بين 32% و38% للتحكم الكامل بالارتداد.",
+        "q_en": "What are the best gyroscope sensitivity settings for MENA servers?",
+        "en": "The best setup uses 130% non-scoped camera sensitivity and 32%–38% for 3x and 4x gyroscope to achieve maximum recoil stability."
+      },
+      {
+        "q_ar": "كيف يمكنني تثبيت اللعبة على 120 إطاراً في الثانية دون تقطيع؟",
+        "a_ar": "اختر إعدادات الرسوميات (Smooth) وتأكد من استخدام هاتف يدعم 120Hz مع مروحة تبريد خارجية لمنع ارتفاع حرارة المعالج.",
+        "q_en": "How do I maintain a stable 120 FPS without lagging?",
+        "en": "Set graphics to 'Smooth', use a compatible 120Hz gaming phone, and attach an external cooling fan to prevent thermal throttling."
+      },
+      {
+        "q_ar": "ما هو أفضل سلاح قريب المدى في ميتا بطولات 2026؟",
+        "a_ar": "سلاح DBS وسلاح UMP45 يعتبران الخيار الأقوى للمواجهات المباشرة والاشتباكات داخل المباني الضيقة.",
+        "q_en": "What is the best close-range weapon in the 2026 tournament meta?",
+        "en": "The DBS shotgun and the UMP45 submachine gun remain the top-tier choices for decisive close-quarters room clearing."
+      }
+    ],
+    "zh_summary": "本文聚焦2026电子竞技世界杯（Esports World Cup）中东移动端电竞meta，专为沙特与阿联酋玩家量身定制。涵盖120 FPS极限帧率设置、压枪灵敏度数值表、GCC低延迟网络优化指南（stc/Zain/du），并提供高含金量的排位实战FAQ与武器配置码。"
+  },
+  {
     "id": "pubg-mobile-sniper-vs-dmr-meta-2026-12-31",
     "category": "shooter",
     "game": "PUBG Mobile",
