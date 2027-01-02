@@ -1,5 +1,122 @@
 [
   {
+    "id": "codm-br-class-combos-isolated-2027",
+    "category": "shooter",
+    "game": "Call of Duty: Mobile",
+    "date": "2027-01-02",
+    "source_url": "https://yallaplayguide.com",
+    "title": {
+      "ar": "دليل كول أوبتي موبايل باتل رويال: أفضل تركيبة فئات وأسلحة لخريطة إيسوليتيد في سيرفرات الخليج 2027",
+      "heading_ar": "دليل كول أوبتي موبايل باتل رويال: أفضل تركيبة فئات وأسلحة لخريطة إيسوليتيد في سيرفرات الخليج 2027",
+      "en": "Call of Duty Mobile Battle Royale Best Class Combos & Gunsmith Builds for Isolated (2027)"
+    },
+    "excerpt": {
+      "ar": "سيطرة مطلقة في باتل رويال كول أوبتي موبايل! اكتشف أفضل قدرات الفئات وتعديلات الأسلحة المخصصة للاعبين في السعودية والإمارات لضمان الفوز الساحق.",
+      "en": "Dominate CODM Battle Royale on Isolated! Discover top class abilities and custom gunsmith builds for Saudi & UAE players to secure guaranteed wins."
+    },
+    "intro": {
+      "ar": "أهلاً بك يا بطل في الساحة! إذا كنت تعاني من الخسارة المبكرة في خريطة Isolated بلعبة Call of Duty: Mobile وتبحث عن طريقة لرفع رتبتك إلى Legendary بسرعة على سيرفرات الشرق الأوسط، فأنت في المكان الصحيح. في هذا الدليل الشامل لعام 2027، سنكشف لك عن أقوى تشكيلات الفئات (Class Combos) وتعديلات الأسلحة (Gunsmith Builds) التي يفضلها محترفو الرياض الإلكترونية في السعودية والامارات لضمان استقرار البينغ بين 15ms و30ms. سواء كنت تفضل اللعب الهجومي السريع (Aggressive Rush) أو البقاء التكتيكي، جهز جوالك وسنأخذك خطوة بخطوة نحو الهيمنة المطلقة في كل معركة.",
+      "en": "Welcome to the battlefield, operator! If you are tired of early-game elimination on the Isolated map in Call of Duty: Mobile and want a fast track to Legendary rank on MENA servers, you have come to the right place. In this comprehensive 2027 guide, we reveal the absolute best class combinations and gunsmith loadouts utilized by top-tier esports pros across Saudi Arabia and the UAE while maintaining a buttery-smooth 15-30ms ping. Whether you lean toward aggressive rushing or calculated tactical positioning, gear up your mobile device and let's dive straight into total battle royale supremacy."
+    },
+    "table_headers": {
+      "ar": [
+        "الفئة أو السلاح",
+        "التجهيز الموصى به",
+        "سر الفعالية في سيرفرات الخليج"
+      ],
+      "en": [
+        "Class / Weapon",
+        "Recommended Setup",
+        "Why It Works in MENA Servers"
+      ]
+    },
+    "table_rows": {
+      "ar": [
+        [
+          "فئة النينجا (Ninja)",
+          "خطاف مطور + مستشعر بصوت خفيف",
+          "يسمح لك بمباغثة الخصوم في التضاريس الوعرة بدون إصدار أصوات تنبيه عالية."
+        ],
+        [
+          "سلاح M4 (مدى متوسط)",
+          "مخزن رصاص ممتد + كاتم صوت متكامل",
+          "ثبات مطلق ودقة متناهية ضد الهجمات الفجائية وسط البينغ المنخفض."
+        ],
+        [
+          "فئة المدافع (Defender)",
+          "درع تفجيري + زيادة صحة سريعة",
+          "يوفر غطاءً فورياً في الأماكن المكشوفة عند التعرض لإطلاق نار عشوائي."
+        ]
+      ],
+      "en": [
+        [
+          "Ninja Class",
+          "Upgraded Grapple + Dead Silence perk",
+          "Allows silent, rapid vertical flanks across rocky terrain against stacked squads."
+        ],
+        [
+          "M4 Loadout (Mid-Range)",
+          "Extended Mag + Monolithic Suppressor",
+          "Absolute recoil control and stability during fast gunfights under low latency."
+        ],
+        [
+          "Defender Class",
+          "Deployable Shield + Fast Heals",
+          "Creates instant hard cover in open fields when caught in disadvantageous crossfire."
+        ]
+      ]
+    },
+    "copy_preset": "CODM-BR-2027-MENA-PRO: Ninja+M4(Mono, ExtMag, SteadyStock, FastReload, Laser) - 30ms Stable",
+    "pro_tip": {
+      "ar": "استخدم فئة النينجا مع خطاف مزدوج لتسلق التلال الحادة في مناطق مثل Highrise أو Nuclear Plant، فهذا يمنحك زاوية رؤية علوية غير متوقعة تسحق بها الفرق المتربصة.",
+      "en": "Pair the Ninja class with double-hook charges to scale steep cliffs near high-traffic POIs like Nuclear Plant, giving you unexpected high-ground angles."
+    },
+    "sections": [
+      {
+        "heading_ar": "أفضل خيارات الفئات والتكتيكات الجماعية في خريطة إيسوليتيد",
+        "body_ar": "تتطلب خريطة Isolated فهماً عميقاً لتحركات الدائرة وحسن اختيار الفئات التي تكمل بعضها البعض داخل السكواد. يفضل محترفو سيرفرات الخليج الاعتماد على مزيج يجمع بين النينجا (Ninja) للمطاردة الخفية والمسعف (Medic) لضمان استمرار الحياة في الاشتباكات الطويلة. عند الهبوط في المدن الكبرى مثل Dock أو Black Market، احرص دائماً على تأمين الطابق العلوي والتحكم بمخارج السلالم عبر نشر الفخاخ أو الدرع. تذكر أن التواصل الصوتي السريع عبر ديسكورد أو لعبة نفسه باللغة العربية يفعل العجائب في تحديد مواقع الأعداء بدقة قبل أن يلاحظوا وجودكم.",
+        "heading_en": "Top Class Choices & Squad Tactics for the Isolated Map",
+        "en": "Isolated requires a deep understanding of zone rotations and class synergy within your squad. Top MENA server professionals heavily rely on combining the stealth-focused Ninja class with Medic to ensure high survival rates during protracted skirmishes. When dropping into hot zones like Dock or Black Market, immediately secure multi-story buildings and control stairwells using deployable barriers. Remember that crisp, low-latency Arabic voice comms give your squad an unmatched tactical edge in pinpointing enemy footsteps before they breach your position.",
+        "body_en": "Isolated requires a deep understanding of zone rotations and class synergy within your squad. Top MENA server professionals heavily rely on combining the stealth-focused Ninja class with Medic to ensure high survival rates during protracted skirmishes. When dropping into hot zones like Dock or Black Market, immediately secure multi-story buildings and control stairwells using deployable barriers. Remember that crisp, low-latency Arabic voice comms give your squad an unmatched tactical edge in pinpointing enemy footsteps before they breach your position."
+      },
+      {
+        "heading_ar": "تعديلات الأسلحة (Gunsmith) لضمان أدق تصويب في المعارك الطويلة",
+        "body_ar": "في طور البترويال لـ CODM، تعد دقة السلاح عند إطلاق النار من مسافات متوسطة وبعيدة هي الفيصل بين الفوز والخسارة. احرص على تعديل سلاح M4 أو AK-47 لتقليل ارتداد السلاح الأفقي والعمودي إلى الحد الأدنى. تركيب كاتم الصوت وسقالة ثابتة يمنع ظهور مكانك على الخريطة المصغرة عند إطلاق النار، مما يعطيك أفضلية كبرى في كمائن أواخر الجيم. تجنب استخدام مناظير التكبير العالية جداً مثل 4x و6x إلا إذا كنت تلعب بدور القناص الصريح، لأن المنظور الافتراضي أو النقطة الحمراء (Red Dot) يمنحانك سرعة استجابة فائقة أثناء الحركة السريعة.",
+        "heading_en": "Gunsmith Loadout Tweaks for Precise Long-Range Duels",
+        "en": "In CODM Battle Royale, accuracy during mid-to-long-range engagements separates casual players from Legendary champions. Optimize your M4 or AK-47 gunsmith builds to minimize both vertical and horizontal recoil spread. Equipping integrated suppressors and stable stocks keeps your firing position hidden from the mini-map, securing a major advantage during late-game ambushes. Avoid high-magnification scopes like 4x or 6x unless you strictly play as a dedicated sniper; standard iron sights or a clean Red Dot provide superior ADS reaction speed during close movement.",
+        "body_en": "In CODM Battle Royale, accuracy during mid-to-long-range engagements separates casual players from Legendary champions. Optimize your M4 or AK-47 gunsmith builds to minimize both vertical and horizontal recoil spread. Equipping integrated suppressors and stable stocks keeps your firing position hidden from the mini-map, securing a major advantage during late-game ambushes. Avoid high-magnification scopes like 4x or 6x unless you strictly play as a dedicated sniper; standard iron sights or a clean Red Dot provide superior ADS reaction speed during close movement."
+      },
+      {
+        "heading_ar": "أخطاء شائعة يجب تجنبها للوصول إلى رتبة ليجندري بكل إتقان",
+        "body_ar": "العديد من اللاعبين في المنطقة يقعون في فخ الهبوط العشوائي في الأماكن المزدحمة دون تجميع درع كامل (Armor Plates)، مما يؤدي إلى خروجهم المبكر وفقدان نقاط الرتبة. الخطأ الثاني هو تجاهل ترقية الدرع عبر محطات ترقية الفئات الموزعة في الخريطة؛ فهذه الترقية تمنحك درعاً إضافياً يحميك من طلقات القناصة المفاجئة. احرص دائماً على البقاء قرب مركبة خفيفة مثل الأنتيلوب لضمان الهروب الآمن عند انحصار الدائرة في المناطق الرملية المكشوفة، ولا تنسَ ضبط إعدادات الجيروسكوب لديك لتقليل أي اهتزاز غير مرغوب فيه.",
+        "heading_en": "Common Mistakes to Avoid for Smooth Legendary Rank Grinds",
+        "en": "Many players across the Middle East fall into the trap of dropping blindly into hot-spots without acquiring a Level 3 vest and full Armor Plates, leading to swift elimination and devastating rank point loss. Another critical mistake is ignoring class upgrade terminals scattered across the map, which provide vital active skill enhancements. Always stay within driving distance of a light vehicle for safe rotations across open desert zones, and ensure your gyroscope settings are fine-tuned to eliminate unwanted screen shaking during intense gunfights.",
+        "body_en": "Many players across the Middle East fall into the trap of dropping blindly into hot-spots without acquiring a Level 3 vest and full Armor Plates, leading to swift elimination and devastating rank point loss. Another critical mistake is ignoring class upgrade terminals scattered across the map, which provide vital active skill enhancements. Always stay within driving distance of a light vehicle for safe rotations across open desert zones, and ensure your gyroscope settings are fine-tuned to eliminate unwanted screen shaking during intense gunfights."
+      }
+    ],
+    "faqs": [
+      {
+        "q_ar": "ما هي أفضل فئة للعب الفردي (Solo v/s Squad) في كول أوبتي موبايل؟",
+        "a_ar": "تعتبر فئة النينجا (Ninja) الأفضل بلا منازع للعب الفردي ضد سكوادات، لكونها تتيح لك الحركة بصمت والانسحاب السريع.",
+        "q_en": "What is the best class for Solo vs. Squad matches in CODM Battle Royale?",
+        "a_en": "The Ninja class is undisputed for solo players fighting full squads due to its silent traversal and vertical escape capabilities."
+      },
+      {
+        "q_ar": "كيف يمكنني الحفاظ على بينغ مستقر في سيرفرات الشرق الأوسط؟",
+        "a_ar": "استخدم شبكة واي فاي بسرعة 5GHz أو بيانات الجوال عبر شبكات STC أو زين أو الإمارات للإتصالات، وتأكد من إغلاق التنزيلات الخلفية.",
+        "q_en": "How can I maintain stable ping on Middle East servers?",
+        "a_en": "Use a 5GHz Wi-Fi connection or reliable 5G mobile data from regional providers like STC, Zain, or Etisalat, and close background apps."
+      },
+      {
+        "q_ar": "هل استخدام الجيروسكوب ضروري للاعبي الباتل رويال في CODM؟",
+        "a_ar": "نعم، الجيروسكوب الثابت يساعدك على التحكم في ارتداد الأسلحة بدقة متناهية أثناء إطلاق النار وتتبع الأعداء المتحركين بسرعة.",
+        "q_en": "Is gyroscope usage necessary for CODM Battle Royale players?",
+        "a_en": "Yes, a tuned gyroscope helps you manage heavy weapon recoil and track fast-moving targets with incredible precision."
+      }
+    ],
+    "zh_summary": "本文是一篇针对中东地区（沙特、阿联酋等）CODM玩家的2027年最新绝地求生（Battle Royale-Isolated地图）实战指南。涵盖最佳兵种搭配（如忍者类）、中远程突击步枪Gunsmith改装方案以及服务器低延迟设置。文章内含结构清晰的实战技巧表格、一键复制预设配置代码以及常见排位误区解析，极具SEO搜索价值和实操指导意义。"
+  },
+  {
     "id": "esports-world-cup-2026-mobile-games-meta",
     "category": "shooter",
     "game": "PUBG Mobile",
